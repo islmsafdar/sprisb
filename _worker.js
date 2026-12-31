@@ -1,2 +1,1 @@
-import { handleRequest } from "./server/router.js";
-export default { async fetch(request, env, ctx) { return handleRequest(request, env, ctx); } };
+aW1wb3J0IHsgaGFuZGxlUmVxdWVzdCB9IGZyb20gIi4vc2VydmVyL3JvdXRlci5qcyI7CmV4cG9ydCBkZWZhdWx0IHsgYXN5bmMgZmV0Y2gocmVxdWVzdCwgZW52LCBjdHgpIHsgcmV0dXJuIGhhbmRsZVJlcXVlc3QocmVxdWVzdCwgZW52LCBjdHgpOyB9IH07Cg==
