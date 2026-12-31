@@ -83,7 +83,10 @@ export async function handleRequest(request, env, ctx) {
     } else if (pathname === "/sell") {
       response = await env.ASSETS.fetch(new Request(new URL("/sell.html", request.url), request));
       const text = (await response.text()).replace("__TURNSTILE_SITE_KEY__", env.TURNSTILE_SITE_KEY || "");
-      response = new Response(text, { headers: response.headers });
+      const sellHeaders = new Headers(response.headers);
+      sellHeaders.delete("content-encoding");
+      sellHeaders.delete("content-length");
+      response = new Response(text, { status: response.status, headers: sellHeaders });
     } else if (pathname === "/admin") {
       response = await env.ASSETS.fetch(new Request(new URL("/admin.html", request.url), request));
     }
