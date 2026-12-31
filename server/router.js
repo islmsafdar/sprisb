@@ -4,6 +4,7 @@ import { requireAdmin } from "./auth.js";
 import { getListings, getListingBySlug, createListing } from "./listings.js";
 import { getAdminListings, updateListing, deleteListing } from "./admin.js";
 import { renderListingPage, renderSitemap } from "./pages.js";
+import { DEFAULT_CATEGORIES } from "./categories.js";
 
 const STATIC_CACHE = "public, max-age=3600";
 
@@ -17,7 +18,15 @@ export async function handleRequest(request, env, ctx) {
       await env.DB.prepare("SELECT 1").first();
       response = json({ ok: true, db: "up" });
     } else if (pathname === "/api/categories") {
-      const { results } = await env.DB.prepare("SELECT id, name, slug FROM categories ORDER BY sort_order, name").all();
+      let { results } = await env.DB.prepare("SELECT id, name, slug FROM categories ORDER BY sort_order, name").all();
+      if (!results?.length) {
+        for (let i = 0; i < DEFAULT_CATEGORIES.length; i++) {
+          const c = DEFAULT_CATEGORIES[i];
+          await env.DB.prepare("INSERT OR IGNORE INTO categories (name, slug, sort_order) VALUES (?, ?, ?)")
+            .bind(c.name, c.slug, i + 1).run();
+        }
+        ({ results } = await env.DB.prepare("SELECT id, name, slug FROM categories ORDER BY sort_order, name").all());
+      }
       response = json({ categories: results });
     } else if (pathname === "/api/listings" && request.method === "GET") {
       response = await getListings(request, env);
