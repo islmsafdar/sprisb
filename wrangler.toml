@@ -1,6 +1,10 @@
 name = "spr-isb"
+main = "dist/_worker.js"
 compatibility_date = "2026-12-30"
-pages_build_output_dir = "dist"
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
 
 [[d1_databases]]
 binding = "DB"
@@ -12,4 +16,4 @@ binding = "BUCKET"
 bucket_name = "listings"
 
 [vars]
-SITE_URL = "https://spr-isb.pages.dev"
+SITE_URL = "https://sprisb.isl-msafdar.workers.dev"
