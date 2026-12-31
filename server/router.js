@@ -81,14 +81,14 @@ export async function handleRequest(request, env, ctx) {
     else if (pathname === "/buy") {
       response = await env.ASSETS.fetch(new Request(new URL("/index.html", request.url), request));
     } else if (pathname === "/sell") {
-      response = await env.ASSETS.fetch(new Request(new URL("/sell.html", request.url), request));
+      response = await env.ASSETS.fetch(new Request(new URL("/sell.html", request.url)));
       const text = (await response.text()).replace("__TURNSTILE_SITE_KEY__", env.TURNSTILE_SITE_KEY || "");
       const sellHeaders = new Headers(response.headers);
       sellHeaders.delete("content-encoding");
       sellHeaders.delete("content-length");
       response = new Response(text, { status: response.status, headers: sellHeaders });
     } else if (pathname === "/admin") {
-      response = await env.ASSETS.fetch(new Request(new URL("/admin.html", request.url), request));
+      response = await env.ASSETS.fetch(new Request(new URL("/admin.html", request.url)));
     }
     // --- Static assets ---
     else {
