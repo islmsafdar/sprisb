@@ -1,1 +1,20 @@
-Ly8gUjIgaW1hZ2UgdXBsb2FkIHdpdGggbWFnaWMtYnl0ZSB2YWxpZGF0aW9uIChuZXZlciB0cnVzdCBjbGllbnQgTUlNRS9maWxlbmFtZSkuCgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gcHV0SW1hZ2UoYnVja2V0LCBmaWxlLCBwcmVmaXggPSAiaW1nIikgewogIGNvbnN0IGJ5dGVzID0gbmV3IFVpbnQ4QXJyYXkoYXdhaXQgZmlsZS5hcnJheUJ1ZmZlcigpKTsKICBpZiAoYnl0ZXMubGVuZ3RoID4gNSAqIDEwMjQgKiAxMDI0KSB0aHJvdyBuZXcgRXJyb3IoIkVhY2ggaW1hZ2UgbXVzdCBiZSB1bmRlciA1IE1CLiIpOwoKICBjb25zdCBpc1dlYnAgPSBieXRlc1swXSA9PT0gMHg1MiAmJiBieXRlc1sxXSA9PT0gMHg0OSAmJiBieXRlc1syXSA9PT0gMHg0NiAmJiBieXRlc1szXSA9PT0gMHg0NjsKICBjb25zdCBpc1BuZyA9IGJ5dGVzWzBdID09PSAweDg5ICYmIGJ5dGVzWzFdID09PSAweDUwICYmIGJ5dGVzWzJdID09PSAweDRlICYmIGJ5dGVzWzNdID09PSAweDQ3OwogIGNvbnN0IGlzSnBnID0gYnl0ZXNbMF0gPT09IDB4ZmYgJiYgYnl0ZXNbMV0gPT09IDB4ZDggJiYgYnl0ZXNbMl0gPT09IDB4ZmY7CiAgaWYgKCFpc1dlYnAgJiYgIWlzUG5nICYmICFpc0pwZykgdGhyb3cgbmV3IEVycm9yKCJPbmx5IFdlYlAsIFBORywgb3IgSlBFRyBpbWFnZXMgYXJlIGFsbG93ZWQuIik7CgogIGNvbnN0IGV4dCA9IGlzV2VicCA/ICJ3ZWJwIiA6IGlzUG5nID8gInBuZyIgOiAianBnIjsKICBjb25zdCBrZXkgPSBgJHtwcmVmaXh9LyR7Y3J5cHRvLnJhbmRvbVVVSUQoKX0uJHtleHR9YDsKICBhd2FpdCBidWNrZXQucHV0KGtleSwgYnl0ZXMsIHsgaHR0cE1ldGFkYXRhOiB7IGNvbnRlbnRUeXBlOiBgaW1hZ2UvJHtleHR9YCB9IH0pOwogIHJldHVybiB7IGtleSwgZXh0IH07Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBkZWxldGVJbWFnZXMoYnVja2V0LCBrZXlzKSB7CiAgZm9yIChjb25zdCBrZXkgb2Yga2V5cykgaWYgKGtleSkgYXdhaXQgYnVja2V0LmRlbGV0ZShrZXkpOwp9Cg==
+// R2 image upload with magic-byte validation (never trust client MIME/filename).
+
+export async function putImage(bucket, file, prefix = "img") {
+  const bytes = new Uint8Array(await file.arrayBuffer());
+  if (bytes.length > 5 * 1024 * 1024) throw new Error("Each image must be under 5 MB.");
+
+  const isWebp = bytes[0] === 0x52 && bytes[1] === 0x49 && bytes[2] === 0x46 && bytes[3] === 0x46;
+  const isPng = bytes[0] === 0x89 && bytes[1] === 0x50 && bytes[2] === 0x4e && bytes[3] === 0x47;
+  const isJpg = bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff;
+  if (!isWebp && !isPng && !isJpg) throw new Error("Only WebP, PNG, or JPEG images are allowed.");
+
+  const ext = isWebp ? "webp" : isPng ? "png" : "jpg";
+  const key = `${prefix}/${crypto.randomUUID()}.${ext}`;
+  await bucket.put(key, bytes, { httpMetadata: { contentType: `image/${ext}` } });
+  return { key, ext };
+}
+
+export async function deleteImages(bucket, keys) {
+  for (const key of keys) if (key) await bucket.delete(key);
+}

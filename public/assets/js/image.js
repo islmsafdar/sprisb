@@ -1,1 +1,44 @@
-Ly8gUmVzaXplIGltYWdlcyBpbiB0aGUgYnJvd3NlciB0byBXZWJQICsgYSBzbWFsbCB0aHVtYm5haWwgYmVmb3JlIHVwbG9hZC4KLy8gS2VlcHMgUjIgc3RvcmFnZSBhbmQgYmFuZHdpZHRoIGxvdyB3aXRob3V0IGFueSBzZXJ2ZXItc2lkZSBpbWFnZSBsaWJyYXJ5LgoKYXN5bmMgZnVuY3Rpb24gdG9CbG9iKGNhbnZhcywgcXVhbGl0eSA9IDAuOCkgewogIHJldHVybiBuZXcgUHJvbWlzZSgocmVzb2x2ZSkgPT4gY2FudmFzLnRvQmxvYihyZXNvbHZlLCAiaW1hZ2Uvd2VicCIsIHF1YWxpdHkpKTsKfQoKYXN5bmMgZnVuY3Rpb24gcmVzaXplKGZpbGUsIG1heEVkZ2UsIHF1YWxpdHkpIHsKICBsZXQgc291cmNlLCB3aWR0aCwgaGVpZ2h0LCBjbG9zZTsKICB0cnkgewogICAgY29uc3QgYml0bWFwID0gYXdhaXQgY3JlYXRlSW1hZ2VCaXRtYXAoZmlsZSk7CiAgICBzb3VyY2UgPSBiaXRtYXA7IHdpZHRoID0gYml0bWFwLndpZHRoOyBoZWlnaHQgPSBiaXRtYXAuaGVpZ2h0OyBjbG9zZSA9ICgpID0+IGJpdG1hcC5jbG9zZSgpOwogIH0gY2F0Y2ggewogICAgdHJ5IHsKICAgICAgY29uc3QgdXJsID0gVVJMLmNyZWF0ZU9iamVjdFVSTChmaWxlKTsKICAgICAgY29uc3QgaW1nID0gbmV3IEltYWdlKCk7CiAgICAgIGltZy5zcmMgPSB1cmw7CiAgICAgIGF3YWl0IGltZy5kZWNvZGUoKTsKICAgICAgc291cmNlID0gaW1nOyB3aWR0aCA9IGltZy5uYXR1cmFsV2lkdGg7IGhlaWdodCA9IGltZy5uYXR1cmFsSGVpZ2h0OyBjbG9zZSA9ICgpID0+IFVSTC5yZXZva2VPYmplY3RVUkwodXJsKTsKICAgIH0gY2F0Y2ggeyByZXR1cm4gZmlsZTsgfQogIH0KICB0cnkgewogICAgY29uc3Qgc2NhbGUgPSBNYXRoLm1pbigxLCBtYXhFZGdlIC8gTWF0aC5tYXgod2lkdGgsIGhlaWdodCkpOwogICAgY29uc3QgdyA9IE1hdGgubWF4KDEsIE1hdGgucm91bmQod2lkdGggKiBzY2FsZSkpOwogICAgY29uc3QgaCA9IE1hdGgubWF4KDEsIE1hdGgucm91bmQoaGVpZ2h0ICogc2NhbGUpKTsKICAgIGNvbnN0IGNhbnZhcyA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoImNhbnZhcyIpOwogICAgY2FudmFzLndpZHRoID0gdzsKICAgIGNhbnZhcy5oZWlnaHQgPSBoOwogICAgY2FudmFzLmdldENvbnRleHQoIjJkIikuZHJhd0ltYWdlKHNvdXJjZSwgMCwgMCwgdywgaCk7CiAgICBjb25zdCBibG9iID0gYXdhaXQgdG9CbG9iKGNhbnZhcywgcXVhbGl0eSk7CiAgICByZXR1cm4gYmxvYiB8fCBmaWxlOwogIH0gZmluYWxseSB7IGNsb3NlPy4oKTsgfQp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gcHJlcGFyZUltYWdlcyhmaWxlTGlzdCwgbWF4RmlsZXMgPSA2KSB7CiAgY29uc3QgZmlsZXMgPSBbLi4uKGZpbGVMaXN0IHx8IFtdKV0uc2xpY2UoMCwgbWF4RmlsZXMpOwogIGNvbnN0IG9yaWdpbmFscyA9IFtdOwogIGNvbnN0IHRodW1icyA9IFtdOwogIGZvciAoY29uc3QgZmlsZSBvZiBmaWxlcykgewogICAgb3JpZ2luYWxzLnB1c2goYXdhaXQgcmVzaXplKGZpbGUsIDE0MDAsIDAuODIpKTsKICAgIHRodW1icy5wdXNoKGF3YWl0IHJlc2l6ZShmaWxlLCA1MDAsIDAuNzUpKTsKICB9CiAgcmV0dXJuIHsgb3JpZ2luYWxzLCB0aHVtYnMgfTsKfQo=
+// Resize images in the browser to WebP + a small thumbnail before upload.
+// Keeps R2 storage and bandwidth low without any server-side image library.
+
+async function toBlob(canvas, quality = 0.8) {
+  return new Promise((resolve) => canvas.toBlob(resolve, "image/webp", quality));
+}
+
+async function resize(file, maxEdge, quality) {
+  let source, width, height, close;
+  try {
+    const bitmap = await createImageBitmap(file);
+    source = bitmap; width = bitmap.width; height = bitmap.height; close = () => bitmap.close();
+  } catch {
+    try {
+      const url = URL.createObjectURL(file);
+      const img = new Image();
+      img.src = url;
+      await img.decode();
+      source = img; width = img.naturalWidth; height = img.naturalHeight; close = () => URL.revokeObjectURL(url);
+    } catch { return file; }
+  }
+  try {
+    const scale = Math.min(1, maxEdge / Math.max(width, height));
+    const w = Math.max(1, Math.round(width * scale));
+    const h = Math.max(1, Math.round(height * scale));
+    const canvas = document.createElement("canvas");
+    canvas.width = w;
+    canvas.height = h;
+    canvas.getContext("2d").drawImage(source, 0, 0, w, h);
+    const blob = await toBlob(canvas, quality);
+    return blob || file;
+  } finally { close?.(); }
+}
+
+export async function prepareImages(fileList, maxFiles = 6) {
+  const files = [...(fileList || [])].slice(0, maxFiles);
+  const originals = [];
+  const thumbs = [];
+  for (const file of files) {
+    originals.push(await resize(file, 1400, 0.82));
+    thumbs.push(await resize(file, 500, 0.75));
+  }
+  return { originals, thumbs };
+}

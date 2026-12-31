@@ -1,1 +1,180 @@
-Ly8gMy1zdGVwIGxpc3RpbmcgZm9ybTogcGhvdG9zLCBwcm9kdWN0IGRldGFpbHMsIHNlbGxlciBkZXRhaWxzLCB3aXRoIGxpdmUgcHJldmlldy4KaW1wb3J0IHsgYXBpRmV0Y2ggfSBmcm9tICIuL2FwaS5qcyI7CmltcG9ydCB7IGluaXRMYXlvdXQgfSBmcm9tICIuL2xheW91dC5qcyI7CmltcG9ydCB7IGNhdGVnb3JpZXMsIGVzY2FwZUh0bWwsIGZvcm1hdFByaWNlLCBjYXRlZ29yeVNsdWcsIGZpbGxTdGF0aWNJY29ucyB9IGZyb20gIi4vdWkuanMiOwppbXBvcnQgeyBjYXRlZ29yeUFydCB9IGZyb20gIi4vaWNvbnMuanMiOwppbXBvcnQgeyBwcmVwYXJlSW1hZ2VzIH0gZnJvbSAiLi9pbWFnZS5qcyI7Cgppbml0TGF5b3V0KCk7CmZpbGxTdGF0aWNJY29ucygpOwoKY29uc3QgZm9ybSA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJzZWxsLWZvcm0iKTsKY29uc3Qgc3RhdHVzRWwgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgic3RhdHVzIik7CmNvbnN0IHN1Ym1pdEJ0biA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJzdWJtaXQtYnRuIik7CmNvbnN0IHVwbG9hZEJveCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJ1cGxvYWQtYm94Iik7CmNvbnN0IGltYWdlc0lucHV0ID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImltYWdlcyIpOwpjb25zdCBjYW1lcmFJbnB1dCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJjYW1lcmEtaW5wdXQiKTsKY29uc3QgcHJldmlld3NFbCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJwaG90by1wcmV2aWV3cyIpOwpjb25zdCBwcmV2aWV3Q2FyZCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJzZWxsLXByZXZpZXctY2FyZCIpOwpjb25zdCBNQVhfUEhPVE9TID0gNTsKbGV0IHBob3RvcyA9IFtdOwpsZXQgc3RlcCA9IDE7CgpmdW5jdGlvbiB2YWwoaWQpIHsgcmV0dXJuIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKGlkKT8udmFsdWUudHJpbSgpIHx8ICIiOyB9CgpmdW5jdGlvbiBzZXRTdGF0dXModGV4dCwgaXNFcnJvciA9IGZhbHNlKSB7CiAgaWYgKCFzdGF0dXNFbCkgcmV0dXJuOwogIHN0YXR1c0VsLnRleHRDb250ZW50ID0gdGV4dDsKICBzdGF0dXNFbC5jbGFzc05hbWUgPSAic2VsbC1zdGF0dXMiICsgKGlzRXJyb3IgPyAiIGlzLWVycm9yIiA6ICIiKTsKfQoKZnVuY3Rpb24gc2hvd1N0ZXAobikgewogIHN0ZXAgPSBuOwogIGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3JBbGwoIi5zZWxsLXN0ZXAtcGFuZWwiKS5mb3JFYWNoKChlbCkgPT4geyBlbC5oaWRkZW4gPSBOdW1iZXIoZWwuZGF0YXNldC5zdGVwKSAhPT0gbjsgfSk7CiAgZG9jdW1lbnQucXVlcnlTZWxlY3RvckFsbCgiW2RhdGEtc3RlcC1kb3RdIikuZm9yRWFjaCgoZWwpID0+IHsKICAgIGNvbnN0IHMgPSBOdW1iZXIoZWwuZGF0YXNldC5zdGVwRG90KTsKICAgIGVsLmNsYXNzTGlzdC50b2dnbGUoImFjdGl2ZSIsIHMgPT09IG4pOwogICAgZWwuY2xhc3NMaXN0LnRvZ2dsZSgiZG9uZSIsIHMgPCBuKTsKICB9KTsKfQoKZnVuY3Rpb24gcmVuZGVyUHJldmlld3MoKSB7CiAgaWYgKCFwcmV2aWV3c0VsKSByZXR1cm47CiAgcHJldmlld3NFbC5pbm5lckhUTUwgPSAiIjsKICBwaG90b3MuZm9yRWFjaCgoZmlsZSwgaSkgPT4gewogICAgY29uc3QgdXJsID0gVVJMLmNyZWF0ZU9iamVjdFVSTChmaWxlKTsKICAgIGNvbnN0IGVsID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgiZGl2Iik7CiAgICBlbC5jbGFzc05hbWUgPSAicGhvdG8tcHJldmlldyIgKyAoaSA9PT0gMCA/ICIgY292ZXIiIDogIiIpOwogICAgZWwuaW5uZXJIVE1MID0gYDxpbWcgc3JjPSIke3VybH0iIGFsdD0iUGhvdG8gJHtpICsgMX0iIGxvYWRpbmc9ImxhenkiPiR7aSA9PT0gMCA/ICc8c3BhbiBjbGFzcz0iY292ZXItdGFnIj5Db3Zlcjwvc3Bhbj4nIDogIiJ9PGJ1dHRvbiB0eXBlPSJidXR0b24iIGFyaWEtbGFiZWw9IlJlbW92ZSBwaG90byAke2kgKyAxfSI+w5c8L2J1dHRvbj5gOwogICAgZWwucXVlcnlTZWxlY3RvcigiYnV0dG9uIikuYWRkRXZlbnRMaXN0ZW5lcigiY2xpY2siLCAoKSA9PiB7IHBob3Rvcy5zcGxpY2UoaSwgMSk7IHJlbmRlclByZXZpZXdzKCk7IHVwZGF0ZVByZXZpZXcoKTsgfSk7CiAgICBwcmV2aWV3c0VsLmFwcGVuZENoaWxkKGVsKTsKICB9KTsKfQoKZnVuY3Rpb24gYWRkRmlsZXMoZmlsZUxpc3QpIHsKICBjb25zdCBpbmNvbWluZyA9IFsuLi4oZmlsZUxpc3QgfHwgW10pXS5maWx0ZXIoKGYpID0+IGYudHlwZS5zdGFydHNXaXRoKCJpbWFnZS8iKSk7CiAgaWYgKCFpbmNvbWluZy5sZW5ndGgpIHJldHVybjsKICBjb25zdCByb29tID0gTUFYX1BIT1RPUyAtIHBob3Rvcy5sZW5ndGg7CiAgaWYgKHJvb20gPD0gMCkgeyBzZXRTdGF0dXMoIllvdSBjYW4gYWRkIHVwIHRvIDUgcGhvdG9zLiIsIHRydWUpOyByZXR1cm47IH0KICBwaG90b3MgPSBbLi4ucGhvdG9zLCAuLi5pbmNvbWluZy5zbGljZSgwLCByb29tKV07CiAgc2V0U3RhdHVzKGluY29taW5nLmxlbmd0aCA+IHJvb20gPyBgT25seSB0aGUgZmlyc3QgJHtNQVhfUEhPVE9TfSBwaG90b3Mgd2VyZSBhZGRlZC5gIDogIiIpOwogIHJlbmRlclByZXZpZXdzKCk7CiAgdXBkYXRlUHJldmlldygpOwp9CgpmdW5jdGlvbiBiaW5kVXBsb2FkKCkgewogIHVwbG9hZEJveD8uYWRkRXZlbnRMaXN0ZW5lcigiY2xpY2siLCAoZSkgPT4geyBpZiAoIWUudGFyZ2V0LmNsb3Nlc3QoImJ1dHRvbiIpKSBpbWFnZXNJbnB1dD8uY2xpY2soKTsgfSk7CiAgdXBsb2FkQm94Py5hZGRFdmVudExpc3RlbmVyKCJrZXlkb3duIiwgKGUpID0+IHsgaWYgKGUua2V5ID09PSAiRW50ZXIiIHx8IGUua2V5ID09PSAiICIpIHsgZS5wcmV2ZW50RGVmYXVsdCgpOyBpbWFnZXNJbnB1dD8uY2xpY2soKTsgfSB9KTsKICB1cGxvYWRCb3g/LmFkZEV2ZW50TGlzdGVuZXIoImRyYWdvdmVyIiwgKGUpID0+IHsgZS5wcmV2ZW50RGVmYXVsdCgpOyB1cGxvYWRCb3guY2xhc3NMaXN0LmFkZCgiZHJhZ2dpbmciKTsgfSk7CiAgdXBsb2FkQm94Py5hZGRFdmVudExpc3RlbmVyKCJkcmFnbGVhdmUiLCAoKSA9PiB1cGxvYWRCb3guY2xhc3NMaXN0LnJlbW92ZSgiZHJhZ2dpbmciKSk7CiAgdXBsb2FkQm94Py5hZGRFdmVudExpc3RlbmVyKCJkcm9wIiwgKGUpID0+IHsgZS5wcmV2ZW50RGVmYXVsdCgpOyB1cGxvYWRCb3guY2xhc3NMaXN0LnJlbW92ZSgiZHJhZ2dpbmciKTsgYWRkRmlsZXMoZS5kYXRhVHJhbnNmZXI/LmZpbGVzKTsgfSk7CiAgaW1hZ2VzSW5wdXQ/LmFkZEV2ZW50TGlzdGVuZXIoImNoYW5nZSIsICgpID0+IHsgYWRkRmlsZXMoaW1hZ2VzSW5wdXQuZmlsZXMpOyBpbWFnZXNJbnB1dC52YWx1ZSA9ICIiOyB9KTsKICBjYW1lcmFJbnB1dD8uYWRkRXZlbnRMaXN0ZW5lcigiY2hhbmdlIiwgKCkgPT4geyBhZGRGaWxlcyhjYW1lcmFJbnB1dC5maWxlcyk7IGNhbWVyYUlucHV0LnZhbHVlID0gIiI7IH0pOwogIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJnYWxsZXJ5LWJ0biIpPy5hZGRFdmVudExpc3RlbmVyKCJjbGljayIsIChlKSA9PiB7IGUuc3RvcFByb3BhZ2F0aW9uKCk7IGltYWdlc0lucHV0Py5jbGljaygpOyB9KTsKICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiY2FtZXJhLWJ0biIpPy5hZGRFdmVudExpc3RlbmVyKCJjbGljayIsIChlKSA9PiB7IGUuc3RvcFByb3BhZ2F0aW9uKCk7IGNhbWVyYUlucHV0Py5jbGljaygpOyB9KTsKfQoKZnVuY3Rpb24gdXBkYXRlUHJldmlldygpIHsKICBpZiAoIXByZXZpZXdDYXJkKSByZXR1cm47CiAgY29uc3QgdGl0bGUgPSB2YWwoInRpdGxlIikgfHwgIllvdXIgaXRlbSB0aXRsZSI7CiAgY29uc3QgcHJpY2UgPSB2YWwoInByaWNlIik7CiAgY29uc3QgY2F0ZWdvcnkgPSB2YWwoImNhdGVnb3J5Iik7CiAgY29uc3QgY29uZGl0aW9uID0gdmFsKCJjb25kaXRpb24iKSB8fCAiR29vZCBVc2VkIjsKICBjb25zdCBjaXR5ID0gdmFsKCJjaXR5IikgfHwgIklzbGFtYWJhZCI7CiAgY29uc3QgYXJlYSA9IHZhbCgiYXJlYSIpOwogIGNvbnN0IGNvdmVyID0gcGhvdG9zWzBdID8gVVJMLmNyZWF0ZU9iamVjdFVSTChwaG90b3NbMF0pIDogIiI7CiAgcHJldmlld0NhcmQuaW5uZXJIVE1MID0gYDxkaXYgY2xhc3M9ImNhcmQiPgogICAgPGRpdiBjbGFzcz0iY2FyZC1tZWRpYSI+JHtjb3ZlcgogICAgICA/IGA8aW1nIHNyYz0iJHtjb3Zlcn0iIGFsdD0iQ292ZXIgcHJldmlldyI+YAogICAgICA6IGA8ZGl2IGNsYXNzPSJtZWRpYS1wbGFjZWhvbGRlciI+JHtjYXRlZ29yeUFydChjYXRlZ29yeVNsdWcoY2F0ZWdvcnkpKX08c3BhbiBjbGFzcz0ibWVkaWEtY2F0Ij4ke2VzY2FwZUh0bWwodGl0bGUuc2xpY2UoMCwgMjgpKX08L3NwYW4+PC9kaXY+YAogICAgfTxzcGFuIGNsYXNzPSJjYXJkLWJhZGdlIj4ke2VzY2FwZUh0bWwoY29uZGl0aW9uKX08L3NwYW4+PC9kaXY+CiAgICA8ZGl2IGNsYXNzPSJjYXJkLWJvZHkiPgogICAgICA8aDMgY2xhc3M9ImNhcmQtdGl0bGUiPiR7ZXNjYXBlSHRtbCh0aXRsZSl9PC9oMz4KICAgICAgPGRpdiBjbGFzcz0iY2FyZC1jYXRlZ29yeSI+JHtlc2NhcGVIdG1sKGNhdGVnb3J5IHx8ICJDaG9vc2UgYSBjYXRlZ29yeSIpfTwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJjYXJkLXByaWNlIj4ke2VzY2FwZUh0bWwoZm9ybWF0UHJpY2UocHJpY2UgPyBOdW1iZXIocHJpY2UpIDogbnVsbCkpfTwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJjYXJkLW1ldGEiPiR7ZXNjYXBlSHRtbChbYXJlYSwgY2l0eV0uZmlsdGVyKEJvb2xlYW4pLmpvaW4oIiwgIikpfTwvZGl2PgogICAgICAke3ZhbCgic2VsbGVyX25hbWUiKSA/IGA8ZGl2IGNsYXNzPSJjYXJkLXNlbGxlciI+TGlzdGVkIGJ5ICR7ZXNjYXBlSHRtbCh2YWwoInNlbGxlcl9uYW1lIikpfTwvZGl2PmAgOiAiIn0KICAgIDwvZGl2PgogIDwvZGl2PmA7Cn0KCmZ1bmN0aW9uIHZhbGlkYXRlU3RlcChuKSB7CiAgaWYgKG4gPT09IDEgJiYgIXBob3Rvcy5sZW5ndGgpIHsgc2V0U3RhdHVzKCJBZGQgYXQgbGVhc3Qgb25lIHBob3RvIHRvIGNvbnRpbnVlLiIsIHRydWUpOyByZXR1cm4gZmFsc2U7IH0KICBpZiAobiA9PT0gMikgewogICAgaWYgKHZhbCgidGl0bGUiKS5sZW5ndGggPCA0KSB7IHNldFN0YXR1cygiUGxlYXNlIGVudGVyIGEgdGl0bGUgb2YgYXQgbGVhc3QgNCBjaGFyYWN0ZXJzLiIsIHRydWUpOyByZXR1cm4gZmFsc2U7IH0KICAgIGlmICh2YWwoImRlc2NyaXB0aW9uIikubGVuZ3RoIDwgMTApIHsgc2V0U3RhdHVzKCJQbGVhc2UgYWRkIGEgc2hvcnQgZGVzY3JpcHRpb24gKGF0IGxlYXN0IDEwIGNoYXJhY3RlcnMpLiIsIHRydWUpOyByZXR1cm4gZmFsc2U7IH0KICAgIGlmICghdmFsKCJjYXRlZ29yeSIpKSB7IHNldFN0YXR1cygiUGxlYXNlIGNob29zZSBhIGNhdGVnb3J5LiIsIHRydWUpOyByZXR1cm4gZmFsc2U7IH0KICB9CiAgaWYgKG4gPT09IDMpIHsKICAgIGlmICh2YWwoInNlbGxlcl9uYW1lIikubGVuZ3RoIDwgMikgeyBzZXRTdGF0dXMoIlBsZWFzZSBlbnRlciB5b3VyIG5hbWUuIiwgdHJ1ZSk7IHJldHVybiBmYWxzZTsgfQogICAgaWYgKHZhbCgic2VsbGVyX3Bob25lIikubGVuZ3RoIDwgNykgeyBzZXRTdGF0dXMoIlBsZWFzZSBlbnRlciBhIHBob25lIG51bWJlciBzbyBidXllcnMgY2FuIHJlYWNoIHlvdS4iLCB0cnVlKTsgcmV0dXJuIGZhbHNlOyB9CiAgfQogIHNldFN0YXR1cygiIik7CiAgcmV0dXJuIHRydWU7Cn0KCmZ1bmN0aW9uIGZpcnN0SW52YWxpZFN0ZXAoKSB7CiAgaWYgKCFwaG90b3MubGVuZ3RoKSByZXR1cm4gMTsKICBpZiAodmFsKCJ0aXRsZSIpLmxlbmd0aCA8IDQgfHwgdmFsKCJkZXNjcmlwdGlvbiIpLmxlbmd0aCA8IDEwIHx8ICF2YWwoImNhdGVnb3J5IikpIHJldHVybiAyOwogIGlmICh2YWwoInNlbGxlcl9uYW1lIikubGVuZ3RoIDwgMiB8fCB2YWwoInNlbGxlcl9waG9uZSIpLmxlbmd0aCA8IDcpIHJldHVybiAzOwogIHJldHVybiAwOwp9Cgphc3luYyBmdW5jdGlvbiBsb2FkQ2F0ZWdvcmllcygpIHsKICBjb25zdCBzZWxlY3QgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiY2F0ZWdvcnkiKTsKICBpZiAoIXNlbGVjdCkgcmV0dXJuOwogIGNvbnN0IGNob3NlbiA9IHNlbGVjdC52YWx1ZTsKICBsZXQgbGlzdCA9IGNhdGVnb3JpZXMubWFwKChjKSA9PiBjLm5hbWUpOwogIHRyeSB7CiAgICBjb25zdCByZXMgPSBhd2FpdCBhcGlGZXRjaCgiL2FwaS9jYXRlZ29yaWVzIik7CiAgICBpZiAocmVzLmNhdGVnb3JpZXM/Lmxlbmd0aCkgbGlzdCA9IHJlcy5jYXRlZ29yaWVzLm1hcCgoYykgPT4gYy5uYW1lKTsKICB9IGNhdGNoIHt9CiAgc2VsZWN0LmlubmVySFRNTCA9ICc8b3B0aW9uIHZhbHVlPSIiPkNob29zZSBhIGNhdGVnb3J5PC9vcHRpb24+JyArIGxpc3QubWFwKChuKSA9PiBgPG9wdGlvbiB2YWx1ZT0iJHtlc2NhcGVIdG1sKG4pfSI+JHtlc2NhcGVIdG1sKG4pfTwvb3B0aW9uPmApLmpvaW4oIiIpOwogIGlmIChjaG9zZW4gJiYgbGlzdC5pbmNsdWRlcyhjaG9zZW4pKSB7IHNlbGVjdC52YWx1ZSA9IGNob3NlbjsgdXBkYXRlUHJldmlldygpOyByZXR1cm47IH0KICBjb25zdCBwcmVzZXQgPSBuZXcgVVJMU2VhcmNoUGFyYW1zKGxvY2F0aW9uLnNlYXJjaC5zbGljZSgxKSkuZ2V0KCJjYXRlZ29yeSIpOwogIGlmIChwcmVzZXQpIHsKICAgIGNvbnN0IG1hdGNoID0gbGlzdC5maW5kKChuKSA9PiBuLnRvTG93ZXJDYXNlKCkgPT09IHByZXNldC50b0xvd2VyQ2FzZSgpKTsKICAgIGlmIChtYXRjaCkgc2VsZWN0LnZhbHVlID0gbWF0Y2g7CiAgfQogIHVwZGF0ZVByZXZpZXcoKTsKfQoKYXN5bmMgZnVuY3Rpb24gc3VibWl0Rm9ybShlKSB7CiAgZS5wcmV2ZW50RGVmYXVsdCgpOwogIGNvbnN0IGJhZCA9IGZpcnN0SW52YWxpZFN0ZXAoKTsKICBpZiAoYmFkKSB7IHNob3dTdGVwKGJhZCk7IHZhbGlkYXRlU3RlcChiYWQpOyByZXR1cm47IH0KICBzdWJtaXRCdG4uZGlzYWJsZWQgPSB0cnVlOwogIHNldFN0YXR1cygiUHJlcGFyaW5nIHBob3RvcyBhbmQgc3VibWl0dGluZ+KApiIpOwogIHRyeSB7CiAgICBjb25zdCB7IG9yaWdpbmFscywgdGh1bWJzIH0gPSBhd2FpdCBwcmVwYXJlSW1hZ2VzKHBob3RvcywgTUFYX1BIT1RPUyk7CiAgICBjb25zdCBwYXlsb2FkID0gbmV3IEZvcm1EYXRhKGZvcm0pOwogICAgcGF5bG9hZC5kZWxldGUoImltYWdlcyIpOwogICAgZm9yIChjb25zdCBmIG9mIG9yaWdpbmFscykgcGF5bG9hZC5hcHBlbmQoImltYWdlcyIsIGYsICJwaG90by53ZWJwIik7CiAgICBmb3IgKGNvbnN0IGYgb2YgdGh1bWJzKSBwYXlsb2FkLmFwcGVuZCgidGh1bWJzIiwgZiwgInRodW1iLndlYnAiKTsKICAgIGlmICghcGF5bG9hZC5nZXQoIndoYXRzYXBwIikpIHBheWxvYWQuc2V0KCJ3aGF0c2FwcCIsIFN0cmluZyhwYXlsb2FkLmdldCgic2VsbGVyX3Bob25lIikgfHwgIiIpKTsKICAgIGNvbnN0IHJlc3VsdCA9IGF3YWl0IGFwaUZldGNoKCIvYXBpL2xpc3RpbmdzIiwgeyBtZXRob2Q6ICJQT1NUIiwgYm9keTogcGF5bG9hZCB9KTsKICAgIGZvcm0ucmVzZXQoKTsKICAgIHBob3RvcyA9IFtdOwogICAgcmVuZGVyUHJldmlld3MoKTsKICAgIHNob3dTdGVwKDEpOwogICAgdXBkYXRlUHJldmlldygpOwogICAgc3RhdHVzRWwuaW5uZXJIVE1MID0gYDxzdHJvbmc+U3VibWl0dGVkIGZvciByZXZpZXcg4oCUICMke2VzY2FwZUh0bWwocmVzdWx0LmlkIHx8ICIiKX08L3N0cm9uZz48cD5PdXIgdGVhbSB3aWxsIGNoZWNrIHlvdXIgYWQgYmVmb3JlIGl0IGFwcGVhcnMgcHVibGljbHkuIEZvciBhbiBpbW1lZGlhdGUgY2FzaCBvZmZlciwgc2VuZCB5b3VyIHBob3RvcyBvbiBXaGF0c0FwcC48L3A+PGRpdiBjbGFzcz0ic2VsbC1jdGEtcm93Ij48YSBjbGFzcz0iYnRuIGJ0bi1wcmltYXJ5IiBocmVmPSIvYnV5Ij5Ccm93c2Ugc3RvY2s8L2E+PGEgY2xhc3M9ImJ0biBidG4tb3V0bGluZSIgaHJlZj0iL2FkbWluIj5PcGVuIG1vZGVyYXRpb24gcXVldWU8L2E+PC9kaXY+YDsKICAgIHN0YXR1c0VsLmNsYXNzTmFtZSA9ICJzZWxsLXN1Y2Nlc3MiOwogIH0gY2F0Y2ggKGVycikgewogICAgc2V0U3RhdHVzKGVyci5tZXNzYWdlIHx8ICJDb3VsZCBub3Qgc3VibWl0IHlvdXIgYWQuIiwgdHJ1ZSk7CiAgICBzdWJtaXRCdG4uZGlzYWJsZWQgPSBmYWxzZTsKICB9Cn0KCmJpbmRVcGxvYWQoKTsKZG9jdW1lbnQucXVlcnlTZWxlY3RvckFsbCgiW2RhdGEtZ28tc3RlcF0iKS5mb3JFYWNoKChidG4pID0+IGJ0bi5hZGRFdmVudExpc3RlbmVyKCJjbGljayIsICgpID0+IHsKICBjb25zdCBuZXh0ID0gTnVtYmVyKGJ0bi5kYXRhc2V0LmdvU3RlcCk7CiAgaWYgKG5leHQgPiBzdGVwICYmICF2YWxpZGF0ZVN0ZXAoc3RlcCkpIHJldHVybjsKICBzaG93U3RlcChuZXh0KTsKICB3aW5kb3cuc2Nyb2xsVG8oeyB0b3A6IDAsIGJlaGF2aW9yOiAic21vb3RoIiB9KTsKfSkpOwpmb3JtPy5hZGRFdmVudExpc3RlbmVyKCJpbnB1dCIsIHVwZGF0ZVByZXZpZXcpOwpmb3JtPy5hZGRFdmVudExpc3RlbmVyKCJjaGFuZ2UiLCB1cGRhdGVQcmV2aWV3KTsKZm9ybT8uYWRkRXZlbnRMaXN0ZW5lcigic3VibWl0Iiwgc3VibWl0Rm9ybSk7CmxvYWRDYXRlZ29yaWVzKCk7CnVwZGF0ZVByZXZpZXcoKTsK
+// 3-step listing form: photos, product details, seller details, with live preview.
+import { apiFetch } from "./api.js";
+import { initLayout } from "./layout.js";
+import { categories, escapeHtml, formatPrice, categorySlug, fillStaticIcons } from "./ui.js";
+import { categoryArt } from "./icons.js";
+import { prepareImages } from "./image.js";
+
+initLayout();
+fillStaticIcons();
+
+const form = document.getElementById("sell-form");
+const statusEl = document.getElementById("status");
+const submitBtn = document.getElementById("submit-btn");
+const uploadBox = document.getElementById("upload-box");
+const imagesInput = document.getElementById("images");
+const cameraInput = document.getElementById("camera-input");
+const previewsEl = document.getElementById("photo-previews");
+const previewCard = document.getElementById("sell-preview-card");
+const MAX_PHOTOS = 5;
+let photos = [];
+let step = 1;
+
+function val(id) { return document.getElementById(id)?.value.trim() || ""; }
+
+function setStatus(text, isError = false) {
+  if (!statusEl) return;
+  statusEl.textContent = text;
+  statusEl.className = "sell-status" + (isError ? " is-error" : "");
+}
+
+function showStep(n) {
+  step = n;
+  document.querySelectorAll(".sell-step-panel").forEach((el) => { el.hidden = Number(el.dataset.step) !== n; });
+  document.querySelectorAll("[data-step-dot]").forEach((el) => {
+    const s = Number(el.dataset.stepDot);
+    el.classList.toggle("active", s === n);
+    el.classList.toggle("done", s < n);
+  });
+}
+
+function renderPreviews() {
+  if (!previewsEl) return;
+  previewsEl.innerHTML = "";
+  photos.forEach((file, i) => {
+    const url = URL.createObjectURL(file);
+    const el = document.createElement("div");
+    el.className = "photo-preview" + (i === 0 ? " cover" : "");
+    el.innerHTML = `<img src="${url}" alt="Photo ${i + 1}" loading="lazy">${i === 0 ? '<span class="cover-tag">Cover</span>' : ""}<button type="button" aria-label="Remove photo ${i + 1}">×</button>`;
+    el.querySelector("button").addEventListener("click", () => { photos.splice(i, 1); renderPreviews(); updatePreview(); });
+    previewsEl.appendChild(el);
+  });
+}
+
+function addFiles(fileList) {
+  const incoming = [...(fileList || [])].filter((f) => f.type.startsWith("image/"));
+  if (!incoming.length) return;
+  const room = MAX_PHOTOS - photos.length;
+  if (room <= 0) { setStatus("You can add up to 5 photos.", true); return; }
+  photos = [...photos, ...incoming.slice(0, room)];
+  setStatus(incoming.length > room ? `Only the first ${MAX_PHOTOS} photos were added.` : "");
+  renderPreviews();
+  updatePreview();
+}
+
+function bindUpload() {
+  uploadBox?.addEventListener("click", (e) => { if (!e.target.closest("button")) imagesInput?.click(); });
+  uploadBox?.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); imagesInput?.click(); } });
+  uploadBox?.addEventListener("dragover", (e) => { e.preventDefault(); uploadBox.classList.add("dragging"); });
+  uploadBox?.addEventListener("dragleave", () => uploadBox.classList.remove("dragging"));
+  uploadBox?.addEventListener("drop", (e) => { e.preventDefault(); uploadBox.classList.remove("dragging"); addFiles(e.dataTransfer?.files); });
+  imagesInput?.addEventListener("change", () => { addFiles(imagesInput.files); imagesInput.value = ""; });
+  cameraInput?.addEventListener("change", () => { addFiles(cameraInput.files); cameraInput.value = ""; });
+  document.getElementById("gallery-btn")?.addEventListener("click", (e) => { e.stopPropagation(); imagesInput?.click(); });
+  document.getElementById("camera-btn")?.addEventListener("click", (e) => { e.stopPropagation(); cameraInput?.click(); });
+}
+
+function updatePreview() {
+  if (!previewCard) return;
+  const title = val("title") || "Your item title";
+  const price = val("price");
+  const category = val("category");
+  const condition = val("condition") || "Good Used";
+  const city = val("city") || "Islamabad";
+  const area = val("area");
+  const cover = photos[0] ? URL.createObjectURL(photos[0]) : "";
+  previewCard.innerHTML = `<div class="card">
+    <div class="card-media">${cover
+      ? `<img src="${cover}" alt="Cover preview">`
+      : `<div class="media-placeholder">${categoryArt(categorySlug(category))}<span class="media-cat">${escapeHtml(title.slice(0, 28))}</span></div>`
+    }<span class="card-badge">${escapeHtml(condition)}</span></div>
+    <div class="card-body">
+      <h3 class="card-title">${escapeHtml(title)}</h3>
+      <div class="card-category">${escapeHtml(category || "Choose a category")}</div>
+      <div class="card-price">${escapeHtml(formatPrice(price ? Number(price) : null))}</div>
+      <div class="card-meta">${escapeHtml([area, city].filter(Boolean).join(", "))}</div>
+      ${val("seller_name") ? `<div class="card-seller">Listed by ${escapeHtml(val("seller_name"))}</div>` : ""}
+    </div>
+  </div>`;
+}
+
+function validateStep(n) {
+  if (n === 1 && !photos.length) { setStatus("Add at least one photo to continue.", true); return false; }
+  if (n === 2) {
+    if (val("title").length < 4) { setStatus("Please enter a title of at least 4 characters.", true); return false; }
+    if (val("description").length < 10) { setStatus("Please add a short description (at least 10 characters).", true); return false; }
+    if (!val("category")) { setStatus("Please choose a category.", true); return false; }
+  }
+  if (n === 3) {
+    if (val("seller_name").length < 2) { setStatus("Please enter your name.", true); return false; }
+    if (val("seller_phone").length < 7) { setStatus("Please enter a phone number so buyers can reach you.", true); return false; }
+  }
+  setStatus("");
+  return true;
+}
+
+function firstInvalidStep() {
+  if (!photos.length) return 1;
+  if (val("title").length < 4 || val("description").length < 10 || !val("category")) return 2;
+  if (val("seller_name").length < 2 || val("seller_phone").length < 7) return 3;
+  return 0;
+}
+
+async function loadCategories() {
+  const select = document.getElementById("category");
+  if (!select) return;
+  const chosen = select.value;
+  let list = categories.map((c) => c.name);
+  try {
+    const res = await apiFetch("/api/categories");
+    if (res.categories?.length) list = res.categories.map((c) => c.name);
+  } catch {}
+  select.innerHTML = '<option value="">Choose a category</option>' + list.map((n) => `<option value="${escapeHtml(n)}">${escapeHtml(n)}</option>`).join("");
+  if (chosen && list.includes(chosen)) { select.value = chosen; updatePreview(); return; }
+  const preset = new URLSearchParams(location.search.slice(1)).get("category");
+  if (preset) {
+    const match = list.find((n) => n.toLowerCase() === preset.toLowerCase());
+    if (match) select.value = match;
+  }
+  updatePreview();
+}
+
+async function submitForm(e) {
+  e.preventDefault();
+  const bad = firstInvalidStep();
+  if (bad) { showStep(bad); validateStep(bad); return; }
+  submitBtn.disabled = true;
+  setStatus("Preparing photos and submitting…");
+  try {
+    const { originals, thumbs } = await prepareImages(photos, MAX_PHOTOS);
+    const payload = new FormData(form);
+    payload.delete("images");
+    for (const f of originals) payload.append("images", f, "photo.webp");
+    for (const f of thumbs) payload.append("thumbs", f, "thumb.webp");
+    if (!payload.get("whatsapp")) payload.set("whatsapp", String(payload.get("seller_phone") || ""));
+    const result = await apiFetch("/api/listings", { method: "POST", body: payload });
+    form.reset();
+    photos = [];
+    renderPreviews();
+    showStep(1);
+    updatePreview();
+    statusEl.innerHTML = `<strong>Submitted for review — #${escapeHtml(result.id || "")}</strong><p>Our team will check your ad before it appears publicly. For an immediate cash offer, send your photos on WhatsApp.</p><div class="sell-cta-row"><a class="btn btn-primary" href="/buy">Browse stock</a><a class="btn btn-outline" href="/admin">Open moderation queue</a></div>`;
+    statusEl.className = "sell-success";
+  } catch (err) {
+    setStatus(err.message || "Could not submit your ad.", true);
+    submitBtn.disabled = false;
+  }
+}
+
+bindUpload();
+document.querySelectorAll("[data-go-step]").forEach((btn) => btn.addEventListener("click", () => {
+  const next = Number(btn.dataset.goStep);
+  if (next > step && !validateStep(step)) return;
+  showStep(next);
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}));
+form?.addEventListener("input", updatePreview);
+form?.addEventListener("change", updatePreview);
+form?.addEventListener("submit", submitForm);
+loadCategories();
+updatePreview();

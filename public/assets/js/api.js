@@ -1,1 +1,8 @@
-Ly8gU2hhcmVkIEFQSSBjbGllbnQuCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBhcGlGZXRjaChwYXRoLCBvcHRpb25zID0ge30pIHsKICBjb25zdCByZXMgPSBhd2FpdCBmZXRjaChwYXRoLCBvcHRpb25zKTsKICBsZXQgZGF0YTsKICB0cnkgeyBkYXRhID0gYXdhaXQgcmVzLmpzb24oKTsgfSBjYXRjaCB7IGRhdGEgPSB7fTsgfQogIGlmICghcmVzLm9rKSB0aHJvdyBuZXcgRXJyb3IoZGF0YS5lcnJvciB8fCBgUmVxdWVzdCBmYWlsZWQgKCR7cmVzLnN0YXR1c30pYCk7CiAgcmV0dXJuIGRhdGE7Cn0K
+// Shared API client.
+export async function apiFetch(path, options = {}) {
+  const res = await fetch(path, options);
+  let data;
+  try { data = await res.json(); } catch { data = {}; }
+  if (!res.ok) throw new Error(data.error || `Request failed (${res.status})`);
+  return data;
+}

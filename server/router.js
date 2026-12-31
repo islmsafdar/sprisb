@@ -1,1 +1,93 @@
-Ly8gTWFpbiByZXF1ZXN0IHJvdXRlciBmb3IgdGhlIENsb3VkZmxhcmUgV29ya2VyIChzZXJ2ZWQgZnJvbSBfd29ya2VyLmpzIGF0IGJ1aWxkIHRpbWUpLgppbXBvcnQgeyBqc29uLCB3aXRoU2VjdXJpdHlIZWFkZXJzLCBzaXRlVXJsIH0gZnJvbSAiLi9odHRwLmpzIjsKaW1wb3J0IHsgcmVxdWlyZUFkbWluIH0gZnJvbSAiLi9hdXRoLmpzIjsKaW1wb3J0IHsgZ2V0TGlzdGluZ3MsIGdldExpc3RpbmdCeVNsdWcsIGNyZWF0ZUxpc3RpbmcgfSBmcm9tICIuL2xpc3RpbmdzLmpzIjsKaW1wb3J0IHsgZ2V0QWRtaW5MaXN0aW5ncywgdXBkYXRlTGlzdGluZywgZGVsZXRlTGlzdGluZyB9IGZyb20gIi4vYWRtaW4uanMiOwppbXBvcnQgeyByZW5kZXJMaXN0aW5nUGFnZSwgcmVuZGVyU2l0ZW1hcCB9IGZyb20gIi4vcGFnZXMuanMiOwoKY29uc3QgU1RBVElDX0NBQ0hFID0gInB1YmxpYywgbWF4LWFnZT0zNjAwIjsKCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBoYW5kbGVSZXF1ZXN0KHJlcXVlc3QsIGVudiwgY3R4KSB7CiAgY29uc3QgeyBwYXRobmFtZSB9ID0gbmV3IFVSTChyZXF1ZXN0LnVybCk7CiAgbGV0IHJlc3BvbnNlOwoKICB0cnkgewogICAgLy8gLS0tIEFQSSAtLS0KICAgIGlmIChwYXRobmFtZSA9PT0gIi9hcGkvaGVhbHRoIikgewogICAgICBhd2FpdCBlbnYuREIucHJlcGFyZSgiU0VMRUNUIDEiKS5maXJzdCgpOwogICAgICByZXNwb25zZSA9IGpzb24oeyBvazogdHJ1ZSwgZGI6ICJ1cCIgfSk7CiAgICB9IGVsc2UgaWYgKHBhdGhuYW1lID09PSAiL2FwaS9jYXRlZ29yaWVzIikgewogICAgICBjb25zdCB7IHJlc3VsdHMgfSA9IGF3YWl0IGVudi5EQi5wcmVwYXJlKCJTRUxFQ1QgaWQsIG5hbWUsIHNsdWcgRlJPTSBjYXRlZ29yaWVzIE9SREVSIEJZIHNvcnRfb3JkZXIsIG5hbWUiKS5hbGwoKTsKICAgICAgcmVzcG9uc2UgPSBqc29uKHsgY2F0ZWdvcmllczogcmVzdWx0cyB9KTsKICAgIH0gZWxzZSBpZiAocGF0aG5hbWUgPT09ICIvYXBpL2xpc3RpbmdzIiAmJiByZXF1ZXN0Lm1ldGhvZCA9PT0gIkdFVCIpIHsKICAgICAgcmVzcG9uc2UgPSBhd2FpdCBnZXRMaXN0aW5ncyhyZXF1ZXN0LCBlbnYpOwogICAgfSBlbHNlIGlmIChwYXRobmFtZSA9PT0gIi9hcGkvbGlzdGluZ3MiICYmIHJlcXVlc3QubWV0aG9kID09PSAiUE9TVCIpIHsKICAgICAgcmVzcG9uc2UgPSBhd2FpdCBjcmVhdGVMaXN0aW5nKHJlcXVlc3QsIGVudik7CiAgICB9IGVsc2UgaWYgKHBhdGhuYW1lLnN0YXJ0c1dpdGgoIi9hcGkvbGlzdGluZ3MvIikgJiYgcmVxdWVzdC5tZXRob2QgPT09ICJHRVQiKSB7CiAgICAgIGNvbnN0IHNsdWcgPSBkZWNvZGVVUklDb21wb25lbnQocGF0aG5hbWUuc2xpY2UoIi9hcGkvbGlzdGluZ3MvIi5sZW5ndGgpKTsKICAgICAgY29uc3QgaXRlbSA9IGF3YWl0IGdldExpc3RpbmdCeVNsdWcoZW52LCBzbHVnKTsKICAgICAgcmVzcG9uc2UgPSBpdGVtID8ganNvbihpdGVtKSA6IGpzb24oeyBlcnJvcjogIkxpc3Rpbmcgbm90IGZvdW5kIiB9LCA0MDQpOwogICAgfSBlbHNlIGlmIChwYXRobmFtZSA9PT0gIi9hcGkvYWRtaW4vbGlzdGluZ3MiKSB7CiAgICAgIGNvbnN0IGRlbmllZCA9IHJlcXVpcmVBZG1pbihyZXF1ZXN0LCBlbnYpOwogICAgICByZXNwb25zZSA9IGRlbmllZCB8fCAocmVxdWVzdC5tZXRob2QgPT09ICJHRVQiID8gYXdhaXQgZ2V0QWRtaW5MaXN0aW5ncyhyZXF1ZXN0LCBlbnYpIDoganNvbih7IGVycm9yOiAiTWV0aG9kIG5vdCBhbGxvd2VkIiB9LCA0MDUpKTsKICAgIH0gZWxzZSBpZiAocGF0aG5hbWUuc3RhcnRzV2l0aCgiL2FwaS9hZG1pbi9saXN0aW5ncy8iKSkgewogICAgICBjb25zdCBkZW5pZWQgPSByZXF1aXJlQWRtaW4ocmVxdWVzdCwgZW52KTsKICAgICAgaWYgKGRlbmllZCkgcmVzcG9uc2UgPSBkZW5pZWQ7CiAgICAgIGVsc2UgewogICAgICAgIGNvbnN0IGlkID0gcGF0aG5hbWUuc2xpY2UoIi9hcGkvYWRtaW4vbGlzdGluZ3MvIi5sZW5ndGgpOwogICAgICAgIHJlc3BvbnNlID0gcmVxdWVzdC5tZXRob2QgPT09ICJQQVRDSCIgPyBhd2FpdCB1cGRhdGVMaXN0aW5nKHJlcXVlc3QsIGVudiwgaWQpCiAgICAgICAgICA6IHJlcXVlc3QubWV0aG9kID09PSAiREVMRVRFIiA/IGF3YWl0IGRlbGV0ZUxpc3RpbmcoZW52LCBpZCkKICAgICAgICAgIDoganNvbih7IGVycm9yOiAiTWV0aG9kIG5vdCBhbGxvd2VkIiB9LCA0MDUpOwogICAgICB9CiAgICB9CiAgICAvLyAtLS0gU0VPIC8gZHluYW1pYyBwYWdlcyAtLS0KICAgIGVsc2UgaWYgKHBhdGhuYW1lLnN0YXJ0c1dpdGgoIi9pbWcvIikpIHsKICAgICAgY29uc3Qga2V5ID0gZGVjb2RlVVJJQ29tcG9uZW50KHBhdGhuYW1lLnNsaWNlKCIvaW1nLyIubGVuZ3RoKSk7CiAgICAgIGlmICghL15pbWdcL1thLWYwLTktXStcLih3ZWJwfHBuZ3xqcGcpJC8udGVzdChrZXkpKSB7CiAgICAgICAgcmVzcG9uc2UgPSBqc29uKHsgZXJyb3I6ICJJbnZhbGlkIGltYWdlIiB9LCA0MDApOwogICAgICB9IGVsc2UgewogICAgICAgIGNvbnN0IG9iaiA9IGF3YWl0IGVudi5CVUNLRVQuZ2V0KGtleSk7CiAgICAgICAgcmVzcG9uc2UgPSBvYmoKICAgICAgICAgID8gbmV3IFJlc3BvbnNlKG9iai5ib2R5LCB7CiAgICAgICAgICAgICAgaGVhZGVyczogewogICAgICAgICAgICAgICAgImNvbnRlbnQtdHlwZSI6IG9iai5odHRwTWV0YWRhdGE/LmNvbnRlbnRUeXBlIHx8ICJpbWFnZS93ZWJwIiwKICAgICAgICAgICAgICAgICJjYWNoZS1jb250cm9sIjogInB1YmxpYywgbWF4LWFnZT0zMTUzNjAwMCwgaW1tdXRhYmxlIiwKICAgICAgICAgICAgICB9LAogICAgICAgICAgICB9KQogICAgICAgICAgOiBuZXcgUmVzcG9uc2UoIk5vdCBmb3VuZCIsIHsgc3RhdHVzOiA0MDQgfSk7CiAgICAgIH0KICAgIH0KICAgIGVsc2UgaWYgKHBhdGhuYW1lID09PSAiL3NpdGVtYXAueG1sIikgewogICAgICByZXNwb25zZSA9IGF3YWl0IHJlbmRlclNpdGVtYXAoZW52KTsKICAgIH0gZWxzZSBpZiAocGF0aG5hbWUgPT09ICIvcm9ib3RzLnR4dCIpIHsKICAgICAgY29uc3QgYmFzZSA9IHNpdGVVcmwoZW52KTsKICAgICAgcmVzcG9uc2UgPSBuZXcgUmVzcG9uc2UoCiAgICAgICAgYFVzZXItYWdlbnQ6ICpcbkFsbG93OiAvXG5EaXNhbGxvdzogL2FkbWluKlxuRGlzYWxsb3c6IC9hcGkvXG5EaXNhbGxvdzogL3NlbGxcblxuU2l0ZW1hcDogJHtiYXNlfS9zaXRlbWFwLnhtbFxuYCwKICAgICAgICB7IGhlYWRlcnM6IHsgImNvbnRlbnQtdHlwZSI6ICJ0ZXh0L3BsYWluOyBjaGFyc2V0PXV0Zi04IiB9IH0KICAgICAgKTsKICAgIH0gZWxzZSBpZiAocGF0aG5hbWUuc3RhcnRzV2l0aCgiL2xpc3RpbmcvIikpIHsKICAgICAgcmVzcG9uc2UgPSBhd2FpdCByZW5kZXJMaXN0aW5nUGFnZShlbnYsIGRlY29kZVVSSUNvbXBvbmVudChwYXRobmFtZS5zbGljZSgiL2xpc3RpbmcvIi5sZW5ndGgpKSk7CiAgICB9CiAgICAvLyAtLS0gQ2xlYW4gVVJMIHJld3JpdGVzIChhbmQgVHVybnN0aWxlIHNpdGUga2V5IGluamVjdGlvbiBvbiAvc2VsbCkgLS0tCiAgICBlbHNlIGlmIChwYXRobmFtZSA9PT0gIi9idXkiKSB7CiAgICAgIHJlc3BvbnNlID0gYXdhaXQgZW52LkFTU0VUUy5mZXRjaChuZXcgUmVxdWVzdChuZXcgVVJMKCIvaW5kZXguaHRtbCIsIHJlcXVlc3QudXJsKSwgcmVxdWVzdCkpOwogICAgfSBlbHNlIGlmIChwYXRobmFtZSA9PT0gIi9zZWxsIikgewogICAgICByZXNwb25zZSA9IGF3YWl0IGVudi5BU1NFVFMuZmV0Y2gobmV3IFJlcXVlc3QobmV3IFVSTCgiL3NlbGwuaHRtbCIsIHJlcXVlc3QudXJsKSwgcmVxdWVzdCkpOwogICAgICBjb25zdCB0ZXh0ID0gKGF3YWl0IHJlc3BvbnNlLnRleHQoKSkucmVwbGFjZSgiX19UVVJOU1RJTEVfU0lURV9LRVlfXyIsIGVudi5UVVJOU1RJTEVfU0lURV9LRVkgfHwgIiIpOwogICAgICByZXNwb25zZSA9IG5ldyBSZXNwb25zZSh0ZXh0LCB7IGhlYWRlcnM6IHJlc3BvbnNlLmhlYWRlcnMgfSk7CiAgICB9IGVsc2UgaWYgKHBhdGhuYW1lID09PSAiL2FkbWluIikgewogICAgICByZXNwb25zZSA9IGF3YWl0IGVudi5BU1NFVFMuZmV0Y2gobmV3IFJlcXVlc3QobmV3IFVSTCgiL2FkbWluLmh0bWwiLCByZXF1ZXN0LnVybCksIHJlcXVlc3QpKTsKICAgIH0KICAgIC8vIC0tLSBTdGF0aWMgYXNzZXRzIC0tLQogICAgZWxzZSB7CiAgICAgIHJlc3BvbnNlID0gYXdhaXQgZW52LkFTU0VUUy5mZXRjaChyZXF1ZXN0KTsKICAgIH0KICB9IGNhdGNoIChlcnIpIHsKICAgIGNvbnNvbGUuZXJyb3IoIlJlcXVlc3QgZmFpbGVkOiIsIGVycik7CiAgICByZXNwb25zZSA9IGpzb24oeyBlcnJvcjogIkludGVybmFsIHNlcnZlciBlcnJvciIgfSwgNTAwKTsKICB9CgogIGNvbnN0IGhlYWRlcnMgPSB7ICJYLUNvbnRlbnQtVHlwZS1PcHRpb25zIjogIm5vc25pZmYiLCAiUmVmZXJyZXItUG9saWN5IjogInN0cmljdC1vcmlnaW4td2hlbi1jcm9zcy1vcmlnaW4iLCAiWC1GcmFtZS1PcHRpb25zIjogIkRFTlkiIH07CiAgaWYgKHBhdGhuYW1lLnN0YXJ0c1dpdGgoIi9hc3NldHMvIikpIGhlYWRlcnNbIkNhY2hlLUNvbnRyb2wiXSA9IFNUQVRJQ19DQUNIRTsKICByZXR1cm4gd2l0aFNlY3VyaXR5SGVhZGVycyhyZXNwb25zZSwgaGVhZGVycyk7Cn0K
+// Main request router for the Cloudflare Worker (served from _worker.js at build time).
+import { json, withSecurityHeaders, siteUrl } from "./http.js";
+import { requireAdmin } from "./auth.js";
+import { getListings, getListingBySlug, createListing } from "./listings.js";
+import { getAdminListings, updateListing, deleteListing } from "./admin.js";
+import { renderListingPage, renderSitemap } from "./pages.js";
+
+const STATIC_CACHE = "public, max-age=3600";
+
+export async function handleRequest(request, env, ctx) {
+  const { pathname } = new URL(request.url);
+  let response;
+
+  try {
+    // --- API ---
+    if (pathname === "/api/health") {
+      await env.DB.prepare("SELECT 1").first();
+      response = json({ ok: true, db: "up" });
+    } else if (pathname === "/api/categories") {
+      const { results } = await env.DB.prepare("SELECT id, name, slug FROM categories ORDER BY sort_order, name").all();
+      response = json({ categories: results });
+    } else if (pathname === "/api/listings" && request.method === "GET") {
+      response = await getListings(request, env);
+    } else if (pathname === "/api/listings" && request.method === "POST") {
+      response = await createListing(request, env);
+    } else if (pathname.startsWith("/api/listings/") && request.method === "GET") {
+      const slug = decodeURIComponent(pathname.slice("/api/listings/".length));
+      const item = await getListingBySlug(env, slug);
+      response = item ? json(item) : json({ error: "Listing not found" }, 404);
+    } else if (pathname === "/api/admin/listings") {
+      const denied = requireAdmin(request, env);
+      response = denied || (request.method === "GET" ? await getAdminListings(request, env) : json({ error: "Method not allowed" }, 405));
+    } else if (pathname.startsWith("/api/admin/listings/")) {
+      const denied = requireAdmin(request, env);
+      if (denied) response = denied;
+      else {
+        const id = pathname.slice("/api/admin/listings/".length);
+        response = request.method === "PATCH" ? await updateListing(request, env, id)
+          : request.method === "DELETE" ? await deleteListing(env, id)
+          : json({ error: "Method not allowed" }, 405);
+      }
+    }
+    // --- SEO / dynamic pages ---
+    else if (pathname.startsWith("/img/")) {
+      const key = decodeURIComponent(pathname.slice("/img/".length));
+      if (!/^img\/[a-f0-9-]+\.(webp|png|jpg)$/.test(key)) {
+        response = json({ error: "Invalid image" }, 400);
+      } else {
+        const obj = await env.BUCKET.get(key);
+        response = obj
+          ? new Response(obj.body, {
+              headers: {
+                "content-type": obj.httpMetadata?.contentType || "image/webp",
+                "cache-control": "public, max-age=31536000, immutable",
+              },
+            })
+          : new Response("Not found", { status: 404 });
+      }
+    }
+    else if (pathname === "/sitemap.xml") {
+      response = await renderSitemap(env);
+    } else if (pathname === "/robots.txt") {
+      const base = siteUrl(env);
+      response = new Response(
+        `User-agent: *\nAllow: /\nDisallow: /admin*\nDisallow: /api/\nDisallow: /sell\n\nSitemap: ${base}/sitemap.xml\n`,
+        { headers: { "content-type": "text/plain; charset=utf-8" } }
+      );
+    } else if (pathname.startsWith("/listing/")) {
+      response = await renderListingPage(env, decodeURIComponent(pathname.slice("/listing/".length)));
+    }
+    // --- Clean URL rewrites (and Turnstile site key injection on /sell) ---
+    else if (pathname === "/buy") {
+      response = await env.ASSETS.fetch(new Request(new URL("/index.html", request.url), request));
+    } else if (pathname === "/sell") {
+      response = await env.ASSETS.fetch(new Request(new URL("/sell.html", request.url), request));
+      const text = (await response.text()).replace("__TURNSTILE_SITE_KEY__", env.TURNSTILE_SITE_KEY || "");
+      response = new Response(text, { headers: response.headers });
+    } else if (pathname === "/admin") {
+      response = await env.ASSETS.fetch(new Request(new URL("/admin.html", request.url), request));
+    }
+    // --- Static assets ---
+    else {
+      response = await env.ASSETS.fetch(request);
+    }
+  } catch (err) {
+    console.error("Request failed:", err);
+    response = json({ error: "Internal server error" }, 500);
+  }
+
+  const headers = { "X-Content-Type-Options": "nosniff", "Referrer-Policy": "strict-origin-when-cross-origin", "X-Frame-Options": "DENY" };
+  if (pathname.startsWith("/assets/")) headers["Cache-Control"] = STATIC_CACHE;
+  return withSecurityHeaders(response, headers);
+}

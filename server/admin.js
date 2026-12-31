@@ -1,1 +1,43 @@
-Ly8gQWRtaW4gbW9kZXJhdGlvbiBlbmRwb2ludHMuIENsb3VkZmxhcmUgQWNjZXNzIGdhdGVzIC9hcGkvYWRtaW4qIGF0IHRoZSBlZGdlLgoKaW1wb3J0IHsganNvbiB9IGZyb20gIi4vaHR0cC5qcyI7Cgpjb25zdCBTVEFUVVNFUyA9IFsicGVuZGluZyIsICJsaXZlIiwgInNvbGQiLCAicmVqZWN0ZWQiXTsKCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBnZXRBZG1pbkxpc3RpbmdzKHJlcXVlc3QsIGVudikgewogIGNvbnN0IHN0YXR1cyA9IG5ldyBVUkwocmVxdWVzdC51cmwpLnNlYXJjaFBhcmFtcy5nZXQoInN0YXR1cyIpIHx8ICJwZW5kaW5nIjsKICBpZiAoIVNUQVRVU0VTLmluY2x1ZGVzKHN0YXR1cykpIHJldHVybiBqc29uKHsgZXJyb3I6ICJJbnZhbGlkIHN0YXR1cyIgfSwgNDAwKTsKCiAgY29uc3QgeyByZXN1bHRzIH0gPSBhd2FpdCBlbnYuREIucHJlcGFyZSgKICAgIGBTRUxFQ1QgaWQsIHNsdWcsIHRpdGxlLCBwcmljZSwgY2F0ZWdvcnksIGNpdHksIHNlbGxlcl9uYW1lLCBzZWxsZXJfcGhvbmUsIHN0YXR1cywgZmVhdHVyZWQsIGNyZWF0ZWRfYXQKICAgICBGUk9NIGxpc3RpbmdzIFdIRVJFIHN0YXR1cyA9ID8gT1JERVIgQlkgY3JlYXRlZF9hdCBERVNDIExJTUlUIDEwMGAKICApLmJpbmQoc3RhdHVzKS5hbGwoKTsKICByZXR1cm4ganNvbih7IGl0ZW1zOiByZXN1bHRzIH0pOwp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gdXBkYXRlTGlzdGluZyhyZXF1ZXN0LCBlbnYsIGlkKSB7CiAgY29uc3QgYm9keSA9IGF3YWl0IHJlcXVlc3QuanNvbigpOwogIGlmICghYm9keS5zdGF0dXMgJiYgYm9keS5mZWF0dXJlZCA9PT0gdW5kZWZpbmVkKSByZXR1cm4ganNvbih7IGVycm9yOiAiTm90aGluZyB0byB1cGRhdGUiIH0sIDQwMCk7CiAgaWYgKGJvZHkuc3RhdHVzICYmICFTVEFUVVNFUy5pbmNsdWRlcyhib2R5LnN0YXR1cykpIHJldHVybiBqc29uKHsgZXJyb3I6ICJJbnZhbGlkIHN0YXR1cyIgfSwgNDAwKTsKCiAgY29uc3Qgc2V0cyA9IFtdOwogIGNvbnN0IGJpbmRzID0gW107CiAgaWYgKGJvZHkuc3RhdHVzKSB7IHNldHMucHVzaCgic3RhdHVzID0gPyIpOyBiaW5kcy5wdXNoKGJvZHkuc3RhdHVzKTsgfQogIGlmIChib2R5LmZlYXR1cmVkICE9PSB1bmRlZmluZWQpIHsgc2V0cy5wdXNoKCJmZWF0dXJlZCA9ID8iKTsgYmluZHMucHVzaChib2R5LmZlYXR1cmVkID8gMSA6IDApOyB9CiAgYmluZHMucHVzaChOdW1iZXIoaWQpKTsKCiAgY29uc3QgcmVzID0gYXdhaXQgZW52LkRCLnByZXBhcmUoYFVQREFURSBsaXN0aW5ncyBTRVQgJHtzZXRzLmpvaW4oIiwgIil9LCB1cGRhdGVkX2F0ID0gZGF0ZXRpbWUoJ25vdycpIFdIRVJFIGlkID0gP2ApCiAgICAuYmluZCguLi5iaW5kcykucnVuKCk7CiAgcmV0dXJuIHJlcy5tZXRhPy5jaGFuZ2VzID8ganNvbih7IG9rOiB0cnVlIH0pIDoganNvbih7IGVycm9yOiAiTGlzdGluZyBub3QgZm91bmQiIH0sIDQwNCk7Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBkZWxldGVMaXN0aW5nKGVudiwgaWQpIHsKICBjb25zdCBudW1JZCA9IE51bWJlcihpZCk7CiAgY29uc3QgeyByZXN1bHRzOiBpbWFnZXMgfSA9IGF3YWl0IGVudi5EQi5wcmVwYXJlKCJTRUxFQ1QgcjJfa2V5LCB0aHVtYl9rZXkgRlJPTSBpbWFnZXMgV0hFUkUgbGlzdGluZ19pZCA9ID8iKS5iaW5kKG51bUlkKS5hbGwoKTsKICBjb25zdCByZXMgPSBhd2FpdCBlbnYuREIucHJlcGFyZSgiREVMRVRFIEZST00gbGlzdGluZ3MgV0hFUkUgaWQgPSA/IikuYmluZChudW1JZCkucnVuKCk7CiAgaWYgKCFyZXMubWV0YT8uY2hhbmdlcykgcmV0dXJuIGpzb24oeyBlcnJvcjogIkxpc3Rpbmcgbm90IGZvdW5kIiB9LCA0MDQpOwoKICBjb25zdCBrZXlzID0gaW1hZ2VzLmZsYXRNYXAoKGkpID0+IFtpLnIyX2tleSwgaS50aHVtYl9rZXldKTsKICBmb3IgKGNvbnN0IGtleSBvZiBrZXlzKSBpZiAoa2V5KSBhd2FpdCBlbnYuQlVDS0VULmRlbGV0ZShrZXkpOwogIHJldHVybiBqc29uKHsgb2s6IHRydWUsIGRlbGV0ZWRJbWFnZXM6IGtleXMubGVuZ3RoIH0pOwp9Cg==
+// Admin moderation endpoints. Cloudflare Access gates /api/admin* at the edge.
+
+import { json } from "./http.js";
+
+const STATUSES = ["pending", "live", "sold", "rejected"];
+
+export async function getAdminListings(request, env) {
+  const status = new URL(request.url).searchParams.get("status") || "pending";
+  if (!STATUSES.includes(status)) return json({ error: "Invalid status" }, 400);
+
+  const { results } = await env.DB.prepare(
+    `SELECT id, slug, title, price, category, city, seller_name, seller_phone, status, featured, created_at
+     FROM listings WHERE status = ? ORDER BY created_at DESC LIMIT 100`
+  ).bind(status).all();
+  return json({ items: results });
+}
+
+export async function updateListing(request, env, id) {
+  const body = await request.json();
+  if (!body.status && body.featured === undefined) return json({ error: "Nothing to update" }, 400);
+  if (body.status && !STATUSES.includes(body.status)) return json({ error: "Invalid status" }, 400);
+
+  const sets = [];
+  const binds = [];
+  if (body.status) { sets.push("status = ?"); binds.push(body.status); }
+  if (body.featured !== undefined) { sets.push("featured = ?"); binds.push(body.featured ? 1 : 0); }
+  binds.push(Number(id));
+
+  const res = await env.DB.prepare(`UPDATE listings SET ${sets.join(", ")}, updated_at = datetime('now') WHERE id = ?`)
+    .bind(...binds).run();
+  return res.meta?.changes ? json({ ok: true }) : json({ error: "Listing not found" }, 404);
+}
+
+export async function deleteListing(env, id) {
+  const numId = Number(id);
+  const { results: images } = await env.DB.prepare("SELECT r2_key, thumb_key FROM images WHERE listing_id = ?").bind(numId).all();
+  const res = await env.DB.prepare("DELETE FROM listings WHERE id = ?").bind(numId).run();
+  if (!res.meta?.changes) return json({ error: "Listing not found" }, 404);
+
+  const keys = images.flatMap((i) => [i.r2_key, i.thumb_key]);
+  for (const key of keys) if (key) await env.BUCKET.delete(key);
+  return json({ ok: true, deletedImages: keys.length });
+}

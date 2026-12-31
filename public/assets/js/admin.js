@@ -1,1 +1,62 @@
-Ly8gQWRtaW4gbW9kZXJhdGlvbiBxdWV1ZSAocGFnZSBpcyBnYXRlZCBieSBDbG91ZGZsYXJlIEFjY2VzcykuCmltcG9ydCB7IGFwaUZldGNoIH0gZnJvbSAiLi9hcGkuanMiOwppbXBvcnQgeyBpbml0TGF5b3V0IH0gZnJvbSAiLi9sYXlvdXQuanMiOwppbXBvcnQgeyByZW5kZXJTdGF0aWNTZWN0aW9ucywgZXNjYXBlSHRtbCwgZm9ybWF0UHJpY2UgfSBmcm9tICIuL3VpLmpzIjsKCmluaXRMYXlvdXQoKTsKcmVuZGVyU3RhdGljU2VjdGlvbnMoKTsKCmNvbnN0IGxpc3QgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiYWRtaW4tbGlzdCIpOwpjb25zdCBidXR0b25zID0gWy4uLmRvY3VtZW50LnF1ZXJ5U2VsZWN0b3JBbGwoIi50YWJzIGJ1dHRvbiIpXTsKbGV0IGN1cnJlbnQgPSAicGVuZGluZyI7Cgphc3luYyBmdW5jdGlvbiBsb2FkKHN0YXR1cykgewogIGN1cnJlbnQgPSBzdGF0dXM7CiAgYnV0dG9ucy5mb3JFYWNoKChiKSA9PiBiLmNsYXNzTGlzdC50b2dnbGUoImFjdGl2ZSIsIGIuZGF0YXNldC5zdGF0dXMgPT09IHN0YXR1cykpOwogIGxpc3QuaW5uZXJIVE1MID0gIjxwIGNsYXNzPSdtdXRlZCc+TG9hZGluZ+KApjwvcD4iOwogIHRyeSB7CiAgICBjb25zdCB7IGl0ZW1zIH0gPSBhd2FpdCBhcGlGZXRjaChgL2FwaS9hZG1pbi9saXN0aW5ncz9zdGF0dXM9JHtzdGF0dXN9YCk7CiAgICBpZiAoIWl0ZW1zLmxlbmd0aCkgeyBsaXN0LmlubmVySFRNTCA9IGA8cCBjbGFzcz0ibXV0ZWQiPk5vICR7c3RhdHVzfSBsaXN0aW5ncy48L3A+YDsgcmV0dXJuOyB9CiAgICBsaXN0LmlubmVySFRNTCA9IGl0ZW1zLm1hcCgoaXRlbSkgPT4gYAogICAgICA8ZGl2IGNsYXNzPSJhZG1pbi1yb3ciIGRhdGEtaWQ9IiR7aXRlbS5pZH0iPgogICAgICAgIDxkaXY+CiAgICAgICAgICA8c3Ryb25nPiR7ZXNjYXBlSHRtbChpdGVtLnRpdGxlKX08L3N0cm9uZz4g4oCUICR7ZXNjYXBlSHRtbChmb3JtYXRQcmljZShpdGVtLnByaWNlKSl9PGJyPgogICAgICAgICAgPHNwYW4gY2xhc3M9Im11dGVkIj4ke2VzY2FwZUh0bWwoaXRlbS5jYXRlZ29yeSl9IMK3ICR7ZXNjYXBlSHRtbChpdGVtLmNpdHkpfSDCtyAke2VzY2FwZUh0bWwoaXRlbS5zZWxsZXJfbmFtZSl9IMK3ICR7ZXNjYXBlSHRtbChpdGVtLnNlbGxlcl9waG9uZSB8fCAiIil9PC9zcGFuPgogICAgICAgIDwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImFkbWluLWFjdGlvbnMiPgogICAgICAgICAgJHtzdGF0dXMgIT09ICJsaXZlIiA/ICc8YnV0dG9uIGNsYXNzPSJidG4tc21hbGwiIGRhdGEtYWN0aW9uPSJsaXZlIj5BcHByb3ZlPC9idXR0b24+JyA6ICIifQogICAgICAgICAgJHtzdGF0dXMgIT09ICJzb2xkIiA/ICc8YnV0dG9uIGNsYXNzPSJidG4tc21hbGwiIGRhdGEtYWN0aW9uPSJzb2xkIj5NYXJrIHNvbGQ8L2J1dHRvbj4nIDogIiJ9CiAgICAgICAgICAke3N0YXR1cyAhPT0gInJlamVjdGVkIiA/ICc8YnV0dG9uIGNsYXNzPSJidG4tc21hbGwiIGRhdGEtYWN0aW9uPSJyZWplY3RlZCI+UmVqZWN0PC9idXR0b24+JyA6ICIifQogICAgICAgICAgPGJ1dHRvbiBjbGFzcz0iYnRuLWRhbmdlciIgZGF0YS1hY3Rpb249ImRlbGV0ZSI+RGVsZXRlPC9idXR0b24+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvZGl2PmApLmpvaW4oIiIpOwogIH0gY2F0Y2ggKGVycikgewogICAgbGlzdC5pbm5lckhUTUwgPSBgPHAgc3R5bGU9ImNvbG9yOnZhcigtLWNyaXRpY2FsKSI+JHtlc2NhcGVIdG1sKGVyci5tZXNzYWdlKX08L3A+YDsKICB9Cn0KCmxpc3QuYWRkRXZlbnRMaXN0ZW5lcigiY2xpY2siLCBhc3luYyAoZSkgPT4gewogIGNvbnN0IGJ0biA9IGUudGFyZ2V0LmNsb3Nlc3QoImJ1dHRvbltkYXRhLWFjdGlvbl0iKTsKICBpZiAoIWJ0bikgcmV0dXJuOwogIGNvbnN0IGlkID0gYnRuLmNsb3Nlc3QoIi5hZG1pbi1yb3ciKS5kYXRhc2V0LmlkOwogIGNvbnN0IGFjdGlvbiA9IGJ0bi5kYXRhc2V0LmFjdGlvbjsKICBpZiAoYWN0aW9uICE9PSAiZGVsZXRlIiAmJiAhY29uZmlybShgU2V0IGxpc3RpbmcgIyR7aWR9IHRvICR7YWN0aW9ufT9gKSkgcmV0dXJuOwogIGlmIChhY3Rpb24gPT09ICJkZWxldGUiICYmICFjb25maXJtKGBQZXJtYW5lbnRseSBkZWxldGUgbGlzdGluZyAjJHtpZH0gYW5kIGl0cyBpbWFnZXM/YCkpIHJldHVybjsKCiAgYnRuLmRpc2FibGVkID0gdHJ1ZTsKICB0cnkgewogICAgaWYgKGFjdGlvbiA9PT0gImRlbGV0ZSIpIGF3YWl0IGFwaUZldGNoKGAvYXBpL2FkbWluL2xpc3RpbmdzLyR7aWR9YCwgeyBtZXRob2Q6ICJERUxFVEUiIH0pOwogICAgZWxzZSBhd2FpdCBhcGlGZXRjaChgL2FwaS9hZG1pbi9saXN0aW5ncy8ke2lkfWAsIHsKICAgICAgbWV0aG9kOiAiUEFUQ0giLAogICAgICBoZWFkZXJzOiB7ICJjb250ZW50LXR5cGUiOiAiYXBwbGljYXRpb24vanNvbiIgfSwKICAgICAgYm9keTogSlNPTi5zdHJpbmdpZnkoeyBzdGF0dXM6IGFjdGlvbiB9KSwKICAgIH0pOwogICAgbG9hZChjdXJyZW50KTsKICB9IGNhdGNoIChlcnIpIHsKICAgIGFsZXJ0KGVyci5tZXNzYWdlKTsKICAgIGJ0bi5kaXNhYmxlZCA9IGZhbHNlOwogIH0KfSk7CgpidXR0b25zLmZvckVhY2goKGIpID0+IGIuYWRkRXZlbnRMaXN0ZW5lcigiY2xpY2siLCAoKSA9PiBsb2FkKGIuZGF0YXNldC5zdGF0dXMpKSk7CmxvYWQoInBlbmRpbmciKTsK
+// Admin moderation queue (page is gated by Cloudflare Access).
+import { apiFetch } from "./api.js";
+import { initLayout } from "./layout.js";
+import { renderStaticSections, escapeHtml, formatPrice } from "./ui.js";
+
+initLayout();
+renderStaticSections();
+
+const list = document.getElementById("admin-list");
+const buttons = [...document.querySelectorAll(".tabs button")];
+let current = "pending";
+
+async function load(status) {
+  current = status;
+  buttons.forEach((b) => b.classList.toggle("active", b.dataset.status === status));
+  list.innerHTML = "<p class='muted'>Loading…</p>";
+  try {
+    const { items } = await apiFetch(`/api/admin/listings?status=${status}`);
+    if (!items.length) { list.innerHTML = `<p class="muted">No ${status} listings.</p>`; return; }
+    list.innerHTML = items.map((item) => `
+      <div class="admin-row" data-id="${item.id}">
+        <div>
+          <strong>${escapeHtml(item.title)}</strong> — ${escapeHtml(formatPrice(item.price))}<br>
+          <span class="muted">${escapeHtml(item.category)} · ${escapeHtml(item.city)} · ${escapeHtml(item.seller_name)} · ${escapeHtml(item.seller_phone || "")}</span>
+        </div>
+        <div class="admin-actions">
+          ${status !== "live" ? '<button class="btn-small" data-action="live">Approve</button>' : ""}
+          ${status !== "sold" ? '<button class="btn-small" data-action="sold">Mark sold</button>' : ""}
+          ${status !== "rejected" ? '<button class="btn-small" data-action="rejected">Reject</button>' : ""}
+          <button class="btn-danger" data-action="delete">Delete</button>
+        </div>
+      </div>`).join("");
+  } catch (err) {
+    list.innerHTML = `<p style="color:var(--critical)">${escapeHtml(err.message)}</p>`;
+  }
+}
+
+list.addEventListener("click", async (e) => {
+  const btn = e.target.closest("button[data-action]");
+  if (!btn) return;
+  const id = btn.closest(".admin-row").dataset.id;
+  const action = btn.dataset.action;
+  if (action !== "delete" && !confirm(`Set listing #${id} to ${action}?`)) return;
+  if (action === "delete" && !confirm(`Permanently delete listing #${id} and its images?`)) return;
+
+  btn.disabled = true;
+  try {
+    if (action === "delete") await apiFetch(`/api/admin/listings/${id}`, { method: "DELETE" });
+    else await apiFetch(`/api/admin/listings/${id}`, {
+      method: "PATCH",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ status: action }),
+    });
+    load(current);
+  } catch (err) {
+    alert(err.message);
+    btn.disabled = false;
+  }
+});
+
+buttons.forEach((b) => b.addEventListener("click", () => load(b.dataset.status)));
+load("pending");

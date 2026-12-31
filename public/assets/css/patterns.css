@@ -1,1 +1,110 @@
-LyogUHVyZS1DU1MgYmFja2dyb3VuZCBwYXR0ZXJucyBhbmQgZGVjb3JhdGl2ZSB0ZXh0dXJlcyAobm8gaW1hZ2UgYXNzZXRzIHJlcXVpcmVkKS4gKi8KCi5wYXR0ZXJuLWRvdHMgewogIGJhY2tncm91bmQtaW1hZ2U6IHJhZGlhbC1ncmFkaWVudChjdXJyZW50Q29sb3IgMC43cHgsIHRyYW5zcGFyZW50IDAuN3B4KTsKICBiYWNrZ3JvdW5kLXNpemU6IDE4cHggMThweDsKICBvcGFjaXR5OiAwLjA4OwogIHBvaW50ZXItZXZlbnRzOiBub25lOwp9CgoucGF0dGVybi1ncmlkIHsKICBiYWNrZ3JvdW5kLWltYWdlOgogICAgbGluZWFyLWdyYWRpZW50KHRvIHJpZ2h0LCBjdXJyZW50Q29sb3IgMXB4LCB0cmFuc3BhcmVudCAxcHgpLAogICAgbGluZWFyLWdyYWRpZW50KHRvIGJvdHRvbSwgY3VycmVudENvbG9yIDFweCwgdHJhbnNwYXJlbnQgMXB4KTsKICBiYWNrZ3JvdW5kLXNpemU6IDMycHggMzJweDsKICBvcGFjaXR5OiAwLjA2OwogIHBvaW50ZXItZXZlbnRzOiBub25lOwp9CgoucGF0dGVybi1kaWFnb25hbCB7CiAgYmFja2dyb3VuZC1pbWFnZTogcmVwZWF0aW5nLWxpbmVhci1ncmFkaWVudCgtNDVkZWcsIGN1cnJlbnRDb2xvciAwLCBjdXJyZW50Q29sb3IgMXB4LCB0cmFuc3BhcmVudCAxcHgsIHRyYW5zcGFyZW50IDEycHgpOwogIG9wYWNpdHk6IDAuMDY7CiAgcG9pbnRlci1ldmVudHM6IG5vbmU7Cn0KCi5wYXR0ZXJuLXJpbmdzIHsKICBiYWNrZ3JvdW5kLWltYWdlOiByYWRpYWwtZ3JhZGllbnQoY2lyY2xlIGF0IGNlbnRlciwgdHJhbnNwYXJlbnQgMzJweCwgY3VycmVudENvbG9yIDMzcHgsIGN1cnJlbnRDb2xvciAzNHB4LCB0cmFuc3BhcmVudCAzNXB4KTsKICBiYWNrZ3JvdW5kLXNpemU6IDk2cHggOTZweDsKICBvcGFjaXR5OiAwLjA2OwogIHBvaW50ZXItZXZlbnRzOiBub25lOwp9CgovKiBFZGl0b3JpYWwgZGFyayBzdXJmYWNlIHVzZWQgaW4gdGhlIGRlYWxlciBwcm9vZiBiYW5kIGFuZCBjYXJvdXNlbCAqLwouc3VyZmFjZS1pbmsgewogIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWluayk7CiAgYmFja2dyb3VuZC1pbWFnZToKICAgIHJhZGlhbC1ncmFkaWVudChlbGxpcHNlIDgwJSA2MCUgYXQgODUlIDEwJSwgY29sb3ItbWl4KGluIG9rbGFiLCB2YXIoLS1idXkpIDI2JSwgdHJhbnNwYXJlbnQpLCB0cmFuc3BhcmVudCA3MCUpLAogICAgcmFkaWFsLWdyYWRpZW50KGVsbGlwc2UgNjAlIDcwJSBhdCAxMCUgOTUlLCBjb2xvci1taXgoaW4gb2tsYWIsIHZhcigtLWdvbGQtaW5rKSAxMiUsIHRyYW5zcGFyZW50KSwgdHJhbnNwYXJlbnQgNzAlKTsKICBjb2xvcjogdmFyKC0tb24taW5rKTsKICBwb3NpdGlvbjogcmVsYXRpdmU7CiAgaXNvbGF0aW9uOiBpc29sYXRlOwp9Ci5zdXJmYWNlLWluayAucGF0dGVybi1ncmlkLAouc3VyZmFjZS1pbmsgLnBhdHRlcm4tZG90cyB7IHBvc2l0aW9uOiBhYnNvbHV0ZTsgaW5zZXQ6IDA7IHotaW5kZXg6IC0xOyBjb2xvcjogdmFyKC0tb24taW5rKTsgfQoKLyogU29mdCB0aW50ZWQgYmFubmVyIHN1cmZhY2VzICovCi5zdXJmYWNlLWJ1eSB7CiAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tYnV5LXNvZnQpOwogIGJhY2tncm91bmQtaW1hZ2U6IHJhZGlhbC1ncmFkaWVudChjaXJjbGUgYXQgOTAlIDE1JSwgY29sb3ItbWl4KGluIG9rbGFiLCB2YXIoLS1idXkpIDE4JSwgdHJhbnNwYXJlbnQpLCB0cmFuc3BhcmVudCA2MCUpOwp9Ci5zdXJmYWNlLWdvbGQgewogIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWdvbGQtc29mdCk7CiAgYmFja2dyb3VuZC1pbWFnZTogcmFkaWFsLWdyYWRpZW50KGNpcmNsZSBhdCA5MCUgMTAlLCBjb2xvci1taXgoaW4gb2tsYWIsIHZhcigtLWdvbGQtaW5rKSAxOCUsIHRyYW5zcGFyZW50KSwgdHJhbnNwYXJlbnQgNjAlKTsKfQouc3VyZmFjZS1zdWNjZXNzIHsKICBiYWNrZ3JvdW5kLWNvbG9yOiB2YXIoLS1zdWNjZXNzLXNvZnQpOwogIGJhY2tncm91bmQtaW1hZ2U6IHJhZGlhbC1ncmFkaWVudChjaXJjbGUgYXQgOTAlIDEwJSwgY29sb3ItbWl4KGluIG9rbGFiLCB2YXIoLS1zdWNjZXNzKSAxNiUsIHRyYW5zcGFyZW50KSwgdHJhbnNwYXJlbnQgNjAlKTsKfQoKLyogUGxhY2Vob2xkZXIgdGlsZSBmb3IgbGlzdGluZ3Mgd2hlbiBubyBwaG90byBpcyBzdXBwbGllZCAqLwoubWVkaWEtcGxhY2Vob2xkZXIgewogIGJhY2tncm91bmQtY29sb3I6IHZhcigtLW11dGVkKTsKICBiYWNrZ3JvdW5kLWltYWdlOgogICAgcmFkaWFsLWdyYWRpZW50KGNpcmNsZSBhdCA1MCUgNDUlLCBjb2xvci1taXgoaW4gb2tsYWIsIHZhcigtLWJ1eSkgMTIlLCB0cmFuc3BhcmVudCksIHRyYW5zcGFyZW50IDY1JSksCiAgICByZXBlYXRpbmctbGluZWFyLWdyYWRpZW50KC00NWRlZywgdHJhbnNwYXJlbnQgMCAxMHB4LCBjb2xvci1taXgoaW4gb2tsYWIsIHZhcigtLWJvcmRlci1zdHJvbmcpIDE4JSwgdHJhbnNwYXJlbnQpIDEwcHggMTFweCk7CiAgY29sb3I6IHZhcigtLW11dGVkLWZvcmVncm91bmQpOwogIGRpc3BsYXk6IGdyaWQ7CiAgcGxhY2UtaXRlbXM6IGNlbnRlcjsKICB3aWR0aDogMTAwJTsKICBoZWlnaHQ6IDEwMCU7Cn0KCi8qIFJvdW5kIHZlY3RvciBhcnQgdXNlZCBieSB0aGUgcXVpY2sgY2F0ZWdvcnkgdGlsZXMgYW5kIGxpc3RpbmcgcGxhY2Vob2xkZXJzICovCi5jYXQtYXJ0IHsgd2lkdGg6IDQyJTsgaGVpZ2h0OiA0MiU7IGRpc3BsYXk6IGJsb2NrOyBtYXJnaW46IGF1dG87IGNvbG9yOiB2YXIoLS1jYXQtaW5rLCB2YXIoLS1idXkpKTsgfQpbZGF0YS1jYXRdIHsgLS1jYXQtYmc6IHZhcigtLW11dGVkKTsgLS1jYXQtaW5rOiB2YXIoLS1idXkpOyB9CltkYXRhLWNhdD0iYWlyLWNvbmRpdGlvbmVycyJdIHsgLS1jYXQtYmc6IGxpbmVhci1ncmFkaWVudCgxNDVkZWcsI2Q1ZWNmNywjOWRjOWRmKTsgLS1jYXQtaW5rOiAjMjY1YzdhOyB9CltkYXRhLWNhdD0icmVmcmlnZXJhdG9ycyJdIHsgLS1jYXQtYmc6IGxpbmVhci1ncmFkaWVudCgxNDVkZWcsI2UyZWNmNSwjYjVjZmUyKTsgLS1jYXQtaW5rOiAjMzE1Yjc4OyB9CltkYXRhLWNhdD0id2FzaGluZy1tYWNoaW5lcyJdIHsgLS1jYXQtYmc6IGxpbmVhci1ncmFkaWVudCgxNDVkZWcsI2Q4ZjBlYywjOWZkMGM4KTsgLS1jYXQtaW5rOiAjMjI1ZTU3OyB9CltkYXRhLWNhdD0ia2l0Y2hlbi1hcHBsaWFuY2VzIl0geyAtLWNhdC1iZzogbGluZWFyLWdyYWRpZW50KDE0NWRlZywjZjdlNmQ4LCNlMmJmYTUpOyAtLWNhdC1pbms6ICM3YjRjMzA7IH0KW2RhdGEtY2F0PSJsZWQtdHYiXSB7IC0tY2F0LWJnOiBsaW5lYXItZ3JhZGllbnQoMTQ1ZGVnLCNkZmU1ZjYsI2FlYmRlMyk7IC0tY2F0LWluazogIzNhNGE4MDsgfQpbZGF0YS1jYXQ9ImxhcHRvcHMtY29tcHV0ZXJzIl0geyAtLWNhdC1iZzogbGluZWFyLWdyYWRpZW50KDE0NWRlZywjZTVlOWY0LCNiOGM1ZTApOyAtLWNhdC1pbms6ICMzYTRiNzM7IH0KW2RhdGEtY2F0PSJtb2JpbGVzLXRhYmxldHMiXSB7IC0tY2F0LWJnOiBsaW5lYXItZ3JhZGllbnQoMTQ1ZGVnLCNlY2UwZjYsI2NiYjRlMyk7IC0tY2F0LWluazogIzViM2Y4MDsgfQpbZGF0YS1jYXQ9ImNhbWVyYXMtZ2FtaW5nIl0geyAtLWNhdC1iZzogbGluZWFyLWdyYWRpZW50KDE0NWRlZywjZGZlZGRkLCNhZGQwYWEpOyAtLWNhdC1pbms6ICMzNTVlMzU7IH0KW2RhdGEtY2F0PSJob21lLWZ1cm5pdHVyZSJdLCBbZGF0YS1jYXQ9InNvZmFzLWxpdmluZy1yb29tIl0geyAtLWNhdC1iZzogbGluZWFyLWdyYWRpZW50KDE0NWRlZywjZjVlNWRhLCNkZmJkYTIpOyAtLWNhdC1pbms6ICM3YzRkMzA7IH0KW2RhdGEtY2F0PSJvZmZpY2UtZnVybml0dXJlIl0geyAtLWNhdC1iZzogbGluZWFyLWdyYWRpZW50KDE0NWRlZywjZTllOWRmLCNjOWM5YjQpOyAtLWNhdC1pbms6ICM1NjU3NDI7IH0KW2RhdGEtY2F0PSJnZW5lcmF0b3JzLXVwcy1zb2xhciJdIHsgLS1jYXQtYmc6IGxpbmVhci1ncmFkaWVudCgxNDVkZWcsI2Y3ZWZkOCwjZTVjZjkxKTsgLS1jYXQtaW5rOiAjN2E1YzE1OyB9CltkYXRhLWNhdD0iZ3ltLWZpdG5lc3MiXSB7IC0tY2F0LWJnOiBsaW5lYXItZ3JhZGllbnQoMTQ1ZGVnLCNkZmVkZjAsI2FjY2NkNCk7IC0tY2F0LWluazogIzJjNTg2NTsgfQpbZGF0YS1jYXQ9ImFsbCJdIHsgLS1jYXQtYmc6IGxpbmVhci1ncmFkaWVudCgxNDVkZWcsI2YzZTRlNywjZGZiY2MzKTsgLS1jYXQtaW5rOiAjN2UzYjQ3OyB9Ci5xdWljay1jYXQtYXJ0W2RhdGEtY2F0XSwgLm1lZGlhLXBsYWNlaG9sZGVyW2RhdGEtY2F0XSB7IGJhY2tncm91bmQ6IHZhcigtLWNhdC1iZyk7IH0KLnF1aWNrLWNhdC1hcnRbZGF0YS1jYXRdIHsgZGlzcGxheTogZ3JpZDsgcGxhY2UtaXRlbXM6IGNlbnRlcjsgfQoubWVkaWEtcGxhY2Vob2xkZXJbZGF0YS1jYXRdIHsgZGlzcGxheTogZ3JpZDsgcGxhY2UtaXRlbXM6IGNlbnRlcjsgfQoKLyogQ2Fyb3VzZWwgZGVjb3JhdGl2ZSB2ZWN0b3Igc2NlbmUgKi8KLmJhbm5lci1hcnQgeyBwb3NpdGlvbjogYWJzb2x1dGU7IGluc2V0OiAwOyB3aWR0aDogMTAwJTsgaGVpZ2h0OiAxMDAlOyBvYmplY3QtZml0OiBjb3ZlcjsgfQoKLyogU2Nyb2xsaW5nIGJyYW5kIG1hcnF1ZWUgKi8KLm1hcnF1ZWUgeyBvdmVyZmxvdzogY2xpcDsgb3ZlcmZsb3cteDogY2xpcDsgd2lkdGg6IDEwMCU7IG1heC13aWR0aDogMTAwJTsgbWFzay1pbWFnZTogbGluZWFyLWdyYWRpZW50KDkwZGVnLCB0cmFuc3BhcmVudCwgIzAwMCA2JSwgIzAwMCA5NCUsIHRyYW5zcGFyZW50KTsgfQouYnJhbmQtc3RyaXAgeyBvdmVyZmxvdzogY2xpcDsgbWF4LXdpZHRoOiAxMDAlOyB9Ci5tYXJxdWVlLXRyYWNrIHsgZGlzcGxheTogZmxleDsgZ2FwOiA0NHB4OyB3aWR0aDogbWF4LWNvbnRlbnQ7IGFuaW1hdGlvbjogbWFycXVlZSAzOHMgbGluZWFyIGluZmluaXRlOyB9Ci5tYXJxdWVlOmhvdmVyIC5tYXJxdWVlLXRyYWNrIHsgYW5pbWF0aW9uLXBsYXktc3RhdGU6IHBhdXNlZDsgfQpAa2V5ZnJhbWVzIG1hcnF1ZWUgeyBmcm9tIHsgdHJhbnNmb3JtOiB0cmFuc2xhdGVYKDApOyB9IHRvIHsgdHJhbnNmb3JtOiB0cmFuc2xhdGVYKC01MCUpOyB9IH0KCkBrZXlmcmFtZXMgcHVsc2UtcmluZyB7CiAgMCUgeyB0cmFuc2Zvcm06IHNjYWxlKDAuOSk7IG9wYWNpdHk6IDAuODsgfQogIDcwJSB7IHRyYW5zZm9ybTogc2NhbGUoMS44KTsgb3BhY2l0eTogMDsgfQogIDEwMCUgeyB0cmFuc2Zvcm06IHNjYWxlKDEuOCk7IG9wYWNpdHk6IDA7IH0KfQpAa2V5ZnJhbWVzIHNsaWRlLXVwIHsKICBmcm9tIHsgb3BhY2l0eTogMDsgdHJhbnNmb3JtOiB0cmFuc2xhdGVZKDEwcHgpOyB9CiAgdG8geyBvcGFjaXR5OiAxOyB0cmFuc2Zvcm06IHRyYW5zbGF0ZVkoMCk7IH0KfQo=
+/* Pure-CSS background patterns and decorative textures (no image assets required). */
+
+.pattern-dots {
+  background-image: radial-gradient(currentColor 0.7px, transparent 0.7px);
+  background-size: 18px 18px;
+  opacity: 0.08;
+  pointer-events: none;
+}
+
+.pattern-grid {
+  background-image:
+    linear-gradient(to right, currentColor 1px, transparent 1px),
+    linear-gradient(to bottom, currentColor 1px, transparent 1px);
+  background-size: 32px 32px;
+  opacity: 0.06;
+  pointer-events: none;
+}
+
+.pattern-diagonal {
+  background-image: repeating-linear-gradient(-45deg, currentColor 0, currentColor 1px, transparent 1px, transparent 12px);
+  opacity: 0.06;
+  pointer-events: none;
+}
+
+.pattern-rings {
+  background-image: radial-gradient(circle at center, transparent 32px, currentColor 33px, currentColor 34px, transparent 35px);
+  background-size: 96px 96px;
+  opacity: 0.06;
+  pointer-events: none;
+}
+
+/* Editorial dark surface used in the dealer proof band and carousel */
+.surface-ink {
+  background-color: var(--ink);
+  background-image:
+    radial-gradient(ellipse 80% 60% at 85% 10%, color-mix(in oklab, var(--buy) 26%, transparent), transparent 70%),
+    radial-gradient(ellipse 60% 70% at 10% 95%, color-mix(in oklab, var(--gold-ink) 12%, transparent), transparent 70%);
+  color: var(--on-ink);
+  position: relative;
+  isolation: isolate;
+}
+.surface-ink .pattern-grid,
+.surface-ink .pattern-dots { position: absolute; inset: 0; z-index: -1; color: var(--on-ink); }
+
+/* Soft tinted banner surfaces */
+.surface-buy {
+  background-color: var(--buy-soft);
+  background-image: radial-gradient(circle at 90% 15%, color-mix(in oklab, var(--buy) 18%, transparent), transparent 60%);
+}
+.surface-gold {
+  background-color: var(--gold-soft);
+  background-image: radial-gradient(circle at 90% 10%, color-mix(in oklab, var(--gold-ink) 18%, transparent), transparent 60%);
+}
+.surface-success {
+  background-color: var(--success-soft);
+  background-image: radial-gradient(circle at 90% 10%, color-mix(in oklab, var(--success) 16%, transparent), transparent 60%);
+}
+
+/* Placeholder tile for listings when no photo is supplied */
+.media-placeholder {
+  background-color: var(--muted);
+  background-image:
+    radial-gradient(circle at 50% 45%, color-mix(in oklab, var(--buy) 12%, transparent), transparent 65%),
+    repeating-linear-gradient(-45deg, transparent 0 10px, color-mix(in oklab, var(--border-strong) 18%, transparent) 10px 11px);
+  color: var(--muted-foreground);
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+/* Round vector art used by the quick category tiles and listing placeholders */
+.cat-art { width: 42%; height: 42%; display: block; margin: auto; color: var(--cat-ink, var(--buy)); }
+[data-cat] { --cat-bg: var(--muted); --cat-ink: var(--buy); }
+[data-cat="air-conditioners"] { --cat-bg: linear-gradient(145deg,#d5ecf7,#9dc9df); --cat-ink: #265c7a; }
+[data-cat="refrigerators"] { --cat-bg: linear-gradient(145deg,#e2ecf5,#b5cfe2); --cat-ink: #315b78; }
+[data-cat="washing-machines"] { --cat-bg: linear-gradient(145deg,#d8f0ec,#9fd0c8); --cat-ink: #225e57; }
+[data-cat="kitchen-appliances"] { --cat-bg: linear-gradient(145deg,#f7e6d8,#e2bfa5); --cat-ink: #7b4c30; }
+[data-cat="led-tv"] { --cat-bg: linear-gradient(145deg,#dfe5f6,#aebde3); --cat-ink: #3a4a80; }
+[data-cat="laptops-computers"] { --cat-bg: linear-gradient(145deg,#e5e9f4,#b8c5e0); --cat-ink: #3a4b73; }
+[data-cat="mobiles-tablets"] { --cat-bg: linear-gradient(145deg,#ece0f6,#cbb4e3); --cat-ink: #5b3f80; }
+[data-cat="cameras-gaming"] { --cat-bg: linear-gradient(145deg,#dfeddd,#add0aa); --cat-ink: #355e35; }
+[data-cat="home-furniture"], [data-cat="sofas-living-room"] { --cat-bg: linear-gradient(145deg,#f5e5da,#dfbda2); --cat-ink: #7c4d30; }
+[data-cat="office-furniture"] { --cat-bg: linear-gradient(145deg,#e9e9df,#c9c9b4); --cat-ink: #565742; }
+[data-cat="generators-ups-solar"] { --cat-bg: linear-gradient(145deg,#f7efd8,#e5cf91); --cat-ink: #7a5c15; }
+[data-cat="gym-fitness"] { --cat-bg: linear-gradient(145deg,#dfedf0,#acccd4); --cat-ink: #2c5865; }
+[data-cat="all"] { --cat-bg: linear-gradient(145deg,#f3e4e7,#dfbcc3); --cat-ink: #7e3b47; }
+.quick-cat-art[data-cat], .media-placeholder[data-cat] { background: var(--cat-bg); }
+.quick-cat-art[data-cat] { display: grid; place-items: center; }
+.media-placeholder[data-cat] { display: grid; place-items: center; }
+
+/* Carousel decorative vector scene */
+.banner-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* Scrolling brand marquee */
+.marquee { overflow: clip; overflow-x: clip; width: 100%; max-width: 100%; mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.brand-strip { overflow: clip; max-width: 100%; }
+.marquee-track { display: flex; gap: 44px; width: max-content; animation: marquee 38s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.9); opacity: 0.8; }
+  70% { transform: scale(1.8); opacity: 0; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

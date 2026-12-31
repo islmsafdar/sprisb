@@ -1,1 +1,57 @@
-Ly8gQWRtaW4gdmVyaWZpY2F0aW9uLCBUdXJuc3RpbGUsIGFuZCBJUC1iYXNlZCByYXRlIGxpbWl0aW5nLgoKaW1wb3J0IHsganNvbiB9IGZyb20gIi4vaHR0cC5qcyI7CgpleHBvcnQgZnVuY3Rpb24gZ2V0Q2xpZW50SXAocmVxdWVzdCkgewogIHJldHVybiAoCiAgICByZXF1ZXN0LmhlYWRlcnMuZ2V0KCJjZi1jb25uZWN0aW5nLWlwIikgfHwKICAgIHJlcXVlc3QuaGVhZGVycy5nZXQoIngtZm9yd2FyZGVkLWZvciIpPy5zcGxpdCgiLCIpWzBdLnRyaW0oKSB8fAogICAgInVua25vd24iCiAgKTsKfQoKYXN5bmMgZnVuY3Rpb24gaGFzaElwKGlwKSB7CiAgY29uc3QgZGF0YSA9IG5ldyBUZXh0RW5jb2RlcigpLmVuY29kZShTdHJpbmcoaXApKTsKICBjb25zdCBkaWdlc3QgPSBhd2FpdCBjcnlwdG8uc3VidGxlLmRpZ2VzdCgiU0hBLTI1NiIsIGRhdGEpOwogIHJldHVybiBbLi4ubmV3IFVpbnQ4QXJyYXkoZGlnZXN0KV0ubWFwKChiKSA9PiBiLnRvU3RyaW5nKDE2KS5wYWRTdGFydCgyLCAiMCIpKS5qb2luKCIiKTsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHZlcmlmeVR1cm5zdGlsZSh0b2tlbiwgc2VjcmV0LCBpcCkgewogIGlmICghc2VjcmV0KSByZXR1cm4gdHJ1ZTsgLy8gbG9jYWwgZGV2IHdpdGhvdXQgVHVybnN0aWxlCiAgaWYgKCF0b2tlbikgcmV0dXJuIGZhbHNlOwogIGNvbnN0IHJlcyA9IGF3YWl0IGZldGNoKCJodHRwczovL2NoYWxsZW5nZXMuY2xvdWRmbGFyZS5jb20vdHVybnN0aWxlL3YwL3NpdGV2ZXJpZnkiLCB7CiAgICBtZXRob2Q6ICJQT1NUIiwKICAgIGhlYWRlcnM6IHsgImNvbnRlbnQtdHlwZSI6ICJhcHBsaWNhdGlvbi94LXd3dy1mb3JtLXVybGVuY29kZWQiIH0sCiAgICBib2R5OiBuZXcgVVJMU2VhcmNoUGFyYW1zKHsgc2VjcmV0LCByZXNwb25zZTogdG9rZW4sIHJlbW90ZWlwOiBpcCB8fCAiIiB9KSwKICB9KTsKICBjb25zdCBkYXRhID0gYXdhaXQgcmVzLmpzb24oKTsKICByZXR1cm4gQm9vbGVhbihkYXRhLnN1Y2Nlc3MpOwp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gcmF0ZUxpbWl0KGRiLCBpcCwgbGltaXQgPSAzLCB3aW5kb3dTZWNvbmRzID0gMzYwMCkgewogIGNvbnN0IGhhc2ggPSBhd2FpdCBoYXNoSXAoaXApOwogIGNvbnN0IHNpbmNlID0gTWF0aC5mbG9vcihEYXRlLm5vdygpIC8gMTAwMCkgLSB3aW5kb3dTZWNvbmRzOwogIGF3YWl0IGRiLnByZXBhcmUoIkRFTEVURSBGUk9NIHJhdGVfbGltaXRzIFdIRVJFIHRzIDwgPyIpLmJpbmQoc2luY2UpLnJ1bigpOwogIGNvbnN0IHJvdyA9IGF3YWl0IGRiCiAgICAucHJlcGFyZSgiU0VMRUNUIENPVU5UKCopIEFTIG4gRlJPTSByYXRlX2xpbWl0cyBXSEVSRSBpcF9oYXNoID0gPyBBTkQgdHMgPj0gPyIpCiAgICAuYmluZChoYXNoLCBzaW5jZSkKICAgIC5maXJzdCgpOwogIGlmICgocm93Py5uIHx8IDApID49IGxpbWl0KSByZXR1cm4gZmFsc2U7CiAgYXdhaXQgZGIucHJlcGFyZSgiSU5TRVJUIElOVE8gcmF0ZV9saW1pdHMgKGlwX2hhc2gsIHRzKSBWQUxVRVMgKD8sID8pIikuYmluZChoYXNoLCBNYXRoLmZsb29yKERhdGUubm93KCkgLyAxMDAwKSkucnVuKCk7CiAgcmV0dXJuIHRydWU7Cn0KCi8vIENsb3VkZmxhcmUgQWNjZXNzIGlzIHRoZSBwcmltYXJ5IGdhdGUgb24gL2FkbWluKiBhbmQgL2FwaS9hZG1pbi8qLgovLyBTZXQgQ0ZfQUNDRVNTX0FVRCBpbiB3cmFuZ2xlciB2YXJzL3NlY3JldHMgdG8gYWxzbyB2ZXJpZnkgdGhlIEpXVCBoZXJlLgpleHBvcnQgZnVuY3Rpb24gcmVxdWlyZUFkbWluKHJlcXVlc3QsIGVudikgewogIGlmICghZW52LkNGX0FDQ0VTU19BVUQpIHJldHVybiBudWxsOwogIGNvbnN0IGp3dCA9IHJlcXVlc3QuaGVhZGVycy5nZXQoIkNmLUFjY2Vzcy1Kd3QtQXNzZXJ0aW9uIik7CiAgaWYgKCFqd3QpIHJldHVybiBqc29uKHsgZXJyb3I6ICJVbmF1dGhvcml6ZWQiIH0sIDQwMSk7CiAgdHJ5IHsKICAgIGNvbnN0IHBheWxvYWQgPSBKU09OLnBhcnNlKGF0b2Ioand0LnNwbGl0KCIuIilbMV0ucmVwbGFjZSgvLS9nLCAiKyIpLnJlcGxhY2UoL18vZywgIi8iKSkpOwogICAgaWYgKHBheWxvYWQuYXVkICE9PSBlbnYuQ0ZfQUNDRVNTX0FVRCkgcmV0dXJuIGpzb24oeyBlcnJvcjogIlVuYXV0aG9yaXplZCIgfSwgNDAxKTsKICAgIHJldHVybiBudWxsOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIGpzb24oeyBlcnJvcjogIkludmFsaWQgdG9rZW4iIH0sIDQwMSk7CiAgfQp9Cg==
+// Admin verification, Turnstile, and IP-based rate limiting.
+
+import { json } from "./http.js";
+
+export function getClientIp(request) {
+  return (
+    request.headers.get("cf-connecting-ip") ||
+    request.headers.get("x-forwarded-for")?.split(",")[0].trim() ||
+    "unknown"
+  );
+}
+
+async function hashIp(ip) {
+  const data = new TextEncoder().encode(String(ip));
+  const digest = await crypto.subtle.digest("SHA-256", data);
+  return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+export async function verifyTurnstile(token, secret, ip) {
+  if (!secret) return true; // local dev without Turnstile
+  if (!token) return false;
+  const res = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
+    method: "POST",
+    headers: { "content-type": "application/x-www-form-urlencoded" },
+    body: new URLSearchParams({ secret, response: token, remoteip: ip || "" }),
+  });
+  const data = await res.json();
+  return Boolean(data.success);
+}
+
+export async function rateLimit(db, ip, limit = 3, windowSeconds = 3600) {
+  const hash = await hashIp(ip);
+  const since = Math.floor(Date.now() / 1000) - windowSeconds;
+  await db.prepare("DELETE FROM rate_limits WHERE ts < ?").bind(since).run();
+  const row = await db
+    .prepare("SELECT COUNT(*) AS n FROM rate_limits WHERE ip_hash = ? AND ts >= ?")
+    .bind(hash, since)
+    .first();
+  if ((row?.n || 0) >= limit) return false;
+  await db.prepare("INSERT INTO rate_limits (ip_hash, ts) VALUES (?, ?)").bind(hash, Math.floor(Date.now() / 1000)).run();
+  return true;
+}
+
+// Cloudflare Access is the primary gate on /admin* and /api/admin/*.
+// Set CF_ACCESS_AUD in wrangler vars/secrets to also verify the JWT here.
+export function requireAdmin(request, env) {
+  if (!env.CF_ACCESS_AUD) return null;
+  const jwt = request.headers.get("Cf-Access-Jwt-Assertion");
+  if (!jwt) return json({ error: "Unauthorized" }, 401);
+  try {
+    const payload = JSON.parse(atob(jwt.split(".")[1].replace(/-/g, "+").replace(/_/g, "/")));
+    if (payload.aud !== env.CF_ACCESS_AUD) return json({ error: "Unauthorized" }, 401);
+    return null;
+  } catch {
+    return json({ error: "Invalid token" }, 401);
+  }
+}

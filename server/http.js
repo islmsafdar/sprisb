@@ -1,1 +1,97 @@
-Ly8gU2hhcmVkIEhUVFAgKyBmb3JtYXR0aW5nIGhlbHBlcnMgKHNlcnZlci1zaWRlIEVTIG1vZHVsZSkuCgpleHBvcnQgZnVuY3Rpb24ganNvbihkYXRhLCBzdGF0dXMgPSAyMDAsIGhlYWRlcnMgPSB7fSkgewogIHJldHVybiBuZXcgUmVzcG9uc2UoSlNPTi5zdHJpbmdpZnkoZGF0YSksIHsKICAgIHN0YXR1cywKICAgIGhlYWRlcnM6IHsgImNvbnRlbnQtdHlwZSI6ICJhcHBsaWNhdGlvbi9qc29uOyBjaGFyc2V0PXV0Zi04IiwgLi4uaGVhZGVycyB9LAogIH0pOwp9CgpleHBvcnQgZnVuY3Rpb24gaHRtbChib2R5LCBzdGF0dXMgPSAyMDAsIGhlYWRlcnMgPSB7fSkgewogIHJldHVybiBuZXcgUmVzcG9uc2UoYm9keSwgewogICAgc3RhdHVzLAogICAgaGVhZGVyczogeyAiY29udGVudC10eXBlIjogInRleHQvaHRtbDsgY2hhcnNldD11dGYtOCIsIC4uLmhlYWRlcnMgfSwKICB9KTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHhtbChib2R5LCBzdGF0dXMgPSAyMDAsIGhlYWRlcnMgPSB7fSkgewogIHJldHVybiBuZXcgUmVzcG9uc2UoYm9keSwgewogICAgc3RhdHVzLAogICAgaGVhZGVyczogeyAiY29udGVudC10eXBlIjogImFwcGxpY2F0aW9uL3htbDsgY2hhcnNldD11dGYtOCIsIC4uLmhlYWRlcnMgfSwKICB9KTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHdpdGhTZWN1cml0eUhlYWRlcnMocmVzcG9uc2UsIGV4dHJhID0ge30pIHsKICBjb25zdCBoID0gbmV3IEhlYWRlcnMocmVzcG9uc2UuaGVhZGVycyk7CiAgaC5zZXQoIlgtQ29udGVudC1UeXBlLU9wdGlvbnMiLCAibm9zbmlmZiIpOwogIGguc2V0KCJSZWZlcnJlci1Qb2xpY3kiLCAic3RyaWN0LW9yaWdpbi13aGVuLWNyb3NzLW9yaWdpbiIpOwogIGguc2V0KCJYLUZyYW1lLU9wdGlvbnMiLCAiREVOWSIpOwogIGguc2V0KCJQZXJtaXNzaW9ucy1Qb2xpY3kiLCAiY2FtZXJhPSgpLCBtaWNyb3Bob25lPSgpLCBnZW9sb2NhdGlvbj0oKSIpOwogIGZvciAoY29uc3QgW2ssIHZdIG9mIE9iamVjdC5lbnRyaWVzKGV4dHJhKSkgaC5zZXQoaywgdik7CiAgcmV0dXJuIG5ldyBSZXNwb25zZShyZXNwb25zZS5ib2R5LCB7IHN0YXR1czogcmVzcG9uc2Uuc3RhdHVzLCBzdGF0dXNUZXh0OiByZXNwb25zZS5zdGF0dXNUZXh0LCBoZWFkZXJzOiBoIH0pOwp9CgpleHBvcnQgZnVuY3Rpb24gZXNjYXBlSHRtbCh2YWx1ZSA9ICIiKSB7CiAgcmV0dXJuIFN0cmluZyh2YWx1ZSA/PyAiIikKICAgIC5yZXBsYWNlKC8mL2csICImYW1wOyIpCiAgICAucmVwbGFjZSgvPC9nLCAiJmx0OyIpCiAgICAucmVwbGFjZSgvPi9nLCAiJmd0OyIpCiAgICAucmVwbGFjZSgvIi9nLCAiJnF1b3Q7IikKICAgIC5yZXBsYWNlKC8nL2csICImIzM5OyIpOwp9CgpleHBvcnQgZnVuY3Rpb24gc2x1Z2lmeSh0ZXh0KSB7CiAgcmV0dXJuIFN0cmluZyh0ZXh0IHx8ICIiKQogICAgLnRvTG93ZXJDYXNlKCkKICAgIC50cmltKCkKICAgIC5yZXBsYWNlKC9bXmEtejAtOVxzLV0vZywgIiIpCiAgICAucmVwbGFjZSgvXHMrL2csICItIikKICAgIC5yZXBsYWNlKC8tKy9nLCAiLSIpCiAgICAuc2xpY2UoMCwgNzApOwp9CgpleHBvcnQgZnVuY3Rpb24gZm9ybWF0UHJpY2UocHJpY2UsIGN1cnJlbmN5ID0gIlBLUiIpIHsKICBpZiAocHJpY2UgPT09IG51bGwgfHwgcHJpY2UgPT09IHVuZGVmaW5lZCkgcmV0dXJuICJDYWxsIGZvciBwcmljZSI7CiAgcmV0dXJuIGAke2N1cnJlbmN5fSAke051bWJlcihwcmljZSkudG9Mb2NhbGVTdHJpbmcoImVuLVBLIil9YDsKfQoKZXhwb3J0IGZ1bmN0aW9uIGltYWdlVXJsKGVudiwga2V5KSB7CiAgcmV0dXJuIGtleSA/IGAvaW1nLyR7a2V5fWAgOiAiIjsKfQoKZXhwb3J0IGZ1bmN0aW9uIHNpdGVVcmwoZW52KSB7CiAgcmV0dXJuIChlbnYuU0lURV9VUkwgfHwgIiIpLnJlcGxhY2UoL1wvJC8sICIiKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHZhbGlkYXRlTGlzdGluZyhpbnB1dCkgewogIGNvbnN0IHRpdGxlID0gU3RyaW5nKGlucHV0LnRpdGxlIHx8ICIiKS50cmltKCk7CiAgY29uc3QgZGVzY3JpcHRpb24gPSBTdHJpbmcoaW5wdXQuZGVzY3JpcHRpb24gfHwgIiIpLnRyaW0oKTsKICBjb25zdCBjYXRlZ29yeSA9IFN0cmluZyhpbnB1dC5jYXRlZ29yeSB8fCAiIikudHJpbSgpOwogIGNvbnN0IGNpdHkgPSBTdHJpbmcoaW5wdXQuY2l0eSB8fCAiSXNsYW1hYmFkIikudHJpbSgpOwogIGNvbnN0IHNlbGxlck5hbWUgPSBTdHJpbmcoaW5wdXQuc2VsbGVyX25hbWUgfHwgIiIpLnRyaW0oKTsKICBjb25zdCBwcmljZVJhdyA9IFN0cmluZyhpbnB1dC5wcmljZSA/PyAiIikucmVwbGFjZSgvW14wLTldL2csICIiKTsKCiAgaWYgKHRpdGxlLmxlbmd0aCA8IDQgfHwgdGl0bGUubGVuZ3RoID4gMTIwKSByZXR1cm4geyBlcnJvcjogIlRpdGxlIG11c3QgYmUgNC0xMjAgY2hhcmFjdGVycy4iIH07CiAgaWYgKGRlc2NyaXB0aW9uLmxlbmd0aCA8IDEwIHx8IGRlc2NyaXB0aW9uLmxlbmd0aCA+IDUwMDApIHJldHVybiB7IGVycm9yOiAiRGVzY3JpcHRpb24gbXVzdCBiZSAxMC01MDAwIGNoYXJhY3RlcnMuIiB9OwogIGlmICghY2F0ZWdvcnkgfHwgY2F0ZWdvcnkubGVuZ3RoID4gNjApIHJldHVybiB7IGVycm9yOiAiQ2hvb3NlIGEgY2F0ZWdvcnkuIiB9OwogIGlmICghY2l0eSB8fCBjaXR5Lmxlbmd0aCA+IDYwKSByZXR1cm4geyBlcnJvcjogIkNob29zZSBhIGNpdHkuIiB9OwogIGlmICghc2VsbGVyTmFtZSB8fCBzZWxsZXJOYW1lLmxlbmd0aCA+IDgwKSByZXR1cm4geyBlcnJvcjogIkVudGVyIHlvdXIgbmFtZS4iIH07CiAgaWYgKHByaWNlUmF3ICYmIE51bWJlcihwcmljZVJhdykgPiAxXzAwMF8wMDBfMDAwKSByZXR1cm4geyBlcnJvcjogIlByaWNlIGlzIHRvbyBsYXJnZS4iIH07CgogIHJldHVybiB7CiAgICB2YWx1ZTogewogICAgICBzbHVnOiBgJHtzbHVnaWZ5KHRpdGxlKX0tJHtjcnlwdG8ucmFuZG9tVVVJRCgpLnNsaWNlKDAsIDYpfWAsCiAgICAgIHRpdGxlLAogICAgICBkZXNjcmlwdGlvbiwKICAgICAgY2F0ZWdvcnksCiAgICAgIGNpdHksCiAgICAgIGFyZWE6IFN0cmluZyhpbnB1dC5hcmVhIHx8ICIiKS50cmltKCkuc2xpY2UoMCwgODApIHx8IG51bGwsCiAgICAgIGNvbmRpdGlvbjogU3RyaW5nKGlucHV0LmNvbmRpdGlvbiB8fCAiIikudHJpbSgpLnNsaWNlKDAsIDQwKSB8fCBudWxsLAogICAgICBwcmljZTogcHJpY2VSYXcgPyBOdW1iZXIocHJpY2VSYXcpIDogbnVsbCwKICAgICAgY3VycmVuY3k6ICJQS1IiLAogICAgICBzZWxsZXJfbmFtZTogc2VsbGVyTmFtZSwKICAgICAgc2VsbGVyX3Bob25lOiBTdHJpbmcoaW5wdXQuc2VsbGVyX3Bob25lIHx8ICIiKS50cmltKCkuc2xpY2UoMCwgMzApIHx8IG51bGwsCiAgICAgIHdoYXRzYXBwOiBTdHJpbmcoaW5wdXQud2hhdHNhcHAgfHwgIiIpLnRyaW0oKS5zbGljZSgwLCAzMCkgfHwgbnVsbCwKICAgIH0sCiAgfTsKfQo=
+// Shared HTTP + formatting helpers (server-side ES module).
+
+export function json(data, status = 200, headers = {}) {
+  return new Response(JSON.stringify(data), {
+    status,
+    headers: { "content-type": "application/json; charset=utf-8", ...headers },
+  });
+}
+
+export function html(body, status = 200, headers = {}) {
+  return new Response(body, {
+    status,
+    headers: { "content-type": "text/html; charset=utf-8", ...headers },
+  });
+}
+
+export function xml(body, status = 200, headers = {}) {
+  return new Response(body, {
+    status,
+    headers: { "content-type": "application/xml; charset=utf-8", ...headers },
+  });
+}
+
+export function withSecurityHeaders(response, extra = {}) {
+  const h = new Headers(response.headers);
+  h.set("X-Content-Type-Options", "nosniff");
+  h.set("Referrer-Policy", "strict-origin-when-cross-origin");
+  h.set("X-Frame-Options", "DENY");
+  h.set("Permissions-Policy", "camera=(), microphone=(), geolocation=()");
+  for (const [k, v] of Object.entries(extra)) h.set(k, v);
+  return new Response(response.body, { status: response.status, statusText: response.statusText, headers: h });
+}
+
+export function escapeHtml(value = "") {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+export function slugify(text) {
+  return String(text || "")
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9\s-]/g, "")
+    .replace(/\s+/g, "-")
+    .replace(/-+/g, "-")
+    .slice(0, 70);
+}
+
+export function formatPrice(price, currency = "PKR") {
+  if (price === null || price === undefined) return "Call for price";
+  return `${currency} ${Number(price).toLocaleString("en-PK")}`;
+}
+
+export function imageUrl(env, key) {
+  return key ? `/img/${key}` : "";
+}
+
+export function siteUrl(env) {
+  return (env.SITE_URL || "").replace(/\/$/, "");
+}
+
+export function validateListing(input) {
+  const title = String(input.title || "").trim();
+  const description = String(input.description || "").trim();
+  const category = String(input.category || "").trim();
+  const city = String(input.city || "Islamabad").trim();
+  const sellerName = String(input.seller_name || "").trim();
+  const priceRaw = String(input.price ?? "").replace(/[^0-9]/g, "");
+
+  if (title.length < 4 || title.length > 120) return { error: "Title must be 4-120 characters." };
+  if (description.length < 10 || description.length > 5000) return { error: "Description must be 10-5000 characters." };
+  if (!category || category.length > 60) return { error: "Choose a category." };
+  if (!city || city.length > 60) return { error: "Choose a city." };
+  if (!sellerName || sellerName.length > 80) return { error: "Enter your name." };
+  if (priceRaw && Number(priceRaw) > 1_000_000_000) return { error: "Price is too large." };
+
+  return {
+    value: {
+      slug: `${slugify(title)}-${crypto.randomUUID().slice(0, 6)}`,
+      title,
+      description,
+      category,
+      city,
+      area: String(input.area || "").trim().slice(0, 80) || null,
+      condition: String(input.condition || "").trim().slice(0, 40) || null,
+      price: priceRaw ? Number(priceRaw) : null,
+      currency: "PKR",
+      seller_name: sellerName,
+      seller_phone: String(input.seller_phone || "").trim().slice(0, 30) || null,
+      whatsapp: String(input.whatsapp || "").trim().slice(0, 30) || null,
+    },
+  };
+}

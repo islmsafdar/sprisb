@@ -1,1 +1,123 @@
-Ly8gUHVibGljIGxpc3Rpbmcgc2VhcmNoLCBkZXRhaWwgbG9va3VwLCBhbmQgY3JlYXRpb24gKHBlbmRpbmcgYXBwcm92YWwpLgoKaW1wb3J0IHsganNvbiwgd2l0aFNlY3VyaXR5SGVhZGVycywgaW1hZ2VVcmwsIHZhbGlkYXRlTGlzdGluZyB9IGZyb20gIi4vaHR0cC5qcyI7CmltcG9ydCB7IHZlcmlmeVR1cm5zdGlsZSwgcmF0ZUxpbWl0LCBnZXRDbGllbnRJcCB9IGZyb20gIi4vYXV0aC5qcyI7CmltcG9ydCB7IHB1dEltYWdlLCBkZWxldGVJbWFnZXMgfSBmcm9tICIuL2ltYWdlcy5qcyI7Cgpjb25zdCBQQUdFX1NJWkUgPSAyNDsKCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBnZXRMaXN0aW5ncyhyZXF1ZXN0LCBlbnYpIHsKICBjb25zdCB1cmwgPSBuZXcgVVJMKHJlcXVlc3QudXJsKTsKICBjb25zdCBxID0gKHVybC5zZWFyY2hQYXJhbXMuZ2V0KCJxIikgfHwgIiIpLnRyaW0oKS5zbGljZSgwLCA4MCk7CiAgY29uc3QgY2F0ZWdvcnkgPSAodXJsLnNlYXJjaFBhcmFtcy5nZXQoImNhdGVnb3J5IikgfHwgIiIpLnRyaW0oKTsKICBjb25zdCBjaXR5ID0gKHVybC5zZWFyY2hQYXJhbXMuZ2V0KCJjaXR5IikgfHwgIiIpLnRyaW0oKTsKICBjb25zdCBtaW4gPSBOdW1iZXIodXJsLnNlYXJjaFBhcmFtcy5nZXQoIm1pbiIpKSB8fCAwOwogIGNvbnN0IG1heCA9IE51bWJlcih1cmwuc2VhcmNoUGFyYW1zLmdldCgibWF4IikpIHx8IDA7CiAgY29uc3QgcGFnZSA9IE1hdGgubWF4KDEsIE1hdGgubWluKDEwMCwgTnVtYmVyKHVybC5zZWFyY2hQYXJhbXMuZ2V0KCJwYWdlIikpIHx8IDEpKTsKICBjb25zdCBzb3J0UGFyYW0gPSB1cmwuc2VhcmNoUGFyYW1zLmdldCgic29ydCIpOwogIGNvbnN0IHNvcnQgPSBzb3J0UGFyYW0gPT09ICJwcmljZV9hc2MiID8gInByaWNlIEFTQyIgOiBzb3J0UGFyYW0gPT09ICJwcmljZV9kZXNjIiA/ICJwcmljZSBERVNDIiA6ICJmZWF0dXJlZCBERVNDLCBjcmVhdGVkX2F0IERFU0MiOwoKICBjb25zdCB3aGVyZSA9IFsic3RhdHVzID0gJ2xpdmUnIl07CiAgY29uc3QgYmluZHMgPSBbXTsKICBpZiAoY2F0ZWdvcnkpIHsgd2hlcmUucHVzaCgiY2F0ZWdvcnkgPSA/Iik7IGJpbmRzLnB1c2goY2F0ZWdvcnkpOyB9CiAgaWYgKGNpdHkgJiYgY2l0eSAhPT0gIkFsbCIpIHsgd2hlcmUucHVzaCgiY2l0eSA9ID8iKTsgYmluZHMucHVzaChjaXR5KTsgfQogIGlmIChxKSB7IHdoZXJlLnB1c2goIih0aXRsZSBMSUtFID8gT1IgZGVzY3JpcHRpb24gTElLRSA/KSIpOyBiaW5kcy5wdXNoKGAlJHtxfSVgLCBgJSR7cX0lYCk7IH0KICBpZiAobWluID4gMCkgeyB3aGVyZS5wdXNoKCJwcmljZSA+PSA/Iik7IGJpbmRzLnB1c2gobWluKTsgfQogIGlmIChtYXggPiAwKSB7IHdoZXJlLnB1c2goInByaWNlIDw9ID8iKTsgYmluZHMucHVzaChtYXgpOyB9CgogIGNvbnN0IGNsYXVzZSA9IHdoZXJlLmpvaW4oIiBBTkQgIik7CiAgY29uc3QgY291bnRSb3cgPSBhd2FpdCBlbnYuREIucHJlcGFyZShgU0VMRUNUIENPVU5UKCopIEFTIG4gRlJPTSBsaXN0aW5ncyBXSEVSRSAke2NsYXVzZX1gKS5iaW5kKC4uLmJpbmRzKS5maXJzdCgpOwogIGNvbnN0IHsgcmVzdWx0cyB9ID0gYXdhaXQgZW52LkRCLnByZXBhcmUoCiAgICBgU0VMRUNUIGlkLCBzbHVnLCB0aXRsZSwgcHJpY2UsIGNhdGVnb3J5LCBjaXR5LCBhcmVhLCBjb25kaXRpb24sIGZlYXR1cmVkLCBjcmVhdGVkX2F0CiAgICAgRlJPTSBsaXN0aW5ncyBXSEVSRSAke2NsYXVzZX0gT1JERVIgQlkgJHtzb3J0fSBMSU1JVCA/IE9GRlNFVCA/YAogICkuYmluZCguLi5iaW5kcywgUEFHRV9TSVpFLCAocGFnZSAtIDEpICogUEFHRV9TSVpFKS5hbGwoKTsKCiAgY29uc3QgaWRzID0gcmVzdWx0cy5tYXAoKHIpID0+IHIuaWQpOwogIGxldCB0aHVtYnMgPSB7fTsKICBpZiAoaWRzLmxlbmd0aCkgewogICAgY29uc3QgcGggPSBpZHMubWFwKCgpID0+ICI/Iikuam9pbigiLCIpOwogICAgY29uc3QgaW1ncyA9IGF3YWl0IGVudi5EQi5wcmVwYXJlKAogICAgICBgU0VMRUNUIGxpc3RpbmdfaWQsIHRodW1iX2tleSBGUk9NIGltYWdlcyBXSEVSRSBsaXN0aW5nX2lkIElOICgke3BofSkgQU5EIHBvc2l0aW9uID0gMGAKICAgICkuYmluZCguLi5pZHMpLmFsbCgpOwogICAgdGh1bWJzID0gT2JqZWN0LmZyb21FbnRyaWVzKGltZ3MucmVzdWx0cy5tYXAoKGkpID0+IFtpLmxpc3RpbmdfaWQsIGkudGh1bWJfa2V5XSkpOwogIH0KICBjb25zdCBpdGVtcyA9IHJlc3VsdHMubWFwKChyKSA9PiAoeyAuLi5yLCB0aHVtYjogaW1hZ2VVcmwoZW52LCB0aHVtYnNbci5pZF0pIH0pKTsKICBjb25zdCB0b3RhbCA9IGNvdW50Um93Py5uIHx8IDA7CgogIHJldHVybiB3aXRoU2VjdXJpdHlIZWFkZXJzKGpzb24oewogICAgaXRlbXMsCiAgICB0b3RhbCwKICAgIHBhZ2UsCiAgICBwYWdlczogTWF0aC5jZWlsKHRvdGFsIC8gUEFHRV9TSVpFKSwKICB9KSwgeyAiY2FjaGUtY29udHJvbCI6ICJwdWJsaWMsIHMtbWF4YWdlPTMwLCBzdGFsZS13aGlsZS1yZXZhbGlkYXRlPTEyMCIgfSk7Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBnZXRMaXN0aW5nQnlTbHVnKGVudiwgc2x1ZykgewogIGNvbnN0IHJvdyA9IGF3YWl0IGVudi5EQi5wcmVwYXJlKAogICAgYFNFTEVDVCBpZCwgc2x1ZywgdGl0bGUsIGRlc2NyaXB0aW9uLCBjYXRlZ29yeSwgY2l0eSwgYXJlYSwgY29uZGl0aW9uLCBwcmljZSwgY3VycmVuY3ksCiAgICAgICAgICAgIHNlbGxlcl9uYW1lLCBzZWxsZXJfcGhvbmUsIHdoYXRzYXBwLCBmZWF0dXJlZCwgY3JlYXRlZF9hdAogICAgIEZST00gbGlzdGluZ3MgV0hFUkUgc2x1ZyA9ID8gQU5EIHN0YXR1cyA9ICdsaXZlJ2AKICApLmJpbmQoc2x1ZykuZmlyc3QoKTsKICBpZiAoIXJvdykgcmV0dXJuIG51bGw7CgogIGNvbnN0IHsgcmVzdWx0czogaW1hZ2VzIH0gPSBhd2FpdCBlbnYuREIucHJlcGFyZSgKICAgICJTRUxFQ1QgcjJfa2V5LCB0aHVtYl9rZXkgRlJPTSBpbWFnZXMgV0hFUkUgbGlzdGluZ19pZCA9ID8gT1JERVIgQlkgcG9zaXRpb24iCiAgKS5iaW5kKHJvdy5pZCkuYWxsKCk7CiAgcmV0dXJuIHsKICAgIC4uLnJvdywKICAgIGltYWdlczogaW1hZ2VzLm1hcCgoaSkgPT4gKHsgdXJsOiBpbWFnZVVybChlbnYsIGkucjJfa2V5KSwgdGh1bWI6IGltYWdlVXJsKGVudiwgaS50aHVtYl9rZXkpIH0pKSwKICB9Owp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gY3JlYXRlTGlzdGluZyhyZXF1ZXN0LCBlbnYpIHsKICBjb25zdCBpcCA9IGdldENsaWVudElwKHJlcXVlc3QpOwogIGNvbnN0IGZvcm0gPSBhd2FpdCByZXF1ZXN0LmZvcm1EYXRhKCk7CgogIGlmIChmb3JtLmdldCgid2Vic2l0ZSIpKSByZXR1cm4ganNvbih7IGVycm9yOiAiSW52YWxpZCBzdWJtaXNzaW9uLiIgfSwgNDAwKTsgLy8gaG9uZXlwb3QKICBpZiAoIShhd2FpdCB2ZXJpZnlUdXJuc3RpbGUoZm9ybS5nZXQoImNmLXR1cm5zdGlsZS1yZXNwb25zZSIpLCBlbnYuVFVSTlNUSUxFX1NFQ1JFVCwgaXApKSkgewogICAgcmV0dXJuIGpzb24oeyBlcnJvcjogIlBsZWFzZSBjb21wbGV0ZSB0aGUgc3BhbSBjaGVjay4iIH0sIDQwMCk7CiAgfQogIGlmICghKGF3YWl0IHJhdGVMaW1pdChlbnYuREIsIGlwKSkpIHsKICAgIHJldHVybiBqc29uKHsgZXJyb3I6ICJUb28gbWFueSBzdWJtaXNzaW9ucy4gVHJ5IGFnYWluIGxhdGVyLiIgfSwgNDI5KTsKICB9CgogIGNvbnN0IHsgdmFsdWUsIGVycm9yIH0gPSB2YWxpZGF0ZUxpc3RpbmcoT2JqZWN0LmZyb21FbnRyaWVzKAogICAgWyJ0aXRsZSIsICJkZXNjcmlwdGlvbiIsICJjYXRlZ29yeSIsICJjaXR5IiwgImFyZWEiLCAiY29uZGl0aW9uIiwgInByaWNlIiwgInNlbGxlcl9uYW1lIiwgInNlbGxlcl9waG9uZSIsICJ3aGF0c2FwcCJdCiAgICAgIC5tYXAoKGspID0+IFtrLCBmb3JtLmdldChrKV0pCiAgKSk7CiAgaWYgKGVycm9yKSByZXR1cm4ganNvbih7IGVycm9yIH0sIDQwMCk7CgogIGNvbnN0IGZpbGVzID0gZm9ybS5nZXRBbGwoImltYWdlcyIpLmZpbHRlcigoZikgPT4gZiBpbnN0YW5jZW9mIEZpbGUgJiYgZi5zaXplID4gMCkuc2xpY2UoMCwgNik7CiAgY29uc3QgdXBsb2FkZWQgPSBbXTsKICB0cnkgewogICAgZm9yIChjb25zdCBbaSwgZmlsZV0gb2YgZmlsZXMuZW50cmllcygpKSB7CiAgICAgIGNvbnN0IHsga2V5LCBleHQgfSA9IGF3YWl0IHB1dEltYWdlKGVudi5CVUNLRVQsIGZpbGUpOwogICAgICBjb25zdCB0aHVtYktleSA9IGtleS5yZXBsYWNlKC9cLihcdyspJC8sIGAtdGh1bWIuJDFgKTsKICAgICAgY29uc3QgdGh1bWJGaWxlID0gZm9ybS5nZXRBbGwoInRodW1icyIpW2ldOwogICAgICBjb25zdCBieXRlcyA9IHRodW1iRmlsZSBpbnN0YW5jZW9mIEZpbGUgJiYgdGh1bWJGaWxlLnNpemUgPiAwCiAgICAgICAgPyBuZXcgVWludDhBcnJheShhd2FpdCB0aHVtYkZpbGUuYXJyYXlCdWZmZXIoKSkKICAgICAgICA6IGF3YWl0IGVudi5CVUNLRVQuZ2V0KGtleSkudGhlbigobykgPT4gby5hcnJheUJ1ZmZlcigpKTsKICAgICAgYXdhaXQgZW52LkJVQ0tFVC5wdXQodGh1bWJLZXksIGJ5dGVzLCB7IGh0dHBNZXRhZGF0YTogeyBjb250ZW50VHlwZTogYGltYWdlLyR7ZXh0fWAgfSB9KTsKICAgICAgdXBsb2FkZWQucHVzaCh7IGtleSwgdGh1bWJLZXksIHBvc2l0aW9uOiBpIH0pOwogICAgfQoKICAgIGNvbnN0IGluZm8gPSBhd2FpdCBlbnYuREIucHJlcGFyZSgKICAgICAgYElOU0VSVCBJTlRPIGxpc3RpbmdzIChzbHVnLCB0aXRsZSwgZGVzY3JpcHRpb24sIGNhdGVnb3J5LCBjaXR5LCBhcmVhLCBjb25kaXRpb24sIHByaWNlLCBjdXJyZW5jeSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZWxsZXJfbmFtZSwgc2VsbGVyX3Bob25lLCB3aGF0c2FwcCwgc3RhdHVzKQogICAgICAgVkFMVUVTICg/LCA/LCA/LCA/LCA/LCA/LCA/LCA/LCA/LCA/LCA/LCA/LCAncGVuZGluZycpYAogICAgKS5iaW5kKAogICAgICB2YWx1ZS5zbHVnLCB2YWx1ZS50aXRsZSwgdmFsdWUuZGVzY3JpcHRpb24sIHZhbHVlLmNhdGVnb3J5LCB2YWx1ZS5jaXR5LCB2YWx1ZS5hcmVhLAogICAgICB2YWx1ZS5jb25kaXRpb24sIHZhbHVlLnByaWNlLCB2YWx1ZS5jdXJyZW5jeSwgdmFsdWUuc2VsbGVyX25hbWUsIHZhbHVlLnNlbGxlcl9waG9uZSwgdmFsdWUud2hhdHNhcHAKICAgICkucnVuKCk7CgogICAgY29uc3QgbGlzdGluZ0lkID0gaW5mby5tZXRhPy5sYXN0X3Jvd19pZDsKICAgIGZvciAoY29uc3QgaW1nIG9mIHVwbG9hZGVkKSB7CiAgICAgIGF3YWl0IGVudi5EQi5wcmVwYXJlKCJJTlNFUlQgSU5UTyBpbWFnZXMgKGxpc3RpbmdfaWQsIHIyX2tleSwgdGh1bWJfa2V5LCBwb3NpdGlvbikgVkFMVUVTICg/LCA/LCA/LCA/KSIpCiAgICAgICAgLmJpbmQobGlzdGluZ0lkLCBpbWcua2V5LCBpbWcudGh1bWJLZXksIGltZy5wb3NpdGlvbikucnVuKCk7CiAgICB9CiAgICByZXR1cm4ganNvbih7IG9rOiB0cnVlLCBpZDogbGlzdGluZ0lkLCBzdGF0dXM6ICJwZW5kaW5nIiB9LCAyMDEpOwogIH0gY2F0Y2ggKGVycikgewogICAgYXdhaXQgZGVsZXRlSW1hZ2VzKGVudi5CVUNLRVQsIHVwbG9hZGVkLmZsYXRNYXAoKGkpID0+IFtpLmtleSwgaS50aHVtYktleV0pKTsKICAgIHJldHVybiBqc29uKHsgZXJyb3I6IGVyci5tZXNzYWdlIHx8ICJVcGxvYWQgZmFpbGVkLiIgfSwgNDAwKTsKICB9Cn0K
+// Public listing search, detail lookup, and creation (pending approval).
+
+import { json, withSecurityHeaders, imageUrl, validateListing } from "./http.js";
+import { verifyTurnstile, rateLimit, getClientIp } from "./auth.js";
+import { putImage, deleteImages } from "./images.js";
+
+const PAGE_SIZE = 24;
+
+export async function getListings(request, env) {
+  const url = new URL(request.url);
+  const q = (url.searchParams.get("q") || "").trim().slice(0, 80);
+  const category = (url.searchParams.get("category") || "").trim();
+  const city = (url.searchParams.get("city") || "").trim();
+  const min = Number(url.searchParams.get("min")) || 0;
+  const max = Number(url.searchParams.get("max")) || 0;
+  const page = Math.max(1, Math.min(100, Number(url.searchParams.get("page")) || 1));
+  const sortParam = url.searchParams.get("sort");
+  const sort = sortParam === "price_asc" ? "price ASC" : sortParam === "price_desc" ? "price DESC" : "featured DESC, created_at DESC";
+
+  const where = ["status = 'live'"];
+  const binds = [];
+  if (category) { where.push("category = ?"); binds.push(category); }
+  if (city && city !== "All") { where.push("city = ?"); binds.push(city); }
+  if (q) { where.push("(title LIKE ? OR description LIKE ?)"); binds.push(`%${q}%`, `%${q}%`); }
+  if (min > 0) { where.push("price >= ?"); binds.push(min); }
+  if (max > 0) { where.push("price <= ?"); binds.push(max); }
+
+  const clause = where.join(" AND ");
+  const countRow = await env.DB.prepare(`SELECT COUNT(*) AS n FROM listings WHERE ${clause}`).bind(...binds).first();
+  const { results } = await env.DB.prepare(
+    `SELECT id, slug, title, price, category, city, area, condition, featured, created_at
+     FROM listings WHERE ${clause} ORDER BY ${sort} LIMIT ? OFFSET ?`
+  ).bind(...binds, PAGE_SIZE, (page - 1) * PAGE_SIZE).all();
+
+  const ids = results.map((r) => r.id);
+  let thumbs = {};
+  if (ids.length) {
+    const ph = ids.map(() => "?").join(",");
+    const imgs = await env.DB.prepare(
+      `SELECT listing_id, thumb_key FROM images WHERE listing_id IN (${ph}) AND position = 0`
+    ).bind(...ids).all();
+    thumbs = Object.fromEntries(imgs.results.map((i) => [i.listing_id, i.thumb_key]));
+  }
+  const items = results.map((r) => ({ ...r, thumb: imageUrl(env, thumbs[r.id]) }));
+  const total = countRow?.n || 0;
+
+  return withSecurityHeaders(json({
+    items,
+    total,
+    page,
+    pages: Math.ceil(total / PAGE_SIZE),
+  }), { "cache-control": "public, s-maxage=30, stale-while-revalidate=120" });
+}
+
+export async function getListingBySlug(env, slug) {
+  const row = await env.DB.prepare(
+    `SELECT id, slug, title, description, category, city, area, condition, price, currency,
+            seller_name, seller_phone, whatsapp, featured, created_at
+     FROM listings WHERE slug = ? AND status = 'live'`
+  ).bind(slug).first();
+  if (!row) return null;
+
+  const { results: images } = await env.DB.prepare(
+    "SELECT r2_key, thumb_key FROM images WHERE listing_id = ? ORDER BY position"
+  ).bind(row.id).all();
+  return {
+    ...row,
+    images: images.map((i) => ({ url: imageUrl(env, i.r2_key), thumb: imageUrl(env, i.thumb_key) })),
+  };
+}
+
+export async function createListing(request, env) {
+  const ip = getClientIp(request);
+  const form = await request.formData();
+
+  if (form.get("website")) return json({ error: "Invalid submission." }, 400); // honeypot
+  if (!(await verifyTurnstile(form.get("cf-turnstile-response"), env.TURNSTILE_SECRET, ip))) {
+    return json({ error: "Please complete the spam check." }, 400);
+  }
+  if (!(await rateLimit(env.DB, ip))) {
+    return json({ error: "Too many submissions. Try again later." }, 429);
+  }
+
+  const { value, error } = validateListing(Object.fromEntries(
+    ["title", "description", "category", "city", "area", "condition", "price", "seller_name", "seller_phone", "whatsapp"]
+      .map((k) => [k, form.get(k)])
+  ));
+  if (error) return json({ error }, 400);
+
+  const files = form.getAll("images").filter((f) => f instanceof File && f.size > 0).slice(0, 6);
+  const uploaded = [];
+  try {
+    for (const [i, file] of files.entries()) {
+      const { key, ext } = await putImage(env.BUCKET, file);
+      const thumbKey = key.replace(/\.(\w+)$/, `-thumb.$1`);
+      const thumbFile = form.getAll("thumbs")[i];
+      const bytes = thumbFile instanceof File && thumbFile.size > 0
+        ? new Uint8Array(await thumbFile.arrayBuffer())
+        : await env.BUCKET.get(key).then((o) => o.arrayBuffer());
+      await env.BUCKET.put(thumbKey, bytes, { httpMetadata: { contentType: `image/${ext}` } });
+      uploaded.push({ key, thumbKey, position: i });
+    }
+
+    const info = await env.DB.prepare(
+      `INSERT INTO listings (slug, title, description, category, city, area, condition, price, currency,
+                             seller_name, seller_phone, whatsapp, status)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'pending')`
+    ).bind(
+      value.slug, value.title, value.description, value.category, value.city, value.area,
+      value.condition, value.price, value.currency, value.seller_name, value.seller_phone, value.whatsapp
+    ).run();
+
+    const listingId = info.meta?.last_row_id;
+    for (const img of uploaded) {
+      await env.DB.prepare("INSERT INTO images (listing_id, r2_key, thumb_key, position) VALUES (?, ?, ?, ?)")
+        .bind(listingId, img.key, img.thumbKey, img.position).run();
+    }
+    return json({ ok: true, id: listingId, status: "pending" }, 201);
+  } catch (err) {
+    await deleteImages(env.BUCKET, uploaded.flatMap((i) => [i.key, i.thumbKey]));
+    return json({ error: err.message || "Upload failed." }, 400);
+  }
+}
