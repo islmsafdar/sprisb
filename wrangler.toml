@@ -1,0 +1,15 @@
+name = "spr-isb"
+compatibility_date = "2026-12-30"
+pages_build_output_dir = "."
+
+[[d1_databases]]
+binding = "DB"
+database_name = "spr-isb"
+database_id = "496835f7-c0fe-427e-ac90-3ddb67344772"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "listings"
+
+[vars]
+SITE_URL = "https://sprisb.isl-msafdar.workers.dev"
