@@ -4,7 +4,7 @@ import { requireAdmin } from "./auth.js";
 import { getListings, getListingBySlug, createListing } from "./listings.js";
 import { getAdminListings, updateListing, deleteListing } from "./admin.js";
 import { renderListingPage, renderSitemap } from "./pages.js";
-import { DEFAULT_CATEGORIES } from "./categories.js";
+import { ensureSeeded } from "./seed.js";
 
 const STATIC_CACHE = "public, max-age=3600";
 
@@ -13,20 +13,13 @@ export async function handleRequest(request, env, ctx) {
   let response;
 
   try {
+    await ensureSeeded(env);
     // --- API ---
     if (pathname === "/api/health") {
       await env.DB.prepare("SELECT 1").first();
       response = json({ ok: true, db: "up" });
     } else if (pathname === "/api/categories") {
-      let { results } = await env.DB.prepare("SELECT id, name, slug FROM categories ORDER BY sort_order, name").all();
-      if (!results?.length) {
-        for (let i = 0; i < DEFAULT_CATEGORIES.length; i++) {
-          const c = DEFAULT_CATEGORIES[i];
-          await env.DB.prepare("INSERT OR IGNORE INTO categories (name, slug, sort_order) VALUES (?, ?, ?)")
-            .bind(c.name, c.slug, i + 1).run();
-        }
-        ({ results } = await env.DB.prepare("SELECT id, name, slug FROM categories ORDER BY sort_order, name").all());
-      }
+      const { results } = await env.DB.prepare("SELECT id, name, slug FROM categories ORDER BY sort_order, name").all();
       response = json({ categories: results });
     } else if (pathname === "/api/listings" && request.method === "GET") {
       response = await getListings(request, env);
@@ -52,7 +45,17 @@ export async function handleRequest(request, env, ctx) {
     // --- SEO / dynamic pages ---
     else if (pathname.startsWith("/img/")) {
       const key = decodeURIComponent(pathname.slice("/img/".length));
-      if (!/^img\/[a-f0-9-]+\.(webp|png|jpg)$/.test(key)) {
+      if (key.startsWith("demo/")) {
+        const file = key.slice("demo/".length);
+        if (!/^[a-z0-9/-]+\.(webp|png|svg)$/.test(file) || file.includes("..")) {
+          response = json({ error: "Invalid image" }, 400);
+        } else {
+          const asset = await env.ASSETS.fetch(new Request(new URL(`/assets/images/${file}`, request.url)));
+          const headers = new Headers(asset.headers);
+          headers.set("cache-control", "public, max-age=3600");
+          response = new Response(asset.body, { status: asset.status, headers });
+        }
+      } else if (!/^img\/[a-f0-9-]+\.(webp|png|jpg)$/.test(key)) {
         response = json({ error: "Invalid image" }, 400);
       } else {
         const obj = await env.BUCKET.get(key);
