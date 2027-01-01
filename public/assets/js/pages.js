@@ -275,7 +275,7 @@ const PAGES = {
     body: `<div class="content-prose">
       <h2>Information in the app</h2><p>The app lets you browse listings, contact sellers by WhatsApp or phone, and post your own item. When you post an item, the photos, title, price, description, name and phone number you enter are shown publicly on your listing after review.</p>
       <h2>Device permissions</h2><p>The app asks for photo/gallery or camera access only when you choose to add photos to a listing. You can decline and browse without it.</p>
-      <h2>Storage and messages</h2><p>Saved favourites stay on your device. Whatsapp and phone calls leave the app through those services and are governed by their privacy policies.</p>
+      <h2>Storage and messages</h2><p>WhatsApp and phone calls leave the app through those services and are governed by their privacy policies.</p>
       <h2>Contact</h2><p>For privacy questions, call or WhatsApp ${PHONE}, 9 AM – 9 PM.</p>
     </div>`,
   }),

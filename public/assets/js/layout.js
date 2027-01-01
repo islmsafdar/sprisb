@@ -129,6 +129,34 @@ function renderMenu(key, m) {
 }
 
 function topChrome() {
+  const drawerMenu = {
+    buy: [
+      ["Browse all stock", "/buy"],
+      ["Air conditioners", "/buy/air-conditioners"],
+      ["Refrigerators", "/buy/refrigerators"],
+      ["Washing machines", "/buy/washing-machines"],
+      ["LED TVs", "/buy/led-tv"],
+      ["Laptops & computers", "/buy/laptops-computers"],
+    ],
+    sell: [
+      ["Sell to us", "/sell"],
+      ["List a product yourself", "/add-product"],
+      ["Sell an air conditioner", "/sell/air-conditioners"],
+      ["Sell a refrigerator", "/sell/refrigerators"],
+    ],
+    prices: [["All price guides", "/prices"]],
+    coverage: [
+      ["All covered areas", "/locations"],
+      ["Islamabad", "/locations/islamabad"],
+      ["Rawalpindi", "/locations/rawalpindi"],
+    ],
+    guides: [
+      ["All guides", "/guides"],
+      ["How it works", "/how-it-works"],
+      ["FAQ", "/faq"],
+      ["Contact us", "/contact"],
+    ],
+  };
   return `
   <div class="utility-bar">
     <div class="container utility-inner">
@@ -136,6 +164,7 @@ function topChrome() {
       <span class="utility-hours"><span class="status-dot"></span>9 AM – 9 PM, seven days a week <span class="hide-md"> · Free pickup across Islamabad &amp; Rawalpindi</span></span>
       <span class="utility-actions">
         <a class="utility-link" href="${men}" target="_blank" rel="noopener">Ask Us →</a>
+        <button type="button" class="utility-theme" data-theme-toggle aria-label="Switch theme"></button>
       </span>
     </div>
   </div>
@@ -146,14 +175,12 @@ function topChrome() {
         <span class="brand-text"><strong>CompanyName</strong><small>Buy · Sell · Free pickup</small></span>
       </a>
       <form class="header-search" id="header-search-form" role="search">
-        ${icon("search", 22, "search-icon")}
         <input id="header-search-input" type="search" name="q" placeholder="Search fridge, AC, sofa…" maxlength="80" aria-label="Search items for sale">
         <button type="submit" aria-label="Search">${icon("search", 22)}<span class="hide-mobile">Search</span></button>
       </form>
       <div class="header-actions">
         <a class="btn-help hide-md" href="${men}" target="_blank" rel="noopener" aria-label="Ask Us on WhatsApp">${waGlyph(30)}</a>
         <a class="btn-post hide-md" href="/sell">${icon("plus", 18)}<span>Post your item</span></a>
-        <button type="button" class="icon-btn" data-theme-toggle aria-label="Switch theme"></button>
         <button type="button" class="icon-btn menu-btn" id="menu-open-btn" aria-label="Open menu" aria-expanded="false">${icon("menu", 20)}</button>
       </div>
     </div>
@@ -169,9 +196,12 @@ function topChrome() {
   <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
     <div class="drawer-head"><span class="brand-mini">CompanyName</span><button type="button" class="icon-btn" id="menu-close-btn" aria-label="Close menu">${icon("x", 20)}</button></div>
     <div class="drawer-links">
-      ${Object.entries(menus).map(([k, m]) => `<div class="drawer-group"><strong>${m.label}</strong>${m.columns.flatMap((c) => c.links).slice(0, 6).map(([l, href]) => `<a href="${href}">${l}</a>`).join("")}</div>`).join("")}
+      ${Object.entries(drawerMenu).map(([k, links]) => `<div class="drawer-group">
+        <button type="button" class="drawer-toggle" aria-expanded="false" aria-controls="drawer-panel-${k}"><span>${menus[k].label}</span>${icon("chevronDown", 14)}</button>
+        <div class="drawer-panel" id="drawer-panel-${k}" hidden>${links.map(([l, href]) => `<a href="${href}">${l}</a>`).join("")}</div>
+      </div>`).join("")}
     </div>
-    <div class="drawer-actions"><a class="btn-post" href="/sell">${icon("plus", 18)} Post your item</a><button type="button" class="icon-btn" data-theme-toggle aria-label="Switch theme"></button></div>
+    <div class="drawer-actions"><a class="btn-post" href="/sell">${icon("plus", 18)} Post your item</a></div>
   </div>`;
 }
 
@@ -313,7 +343,22 @@ export function initLayout() {
     document.getElementById("menu-close-btn")?.focus();
   });
   document.getElementById("menu-close-btn")?.addEventListener("click", () => closeDrawer());
-  drawer?.addEventListener("click", (e) => { if (e.target.closest("a[href]")) closeDrawer(false); });
+  drawer?.addEventListener("click", (e) => {
+    const toggle = e.target.closest(".drawer-toggle");
+    if (toggle) {
+      const willOpen = toggle.getAttribute("aria-expanded") !== "true";
+      drawer.querySelectorAll(".drawer-toggle").forEach((t) => {
+        t.setAttribute("aria-expanded", "false");
+        document.getElementById(t.getAttribute("aria-controls"))?.setAttribute("hidden", "");
+      });
+      if (willOpen) {
+        toggle.setAttribute("aria-expanded", "true");
+        document.getElementById(toggle.getAttribute("aria-controls"))?.removeAttribute("hidden");
+      }
+      return;
+    }
+    if (e.target.closest("a[href]")) closeDrawer(false);
+  });
   const closeMenus = () => {
     document.querySelectorAll(".nav-item.open").forEach((n) => {
       n.classList.remove("open");

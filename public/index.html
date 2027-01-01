@@ -56,11 +56,11 @@
 
       <div class="promo-row">
         <div class="promo-card surface-success">
-          <div><span class="badge-kicker" style="color:var(--success)">Sell to us for cash</span><h3>Same-day quote, free pickup, paid on the spot.</h3><p>Send photos, get a same-day range and choose a collection time that suits you.</p></div>
+          <div><span class="badge-kicker" style="color:var(--success)">Sell to us for cash</span><h3>Same-day quote, free pickup, paid on the spot.</h3></div>
           <a class="btn btn-success" href="/sell">Get an offer</a>
         </div>
         <div class="promo-card surface-buy">
-          <div><span class="badge-kicker">Post your item free</span><h3>No account needed. Live in about a minute.</h3><p>List directly with your photos and price. An admin reviews each ad before it goes live.</p></div>
+          <div><span class="badge-kicker">Post your item free</span><h3>No account needed. Live in about a minute.</h3></div>
           <a class="btn btn-primary" href="/sell">List an item</a>
         </div>
       </div>
@@ -75,7 +75,6 @@
           <h2>Fresh listings</h2>
           <a class="section-link" href="/buy">See all <i data-icon="chevronRight"></i></a>
         </div>
-        <p id="count" class="muted" style="margin:0 0 12px;font-size:13px">Loading listings…</p>
         <div class="grid" id="results" aria-live="polite"></div>
         <div id="pagination" class="tabs" style="justify-content:center"></div>
       </section>
@@ -84,9 +83,13 @@
       <section id="under-10000">
         <div class="section-head">
           <h2>Under Rs 10,000</h2>
-          <a class="section-link" href="/buy?max=10000">See all <i data-icon="chevronRight"></i></a>
+          <div class="row-head-actions">
+            <button type="button" class="row-nav" id="under-prev" aria-label="Previous items"><i data-icon="chevronLeft"></i></button>
+            <button type="button" class="row-nav" id="under-next" aria-label="Next items"><i data-icon="chevronRight"></i></button>
+            <a class="section-link" href="/buy?max=10000">See all <i data-icon="chevronRight"></i></a>
+          </div>
         </div>
-        <div class="grid" id="under-results"></div>
+        <div class="row-carousel" id="under-results"></div>
       </section>
 
       <!-- Sell to us band -->
@@ -241,7 +244,7 @@
             <div><i data-icon="check"></i><span><strong>Browse every listing.</strong> Search the whole catalogue and filter by category, price, condition and city.</span></div>
             <div><i data-icon="check"></i><span><strong>Contact sellers in one tap.</strong> WhatsApp or call the seller straight from the listing — no middle step.</span></div>
             <div><i data-icon="check"></i><span><strong>List your item for free.</strong> Add up to 5 photos, set your price, and buyers contact you directly.</span></div>
-            <div><i data-icon="check"></i><span><strong>No account needed.</strong> Save favourites and contact sellers straight from your phone without signing up.</span></div>
+            <div><i data-icon="check"></i><span><strong>No account needed.</strong> Browse and contact sellers straight from your phone without signing up.</span></div>
           </div>
           <div class="sell-cta-row"><a class="btn btn-primary" href="/buy"><i data-icon="play"></i> Get it on Google Play</a><a class="btn btn-outline" href="/buy">See everything the app does →</a></div>
           <p class="muted" style="font-size:12px;margin-top:10px">Free · Android 7.0 or later · Contains ads</p>

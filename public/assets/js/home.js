@@ -70,18 +70,24 @@ if (slides.length) {
 // ---------- Listings ----------
 const form = document.getElementById("filters");
 const results = document.getElementById("results");
-const count = document.getElementById("count");
 const pagination = document.getElementById("pagination");
 
 async function load() {
   const demoRoute = history.state?.demoRoute || "";
   const qs = demoRoute.includes("?") ? demoRoute.split("?").slice(1).join("?") : location.search.slice(1);
   const query = qs ? "?" + qs : "?page=1";
+  const chipParams = new URLSearchParams(qs);
+  document.querySelectorAll("#filter-chips .chip").forEach((chip) => {
+    const cp = new URLSearchParams((chip.getAttribute("href") || "").split("?")[1] || "");
+    const active = [...cp].length
+      ? [...cp].every(([k, v]) => chipParams.get(k) === v)
+      : !chipParams.has("condition") && !chipParams.has("max");
+    chip.classList.toggle("active", active);
+  });
   try {
     const { items, total, page, pages } = await apiFetch(`/api/listings${query}`);
     const heroCount = document.getElementById("hero-count");
     if (heroCount) heroCount.textContent = String(total);
-    if (count) count.textContent = `${total} listing${total === 1 ? "" : "s"}`;
     if (results) results.innerHTML = items.length
       ? items.map((item) => listingCard(item, { showCategory: true })).join("")
       : '<p class="muted">No listings found. Try clearing your filters.</p>';
@@ -97,7 +103,7 @@ async function load() {
       }
     }
   } catch (err) {
-    if (count) count.textContent = err.message;
+    if (results) results.innerHTML = `<p class="muted">${escapeHtml(err.message)}</p>`;
   }
 }
 
@@ -105,7 +111,20 @@ async function loadSections() {
   try {
     const { items } = await apiFetch("/api/listings?size=120");
     const under = document.getElementById("under-results");
-    if (under) under.innerHTML = items.filter((i) => i.price <= 10000).slice(0, 6).map((i) => listingCard(i, { showCategory: true })).join("");
+    if (under) {
+      under.innerHTML = items.filter((i) => i.price <= 10000).slice(0, 12).map((i) => listingCard(i, { showCategory: true })).join("");
+      const prev = document.getElementById("under-prev");
+      const next = document.getElementById("under-next");
+      const syncNav = () => {
+        if (prev) prev.disabled = under.scrollLeft <= 2;
+        if (next) next.disabled = under.scrollLeft + under.clientWidth >= under.scrollWidth - 2;
+      };
+      const step = () => (under.querySelector(".card")?.getBoundingClientRect().width || 180) + 12;
+      prev?.addEventListener("click", () => under.scrollBy({ left: -step(), behavior: "smooth" }));
+      next?.addEventListener("click", () => under.scrollBy({ left: step(), behavior: "smooth" }));
+      under.addEventListener("scroll", syncNav, { passive: true });
+      syncNav();
+    }
     for (const grid of document.querySelectorAll("[data-stock]")) {
       const cat = grid.dataset.stock.replace(/&amp;/g, "&");
       const matches = items.filter((i) => i.category.toLowerCase() === cat.toLowerCase()).slice(0, 6);

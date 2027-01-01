@@ -11,6 +11,7 @@ export async function getListings(request, env) {
   const q = (url.searchParams.get("q") || "").trim().slice(0, 80);
   const category = (url.searchParams.get("category") || "").trim();
   const city = (url.searchParams.get("city") || "").trim();
+  const condition = (url.searchParams.get("condition") || "").trim();
   const min = Number(url.searchParams.get("min")) || 0;
   const max = Number(url.searchParams.get("max")) || 0;
   const page = Math.max(1, Math.min(100, Number(url.searchParams.get("page")) || 1));
@@ -21,6 +22,7 @@ export async function getListings(request, env) {
   const binds = [];
   if (category) { where.push("category = ?"); binds.push(category); }
   if (city && city !== "All") { where.push("city = ?"); binds.push(city); }
+  if (condition) { where.push("LOWER(condition) = ?"); binds.push(condition.toLowerCase()); }
   if (q) { where.push("(title LIKE ? OR description LIKE ?)"); binds.push(`%${q}%`, `%${q}%`); }
   if (min > 0) { where.push("price >= ?"); binds.push(min); }
   if (max > 0) { where.push("price <= ?"); binds.push(max); }

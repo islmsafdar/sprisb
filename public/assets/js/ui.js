@@ -144,10 +144,10 @@ export function renderStaticSections() {
 
   const trust = document.querySelector(".trust-strip");
   if (trust) trust.innerHTML = [
-    ["clock", "Same-day quote", "Price range on WhatsApp"],
+    ["clock", "Same-day delivery", "Quick local handover"],
     ["truck", "Free pickup", "Across the twin cities"],
     ["tag", "Cash on collection", "Paid on the spot"],
-    ["shield", "15-day checking", "On eligible used appliances"],
+    ["shield", "15 days checking", "On eligible used appliances"],
   ].map(([ic, title, sub]) => `<div class="trust-item">${icon(ic, 20)}<span><strong>${title}</strong><span>${sub}</span></span></div>`).join("");
 
   const sellItems = document.getElementById("sell-chips");
@@ -178,7 +178,6 @@ export function listingCard(item, { showCategory = true } = {}) {
     <div class="card-media">
       ${media}
       <span class="card-badge">${esc(condition)}</span>
-      <button type="button" class="card-fav" aria-label="Save">${icon("heart", 18)}</button>
     </div>
     <div class="card-body">
       <h3 class="card-title">${esc(item.title)}</h3>
@@ -188,18 +187,4 @@ export function listingCard(item, { showCategory = true } = {}) {
       ${item.seller_name ? `<div class="card-seller">Listed by ${esc(item.seller_name)}</div>` : ""}
     </div>
   </a>`;
-}
-
-// Favourite toggle without navigating to the listing (delegated once for dynamically rendered cards).
-if (!window.__cardFavBound) {
-  window.__cardFavBound = true;
-  document.addEventListener("click", (e) => {
-    const btn = e.target.closest(".card-fav");
-    if (!btn) return;
-    e.preventDefault();
-    e.stopPropagation();
-    const saved = btn.getAttribute("aria-pressed") === "true";
-    btn.setAttribute("aria-pressed", String(!saved));
-    btn.setAttribute("aria-label", saved ? "Save" : "Saved");
-  });
 }
