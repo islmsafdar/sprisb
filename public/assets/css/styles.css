@@ -241,10 +241,11 @@ body.drawer-open::before { content: ""; position: fixed; inset: 0; z-index: 80; 
 .quick-cat-label { width: 100%; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; transition: color .15s; }
 
 /* ---------- Filter chips ---------- */
-.filter-chips { display: flex; gap: 8px; overflow-x: auto; padding: 14px 0 4px; scrollbar-width: none; }
+.filter-chips { display: flex; gap: 8px; overflow-x: auto; padding: 0 0 14px; scrollbar-width: none; }
 .filter-chips::-webkit-scrollbar { display: none; }
-.chip { flex: none; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--foreground); font-size: 13px; font-weight: 600; transition: border-color .15s, color .15s; }
-.chip:hover, .chip.active { border-color: var(--buy); color: var(--buy); background: var(--buy-soft); }
+.chip { flex: none; padding: 7px 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--foreground); font-size: 13px; font-weight: 600; transition: border-color .15s, color .15s, background .15s; }
+.chip:hover { border-color: var(--buy); color: var(--buy); background: var(--buy-soft); }
+.chip.active { border-color: var(--buy); background: var(--buy); color: var(--buy-foreground); font-weight: 700; }
 
 /* ---------- Hero carousel banners ---------- */
 .carousel { position: relative; overflow: hidden; border-radius: 16px; background: var(--ink); margin-top: 12px; }

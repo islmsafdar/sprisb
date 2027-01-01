@@ -94,6 +94,8 @@ async function load() {
       ? [...cp].every(([k, v]) => chipParams.get(k) === v)
       : !chipParams.has("condition") && !chipParams.has("max");
     chip.classList.toggle("active", active);
+    if (active) chip.setAttribute("aria-current", "true");
+    else chip.removeAttribute("aria-current");
   });
   try {
     const { items, total, page, pages } = await apiFetch(`/api/listings${query}`);
