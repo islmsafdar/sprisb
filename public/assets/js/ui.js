@@ -143,7 +143,7 @@ export function renderStaticSections() {
   }
 }
 
-export function renderHomeCategories({ categories: categoryList = [], settings = {} }, items = []) {
+export function renderHomeCategories({ categories: categoryList = [], settings = {} }, items = [], { filtered = false, linkParams = "" } = {}) {
   const enabled = categoryList.filter((c) => !settings[c.slug] || settings[c.slug].show !== false);
   const quickBySlug = Object.fromEntries(quickCategories.map(([name, slug, href]) => [slug, { name, href }]));
   const uiMeta = (c) =>
@@ -192,10 +192,10 @@ export function renderHomeCategories({ categories: categoryList = [], settings =
     const count = Math.min(24, Math.max(1, Math.round(Number(cfg.count) || 10)));
     const matches = items.filter((i) => String(i.category || "").toLowerCase() === String(c.name || "").toLowerCase()).slice(0, count);
     return `<section id="stock-${escapeHtml(c.slug)}">
-      <div class="section-head"><h2>${escapeHtml(c.name)}</h2><a class="section-link" href="/buy?category=${encodeURIComponent(c.name)}">See all ${icon("chevronRight", 14)}</a></div>
+      <div class="section-head"><h2>${escapeHtml(c.name)}</h2><a class="section-link" href="/buy?category=${encodeURIComponent(c.name)}${linkParams}">See all ${icon("chevronRight", 14)}</a></div>
       <div class="grid" data-stock="${escapeHtml(c.name)}">${matches.length
         ? matches.map((i) => listingCard(i, { showCategory: false })).join("")
-        : '<p class="muted" style="font-size:13px">More items coming soon.</p>'}</div>
+        : `<p class="muted" style="font-size:13px">${filtered ? "No matching items." : "More items coming soon."}</p>`}</div>
     </section>`;
   };
   if (top) top.innerHTML = enabled.slice(0, split).map(section).join("");

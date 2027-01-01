@@ -72,11 +72,22 @@ const form = document.getElementById("filters");
 const results = document.getElementById("results");
 const pagination = document.getElementById("pagination");
 
-async function load() {
+function activeParams() {
   const demoRoute = history.state?.demoRoute || "";
   const qs = demoRoute.includes("?") ? demoRoute.split("?").slice(1).join("?") : location.search.slice(1);
-  const query = qs ? "?" + qs : "?page=1";
-  const chipParams = new URLSearchParams(qs);
+  return new URLSearchParams(qs);
+}
+
+function sectionParams() {
+  const params = activeParams();
+  params.delete("page");
+  params.delete("size");
+  return params;
+}
+
+async function load() {
+  const chipParams = activeParams();
+  const query = chipParams.toString() ? "?" + chipParams.toString() : "?page=1";
   document.querySelectorAll("#filter-chips .chip").forEach((chip) => {
     const cp = new URLSearchParams((chip.getAttribute("href") || "").split("?")[1] || "");
     const active = [...cp].length
@@ -107,15 +118,25 @@ async function load() {
   }
 }
 
+let sectionsToken = 0;
 async function loadSections() {
+  const token = ++sectionsToken;
+  const params = sectionParams();
+  const filtered = params.toString().length > 0;
+  const linkParams = new URLSearchParams(params);
+  linkParams.delete("category");
+  const linkSuffix = linkParams.toString() ? "&" + linkParams.toString() : "";
   try {
     const [{ items }, catData] = await Promise.all([
-      apiFetch("/api/listings?size=120"),
+      apiFetch("/api/listings?" + (params.toString() ? params.toString() + "&" : "") + "size=120"),
       apiFetch("/api/category-settings"),
     ]);
-    renderHomeCategories(catData, items);
+    if (token !== sectionsToken) return;
+    renderHomeCategories(catData, items, { filtered, linkParams: linkSuffix });
     const under = document.getElementById("under-results");
     if (under) {
+      const underLink = document.querySelector("#under-10000 .section-link");
+      if (underLink) underLink.setAttribute("href", "/buy?max=10000" + linkSuffix);
       under.innerHTML = items.filter((i) => i.price <= 10000).slice(0, 12).map((i) => listingCard(i, { showCategory: true })).join("");
       const prev = document.getElementById("under-prev");
       const next = document.getElementById("under-next");
@@ -123,10 +144,13 @@ async function loadSections() {
         if (prev) prev.disabled = under.scrollLeft <= 2;
         if (next) next.disabled = under.scrollLeft + under.clientWidth >= under.scrollWidth - 2;
       };
-      const step = () => (under.querySelector(".card")?.getBoundingClientRect().width || 180) + 12;
-      prev?.addEventListener("click", () => under.scrollBy({ left: -step(), behavior: "smooth" }));
-      next?.addEventListener("click", () => under.scrollBy({ left: step(), behavior: "smooth" }));
-      under.addEventListener("scroll", syncNav, { passive: true });
+      if (!under.dataset.navBound) {
+        under.dataset.navBound = "1";
+        const step = () => (under.querySelector(".card")?.getBoundingClientRect().width || 180) + 12;
+        prev?.addEventListener("click", () => under.scrollBy({ left: -step(), behavior: "smooth" }));
+        next?.addEventListener("click", () => under.scrollBy({ left: step(), behavior: "smooth" }));
+        under.addEventListener("scroll", syncNav, { passive: true });
+      }
       syncNav();
     }
   } catch {}
@@ -139,11 +163,12 @@ function go(overrides = {}) {
   const qs = next.toString();
   history.pushState({}, "", "/buy" + (qs ? "?" + qs : ""));
   load();
+  loadSections();
 }
 
 if (form) form.addEventListener("submit", (e) => { e.preventDefault(); go(); });
 // A single popstate handler routes to the latest home view (home.js is re-imported on each /buy visit).
-window.__homeReload = load;
+window.__homeReload = () => { load(); loadSections(); };
 if (!window.__homePopstateBound) {
   window.__homePopstateBound = true;
   window.addEventListener("popstate", () => window.__homeReload?.());
