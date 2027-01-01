@@ -205,19 +205,6 @@ function topChrome() {
   </div>`;
 }
 
-// Vector recreation of the Google Play badge at the reference 564:168 ratio (44px tall).
-const googlePlayBadge = () => `<svg viewBox="0 0 564 168" width="148" height="44" role="img" aria-label="Get it on Google Play">
-  <rect width="564" height="168" rx="20" fill="#000" stroke="#8a8a8a" stroke-width="3"/>
-  <g transform="translate(48 30) scale(3.05)">
-    <path d="M3.6 1.8 20.4 18 3.6 34.2C3.2 33.9 3 33.3 3 32.6V3.4C3 2.7 3.2 2.1 3.6 1.8Z" fill="#00d2ff"/>
-    <path d="M24.7 12.5 20.4 18l4.3 5.5 6.3-3.6c1.3-.7 1.3-2.1 0-2.8l-6.3-3.6Z" fill="#00e676"/>
-    <path d="M24.7 12.5 20.4 18 3.6 1.8c.6.5 1.6 1.5 3 2.3l14.7 8.4Z" fill="#ffea00"/>
-    <path d="M24.7 23.5 20.4 18 3.6 34.2c.6-.5 1.6-1.5 3-2.3l14.7-8.4Z" fill="#ff3d00"/>
-  </g>
-  <text x="184" y="58" fill="#e8eaed" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" letter-spacing="1.4">GET IT ON</text>
-  <text x="182" y="124" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="600" letter-spacing="-1.2">Google Play</text>
-</svg>`;
-
 const footerLink = ([label, href]) => `<li><a href="${href}">${label}</a></li>`;
 
 function footer() {
@@ -275,7 +262,6 @@ function footer() {
           </ul>
           <div class="footer-cta">
             <a class="footer-whatsapp-btn" href="${men}" target="_blank" rel="noopener">${waGlyph(18)}<span>Message us</span></a>
-            <a class="footer-play-btn" href="#" aria-label="Get CompanyName on Google Play">${googlePlayBadge()}</a>
           </div>
         </div>
         <div class="footer-cols">
@@ -292,7 +278,6 @@ function footer() {
         <div class="footer-legal-block">
           <p>© ${new Date().getFullYear()} CompanyName. Serving Islamabad &amp; Rawalpindi. A principal dealer — we buy and sell directly. Items marked "Listed by" a seller are posted by that seller, not by us.</p>
           <ul class="footer-legal-links">${legalLinks.map(footerLink).join("")}</ul>
-          <p>Google Play and the Google Play logo are trademarks of Google LLC.</p>
         </div>
         <p class="footer-credit">Powered and Developed by <a href="#">Design Point</a></p>
       </div>

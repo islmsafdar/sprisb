@@ -481,9 +481,6 @@ body.drawer-open::before { content: ""; position: fixed; inset: 0; z-index: 80; 
 .footer-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
 .footer-whatsapp-btn { display: inline-flex; height: 44px; align-items: center; gap: 8px; padding: 0 20px; border-radius: 9999px; background: var(--success); color: #fff; font-size: 14px; font-weight: 600; transition: background-color .15s; }
 .footer-whatsapp-btn:hover { background: color-mix(in srgb, var(--success) 90%, #000); }
-.footer-play-btn { display: inline-block; border-radius: 10px; transition: opacity .15s; }
-.footer-play-btn:hover { opacity: .9; }
-.footer-play-btn svg { display: block; height: 44px; width: auto; }
 .footer-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; row-gap: 36px; }
 @media (min-width: 640px) { .footer-cols { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (min-width: 1280px) { .footer-cols { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
