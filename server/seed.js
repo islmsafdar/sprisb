@@ -1,5 +1,6 @@
 // Auto-seed an empty D1 database with default categories and sample live listings.
 // Sample listing photos are served from static assets via /img/demo/... so no R2 upload is needed.
+import { ensureSettings } from "./settings.js";
 
 export const DEFAULT_CATEGORIES = [
   ["Air Conditioners", "air-conditioners"],
@@ -64,6 +65,7 @@ export async function ensureSeeded(env) {
   if (checked) return;
   checked = true;
   try {
+    await ensureSettings(env);
     const catCount = await env.DB.prepare("SELECT COUNT(*) AS n FROM categories").first();
     if (!catCount?.n) {
       for (let i = 0; i < DEFAULT_CATEGORIES.length; i++) {

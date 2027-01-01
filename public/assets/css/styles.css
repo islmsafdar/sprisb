@@ -435,6 +435,11 @@ body.drawer-open::before { content: ""; position: fixed; inset: 0; z-index: 80; 
 .admin-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; padding: 14px 16px; margin-bottom: 10px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); }
 .admin-actions { display: flex; gap: 8px; flex-wrap: wrap; }
 .admin-actions .btn-small, .admin-actions .btn-danger { border: 0; }
+.admin-panel { padding: 18px 20px; margin: 0 0 20px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); }
+.admin-panel h2 { font-size: 16px; margin: 0 0 6px; }
+.admin-panel p { margin: 0 0 12px; font-size: 13px; }
+.admin-panel textarea { min-height: 110px; resize: vertical; line-height: 1.6; }
+.admin-panel-actions { display: flex; align-items: center; gap: 12px; margin-top: 10px; flex-wrap: wrap; }
 
 /* ---------- Footer (matched to reference breakpoints & spacing) ---------- */
 .site-footer { position: relative; isolation: isolate; overflow: hidden; background: var(--ink); color: var(--on-ink-soft); border-top: 1px solid var(--ink-line); }

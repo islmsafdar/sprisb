@@ -1,6 +1,6 @@
 // Admin moderation queue (page is gated by Cloudflare Access).
 import { apiFetch } from "./api.js";
-import { initLayout } from "./layout.js";
+import { initLayout, loadTicker } from "./layout.js";
 import { renderStaticSections, escapeHtml, formatPrice } from "./ui.js";
 
 initLayout();
@@ -60,3 +60,42 @@ list.addEventListener("click", async (e) => {
 
 buttons.forEach((b) => b.addEventListener("click", () => load(b.dataset.status)));
 load("pending");
+
+const tickerInput = document.getElementById("ticker-lines");
+const tickerSave = document.getElementById("ticker-save-btn");
+const tickerStatus = document.getElementById("ticker-status");
+
+async function loadTickerText() {
+  try {
+    const { lines } = await apiFetch("/api/ticker");
+    tickerInput.value = (lines || []).join("\n");
+  } catch (err) {
+    tickerStatus.textContent = `Could not load ticker: ${err.message}`;
+  }
+}
+
+tickerSave.addEventListener("click", async () => {
+  const lines = tickerInput.value.split(/\r?\n/).map((s) => s.trim()).filter(Boolean);
+  if (!lines.length) {
+    tickerStatus.textContent = "Enter at least one announcement.";
+    return;
+  }
+  tickerSave.disabled = true;
+  tickerStatus.textContent = "Saving…";
+  try {
+    const { lines: saved } = await apiFetch("/api/admin/ticker", {
+      method: "PUT",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ lines }),
+    });
+    tickerInput.value = saved.join("\n");
+    tickerStatus.textContent = "Saved. Ticker updated across the site.";
+    loadTicker();
+  } catch (err) {
+    tickerStatus.textContent = `Save failed: ${err.message}`;
+  } finally {
+    tickerSave.disabled = false;
+  }
+});
+
+loadTickerText();

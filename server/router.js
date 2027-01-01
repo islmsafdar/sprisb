@@ -5,6 +5,7 @@ import { getListings, getListingBySlug, createListing } from "./listings.js";
 import { getAdminListings, updateListing, deleteListing } from "./admin.js";
 import { renderListingPage, renderSitemap } from "./pages.js";
 import { ensureSeeded } from "./seed.js";
+import { getTickerLines, handleAdminTicker } from "./settings.js";
 
 const STATIC_CACHE = "public, max-age=3600";
 
@@ -21,6 +22,10 @@ export async function handleRequest(request, env, ctx) {
     } else if (pathname === "/api/categories") {
       const { results } = await env.DB.prepare("SELECT id, name, slug FROM categories ORDER BY sort_order, name").all();
       response = json({ categories: results });
+    } else if (pathname === "/api/ticker" && request.method === "GET") {
+      response = json({ lines: await getTickerLines(env) });
+    } else if (pathname === "/api/admin/ticker") {
+      response = await handleAdminTicker(request, env);
     } else if (pathname === "/api/listings" && request.method === "GET") {
       response = await getListings(request, env);
     } else if (pathname === "/api/listings" && request.method === "POST") {

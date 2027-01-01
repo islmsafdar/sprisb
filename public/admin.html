@@ -16,6 +16,18 @@
   <main class="container section">
     <span class="eyebrow" style="color:var(--buy)">Moderation</span>
     <h1 style="font-family:var(--font-serif);font-size:clamp(1.5rem,3vw,2rem);margin:6px 0 20px">Review listings</h1>
+    <section class="admin-panel" aria-labelledby="ticker-heading">
+      <h2 id="ticker-heading">News ticker text</h2>
+      <p class="muted">One announcement per line. Shown in the scrolling ticker under the search bar on every page.</p>
+      <div class="field">
+        <label for="ticker-lines">Announcements</label>
+        <textarea id="ticker-lines" rows="5" placeholder="One announcement per line" maxlength="1800"></textarea>
+      </div>
+      <div class="admin-panel-actions">
+        <button type="button" class="btn-small" id="ticker-save-btn">Save ticker</button>
+        <span id="ticker-status" class="muted" aria-live="polite"></span>
+      </div>
+    </section>
     <div class="tabs">
       <button type="button" data-status="pending" class="btn-small active">Pending</button>
       <button type="button" data-status="live" class="btn-small">Live</button>

@@ -12,13 +12,24 @@ const tickerItems = [
   "New stock added daily",
   "Call or WhatsApp 0304 3536659",
 ];
-const tickerMarkup = () => {
+const tickerMarkup = (items = tickerItems) => {
   const group = (hidden) => `<span class="ticker-group"${hidden ? ' aria-hidden="true"' : ""}>${
-    tickerItems.map((t) => `<span>${escapeText(t)}</span><span class="ticker-sep" aria-hidden="true">✦</span>`).join("")
+    items.map((t) => `<span>${escapeText(t)}</span><span class="ticker-sep" aria-hidden="true">✦</span>`).join("")
   }</span>`;
   return `<div class="ticker-track">${group(false)}${group(true)}</div>`;
 };
 const escapeText = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+export async function loadTicker() {
+  try {
+    const res = await fetch("/api/ticker", { cache: "no-store" });
+    if (!res.ok) return;
+    const data = await res.json();
+    if (!Array.isArray(data.lines) || !data.lines.length) return;
+    const el = document.querySelector(".news-ticker");
+    if (el) el.innerHTML = tickerMarkup(data.lines);
+  } catch {}
+}
 
 export const menus = {
   buy: {
@@ -409,4 +420,5 @@ export function initLayout() {
     if (a.getAttribute("href") === activeHref) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   });
+  loadTicker();
 }
