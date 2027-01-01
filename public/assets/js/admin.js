@@ -6,6 +6,19 @@ import { renderStaticSections, escapeHtml, formatPrice } from "./ui.js";
 initLayout();
 renderStaticSections();
 
+const sectionToggles = [...document.querySelectorAll(".admin-toggle")];
+for (const toggle of sectionToggles) {
+  toggle.addEventListener("click", () => {
+    const willOpen = toggle.getAttribute("aria-expanded") !== "true";
+    for (const t of sectionToggles) {
+      const open = t === toggle && willOpen;
+      t.setAttribute("aria-expanded", String(open));
+      const body = document.getElementById(t.getAttribute("aria-controls"));
+      if (body) body.hidden = !open;
+    }
+  });
+}
+
 const list = document.getElementById("admin-list");
 const buttons = [...document.querySelectorAll(".tabs button")];
 let current = "pending";

@@ -435,16 +435,19 @@ body.drawer-open::before { content: ""; position: fixed; inset: 0; z-index: 80; 
 .admin-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; padding: 14px 16px; margin-bottom: 10px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); }
 .admin-actions { display: flex; gap: 8px; flex-wrap: wrap; }
 .admin-actions .btn-small, .admin-actions .btn-danger { border: 0; }
-.admin-panel { padding: 18px 20px; margin: 0 0 20px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); }
-.admin-panel h2 { font-size: 16px; margin: 0 0 6px; }
-.admin-panel p { margin: 0 0 12px; font-size: 13px; }
-.admin-panel textarea { min-height: 110px; resize: vertical; line-height: 1.6; }
-.admin-panel-actions { display: flex; align-items: center; gap: 12px; margin-top: 10px; flex-wrap: wrap; }
-.admin-section-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.admin-panel { margin: 0 0 12px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card); }
+.admin-section-heading { margin: 0; font-size: 15px; }
+.admin-toggle { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; padding: 14px 18px; border: 0; border-radius: var(--radius); background: transparent; color: var(--foreground); text-align: left; font: inherit; font-weight: 700; cursor: pointer; }
+.admin-toggle:hover { background: var(--muted); }
+.admin-toggle:focus-visible { outline: 2px solid var(--buy); outline-offset: -2px; }
 .admin-section-title { display: flex; align-items: center; gap: 12px; min-width: 0; }
 .admin-section-icon { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 10px; flex: none; background: var(--buy); color: var(--buy-foreground); }
-.admin-section-head h2 { font-size: 16px; margin: 0; }
-.admin-section-head p { margin: 4px 0 0; font-size: 13px; }
+.admin-chevron { display: inline-flex; align-items: center; color: var(--muted-foreground); transition: transform .2s ease; flex: none; }
+.admin-toggle[aria-expanded="true"] .admin-chevron { transform: rotate(180deg); }
+.admin-panel-body { padding: 0 18px 18px; border-top: 1px solid var(--border); }
+.admin-panel-body > p { margin: 12px 0; font-size: 13px; }
+.admin-panel textarea { min-height: 110px; resize: vertical; line-height: 1.6; }
+.admin-panel-actions { display: flex; align-items: center; gap: 12px; margin-top: 10px; flex-wrap: wrap; }
 .admin-site-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 @media (max-width: 640px) { .admin-site-grid { grid-template-columns: 1fr; } }
 .admin-cat-list { display: grid; gap: 8px; margin-top: 14px; }

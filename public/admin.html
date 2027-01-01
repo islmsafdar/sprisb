@@ -18,77 +18,83 @@
     <h1 style="font-family:var(--font-serif);font-size:clamp(1.5rem,3vw,2rem);margin:6px 0 20px">Manage your site</h1>
 
     <section class="admin-panel" aria-labelledby="site-settings-heading">
-      <div class="admin-section-head">
-        <div class="admin-section-title">
-          <span class="admin-section-icon"><i data-icon="sliders"></i></span>
-          <div>
-            <h2 id="site-settings-heading">Manage Site Name, Tagline &amp; Contact etc.</h2>
-            <p class="muted">Update your brand name, tagline, phone number, hours and footer text.</p>
-          </div>
+      <h2 class="admin-section-heading">
+        <button type="button" class="admin-toggle" aria-expanded="false" aria-controls="site-settings-body">
+          <span class="admin-section-title"><span class="admin-section-icon"><i data-icon="sliders"></i></span><span id="site-settings-heading">Manage Site Name, Tagline &amp; Contact etc.</span></span>
+          <span class="admin-chevron"><i data-icon="chevronDown"></i></span>
+        </button>
+      </h2>
+      <div class="admin-panel-body" id="site-settings-body" hidden>
+        <p class="muted">Update your brand name, tagline, phone number, hours and footer text.</p>
+        <div class="admin-site-grid">
+          <div class="field"><label for="site-name-input">Site name</label><input id="site-name-input" type="text" maxlength="80" placeholder="CompanyName"></div>
+          <div class="field"><label for="site-tagline-input">Tagline</label><input id="site-tagline-input" type="text" maxlength="120" placeholder="Buy · Sell · Free pickup"></div>
+          <div class="field"><label for="site-phone-input">Contact phone</label><input id="site-phone-input" type="text" maxlength="30" placeholder="0304 3536659"></div>
+          <div class="field"><label for="site-hours-input">Working hours</label><input id="site-hours-input" type="text" maxlength="120" placeholder="9 AM – 9 PM, seven days a week"></div>
+          <div class="field"><label for="site-pickup-input">Pickup area</label><input id="site-pickup-input" type="text" maxlength="120" placeholder="Free pickup across Islamabad & Rawalpindi"></div>
+          <div class="field"><label for="site-footer-tagline-input">Footer tagline</label><input id="site-footer-tagline-input" type="text" maxlength="160"></div>
         </div>
-        <button type="button" class="btn-small" id="site-settings-save-btn">Save site settings</button>
+        <div class="admin-panel-actions">
+          <button type="button" class="btn-small" id="site-settings-save-btn">Save site settings</button>
+          <span id="site-settings-status" class="muted" aria-live="polite"></span>
+        </div>
       </div>
-      <div class="admin-site-grid">
-        <div class="field"><label for="site-name-input">Site name</label><input id="site-name-input" type="text" maxlength="80" placeholder="CompanyName"></div>
-        <div class="field"><label for="site-tagline-input">Tagline</label><input id="site-tagline-input" type="text" maxlength="120" placeholder="Buy · Sell · Free pickup"></div>
-        <div class="field"><label for="site-phone-input">Contact phone</label><input id="site-phone-input" type="text" maxlength="30" placeholder="0304 3536659"></div>
-        <div class="field"><label for="site-hours-input">Working hours</label><input id="site-hours-input" type="text" maxlength="120" placeholder="9 AM – 9 PM, seven days a week"></div>
-        <div class="field"><label for="site-pickup-input">Pickup area</label><input id="site-pickup-input" type="text" maxlength="120" placeholder="Free pickup across Islamabad & Rawalpindi"></div>
-        <div class="field"><label for="site-footer-tagline-input">Footer tagline</label><input id="site-footer-tagline-input" type="text" maxlength="160"></div>
-      </div>
-      <div class="admin-panel-actions"><span id="site-settings-status" class="muted" aria-live="polite"></span></div>
     </section>
 
     <section class="admin-panel" aria-labelledby="cat-settings-heading">
-      <div class="admin-section-head">
-        <div class="admin-section-title">
-          <span class="admin-section-icon"><i data-icon="grid"></i></span>
-          <div>
-            <h2 id="cat-settings-heading">Manage Frontpage (categories and No. of items to show on frontpage)</h2>
-            <p class="muted">Choose which categories appear on the frontpage and how many items each shows.</p>
-          </div>
+      <h2 class="admin-section-heading">
+        <button type="button" class="admin-toggle" aria-expanded="false" aria-controls="cat-settings-body">
+          <span class="admin-section-title"><span class="admin-section-icon"><i data-icon="grid"></i></span><span id="cat-settings-heading">Manage Frontpage (categories and No. of items to show on frontpage)</span></span>
+          <span class="admin-chevron"><i data-icon="chevronDown"></i></span>
+        </button>
+      </h2>
+      <div class="admin-panel-body" id="cat-settings-body" hidden>
+        <p class="muted">Choose which categories appear on the frontpage and how many items each shows.</p>
+        <div id="admin-category-list" class="admin-cat-list" aria-live="polite"><p class="muted">Loading…</p></div>
+        <div class="admin-panel-actions">
+          <button type="button" class="btn-small" id="cat-settings-save-btn">Save categories</button>
+          <span id="cat-settings-status" class="muted" aria-live="polite"></span>
         </div>
-        <button type="button" class="btn-small" id="cat-settings-save-btn">Save categories</button>
       </div>
-      <div id="admin-category-list" class="admin-cat-list" aria-live="polite"><p class="muted">Loading…</p></div>
-      <div class="admin-panel-actions"><span id="cat-settings-status" class="muted" aria-live="polite"></span></div>
     </section>
 
     <section class="admin-panel" aria-labelledby="ads-heading">
-      <div class="admin-section-head">
-        <div class="admin-section-title">
-          <span class="admin-section-icon"><i data-icon="check"></i></span>
-          <div>
-            <h2 id="ads-heading">Approve / Reject / Delete / Mark sold Ads</h2>
-            <p class="muted">Review submitted ads and control what goes live.</p>
-          </div>
+      <h2 class="admin-section-heading">
+        <button type="button" class="admin-toggle" aria-expanded="false" aria-controls="ads-body">
+          <span class="admin-section-title"><span class="admin-section-icon"><i data-icon="check"></i></span><span id="ads-heading">Approve / Reject / Delete / Mark sold Ads</span></span>
+          <span class="admin-chevron"><i data-icon="chevronDown"></i></span>
+        </button>
+      </h2>
+      <div class="admin-panel-body" id="ads-body" hidden>
+        <p class="muted">Review submitted ads and control what goes live.</p>
+        <div class="tabs">
+          <button type="button" data-status="pending" class="btn-small active">Pending</button>
+          <button type="button" data-status="live" class="btn-small">Live</button>
+          <button type="button" data-status="sold" class="btn-small">Sold</button>
+          <button type="button" data-status="rejected" class="btn-small">Rejected</button>
         </div>
+        <div id="admin-list" aria-live="polite"></div>
       </div>
-      <div class="tabs">
-        <button type="button" data-status="pending" class="btn-small active">Pending</button>
-        <button type="button" data-status="live" class="btn-small">Live</button>
-        <button type="button" data-status="sold" class="btn-small">Sold</button>
-        <button type="button" data-status="rejected" class="btn-small">Rejected</button>
-      </div>
-      <div id="admin-list" aria-live="polite"></div>
     </section>
 
     <section class="admin-panel" aria-labelledby="ticker-heading">
-      <div class="admin-section-head">
-        <div class="admin-section-title">
-          <span class="admin-section-icon"><i data-icon="message"></i></span>
-          <div>
-            <h2 id="ticker-heading">Update News Ticker</h2>
-            <p class="muted">One announcement per line. Shown in the scrolling ticker under the search bar on every page.</p>
-          </div>
+      <h2 class="admin-section-heading">
+        <button type="button" class="admin-toggle" aria-expanded="false" aria-controls="ticker-body">
+          <span class="admin-section-title"><span class="admin-section-icon"><i data-icon="message"></i></span><span id="ticker-heading">Update News Ticker</span></span>
+          <span class="admin-chevron"><i data-icon="chevronDown"></i></span>
+        </button>
+      </h2>
+      <div class="admin-panel-body" id="ticker-body" hidden>
+        <p class="muted">One announcement per line. Shown in the scrolling ticker under the search bar on every page.</p>
+        <div class="field">
+          <label for="ticker-lines">Announcements</label>
+          <textarea id="ticker-lines" rows="5" placeholder="One announcement per line" maxlength="1800"></textarea>
         </div>
-        <button type="button" class="btn-small" id="ticker-save-btn">Save ticker</button>
+        <div class="admin-panel-actions">
+          <button type="button" class="btn-small" id="ticker-save-btn">Save ticker</button>
+          <span id="ticker-status" class="muted" aria-live="polite"></span>
+        </div>
       </div>
-      <div class="field">
-        <label for="ticker-lines">Announcements</label>
-        <textarea id="ticker-lines" rows="5" placeholder="One announcement per line" maxlength="1800"></textarea>
-      </div>
-      <div class="admin-panel-actions"><span id="ticker-status" class="muted" aria-live="polite"></span></div>
     </section>
   </main>
   <div data-chrome="bottom"></div>
