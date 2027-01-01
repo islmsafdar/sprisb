@@ -358,9 +358,11 @@ body.drawer-open::before { content: ""; position: fixed; inset: 0; z-index: 80; 
 .sell-cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
 .sell-chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .sell-sub { display: grid; gap: 12px; padding-top: 20px; border-top: 1px solid var(--border); }
+@media (min-width: 768px) { .sell-sub { grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; } }
 .listing-widget { padding: 18px; border: 1px solid var(--border); border-radius: 14px; background: var(--card); }
 .listing-widget h4 { margin: 0; font-size: 16px; font-weight: 600; }
 .listing-widget p { margin: 4px 0 14px; font-size: 13px; color: var(--muted-foreground); }
+.listing-widget > .btn { align-self: flex-start; }
 .widget-steps { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
 .widget-step { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: 999px; background: var(--muted); font-size: 12px; font-weight: 600; }
 .widget-step b { display: grid; place-items: center; width: 18px; height: 18px; border-radius: 999px; background: var(--buy); color: var(--buy-foreground); font-size: 10px; }
