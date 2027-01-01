@@ -416,25 +416,6 @@ body.drawer-open::before { content: ""; position: fixed; inset: 0; z-index: 80; 
 .faq-item summary::-webkit-details-marker { display: none; }
 .faq-item p { margin: 8px 0 0; color: var(--muted-foreground); font-size: 13px; }
 
-/* ---------- App promo ---------- */
-.app-promo { padding: 44px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); background: color-mix(in srgb, var(--buy-soft) 65%, var(--background)); }
-.app-promo-inner { display: grid; gap: 28px; align-items: center; }
-@media (min-width: 1024px) { .app-promo-inner { grid-template-columns: 1.1fr .9fr; } }
-.app-promo h2 { margin: 4px 0 10px; font-size: clamp(1.35rem, 3vw, 2rem); }
-.app-promo p { margin: 0; color: var(--muted-foreground); font-size: 14px; }
-.app-features { display: grid; gap: 10px; margin: 18px 0; }
-.app-features div { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; }
-.app-features .icon { color: var(--success); margin-top: 2px; }
-.app-phone { display: flex; gap: 12px; justify-content: center; align-items: flex-end; }
-.phone-mock { width: 150px; height: 290px; border: 6px solid var(--ink); border-radius: 24px; background: var(--card); padding: 10px; box-shadow: var(--shadow-lg); display: flex; flex-direction: column; gap: 8px; }
-.phone-mock:nth-child(2) { transform: translateY(-16px) rotate(4deg); }
-.phone-bar { height: 8px; width: 36px; border-radius: 99px; background: var(--border-strong); margin: 0 auto 4px; }
-.phone-search { height: 24px; border-radius: 99px; background: var(--muted); }
-.phone-tile { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
-.phone-tile span { aspect-ratio: 1; border-radius: 8px; background: var(--muted); border: 1px solid var(--border); }
-.phone-row { display: flex; gap: 6px; }
-.phone-row span { flex: 1; height: 44px; border-radius: 8px; background: var(--muted); }
-
 /* ---------- Forms ---------- */
 .form-card { max-width: 780px; margin: 0 auto; padding: 28px; border-radius: 16px; border: 1px solid var(--border); background: var(--card); box-shadow: var(--shadow-sm); }
 .form { display: grid; gap: 16px; }

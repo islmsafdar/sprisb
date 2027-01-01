@@ -210,18 +210,6 @@ const PAGES = {
       ["Areas we cover", "Islamabad and Rawalpindi — sectors, societies, Bahria Town, DHA and nearby areas.", "map"],
     ]) + CTA_BAND,
   }),
-  "/app": () => shell({
-    title: "Android app", eyebrow: "Buy & sell from your phone", crumbs: [["Android app", ""]],
-    lead: "The free CompanyName app for Android: browse used and new items across Islamabad and Rawalpindi, contact sellers in one tap and list your own item for free.",
-    cta: `<a class="btn btn-outline" href="#">Get it on Google Play</a><a class="btn btn-primary" href="/buy">Browse on the web</a>`,
-    body: `<div class="content-cards">${[
-      ["Browse every listing", "Search the whole catalogue and filter by category, price, condition and city.", "search"],
-      ["Contact sellers in one tap", "WhatsApp or call the seller straight from the listing — no middle step.", "phone"],
-      ["List your item for free", "Add photos, set your price, and buyers contact you directly. No account needed.", "plus"],
-      ["Local pickup and delivery", "Book a free collection slot across Islamabad & Rawalpindi.", "truck"],
-    ].map(([h, t, i]) => `<div class="content-card"><span class="content-card-icon">${icon(i, 20)}</span><h2>${escapeHtml(h)}</h2><p>${escapeHtml(t)}</p></div>`).join("")}</div>
-    <p class="muted" style="font-size:12px">Free · Android 7.0 or later · Google Play and the Google Play logo are trademarks of Google LLC.</p>` + CTA_BAND,
-  }),
   "/become-a-vendor": () => shell({
     title: "Become a vendor", eyebrow: "Buy & sell with us", crumbs: [["Become a vendor", ""]],
     lead: "Trade dealers, shops and bulk sellers can work with us for regular buying, stocking and clearance jobs.",
@@ -269,16 +257,6 @@ const PAGES = {
       <h2>Questions</h2><p>Call or WhatsApp ${PHONE}, or visit our <a href="/contact">Contact page</a>.</p>
     </div>`,
   }),
-  "/privacy/app": () => shell({
-    title: "App privacy", eyebrow: "Legal · Android app", crumbs: [["Privacy", "/privacy"], ["App privacy", ""]],
-    lead: "How the CompanyName Android app handles listing photos, contact details and messages.",
-    body: `<div class="content-prose">
-      <h2>Information in the app</h2><p>The app lets you browse listings, contact sellers by WhatsApp or phone, and post your own item. When you post an item, the photos, title, price, description, name and phone number you enter are shown publicly on your listing after review.</p>
-      <h2>Device permissions</h2><p>The app asks for photo/gallery or camera access only when you choose to add photos to a listing. You can decline and browse without it.</p>
-      <h2>Storage and messages</h2><p>WhatsApp and phone calls leave the app through those services and are governed by their privacy policies.</p>
-      <h2>Contact</h2><p>For privacy questions, call or WhatsApp ${PHONE}, 9 AM – 9 PM.</p>
-    </div>`,
-  }),
   "/llms.txt": () => shell({
     title: "AI summary (llms.txt)", eyebrow: "Machine-readable summary", crumbs: [["AI summary", ""]],
     lead: "Short summary of CompanyName for assistants and crawlers.",
@@ -300,7 +278,7 @@ Buy: checked, condition-graded stock with 15-day checking warranty on eligible u
 Sell to us: send photos on WhatsApp → same-day price range → free pickup and cash on collection.
 List yourself: 1–5 photos, product details, your details; free, no account; reviewed before publishing.
 Clearances: one visit, one lot price, free removal.
-Pages: /buy, /sell, /prices, /locations, /guides, /how-it-works, /warranty-policy, /faq, /about, /request, /reviews, /blog, /case-studies, /app, /contact, /become-a-vendor, /vendor/login, /terms, /privacy, /privacy/app.</pre>`,
+Pages: /buy, /sell, /prices, /locations, /guides, /how-it-works, /warranty-policy, /faq, /about, /request, /reviews, /blog, /case-studies, /contact, /become-a-vendor, /vendor/login, /terms, /privacy.</pre>`,
   }),
 };
 
@@ -393,7 +371,7 @@ async function buyCategoryPage(slug) {
     <div class="grid" id="results" aria-live="polite">${data.items.length ? data.items.map((i) => listingCard(i)).join("") : '<p class="muted">No items match this filter yet. Try another filter or <a href="/request">request this item</a>.</p>'}</div>
     <div class="content-links"><a class="chip" href="/prices/${cat.slug}">${escapeHtml(cat.name)} price guide</a><a class="chip" href="/sell/${cat.slug}">Sell your ${escapeHtml(cat.name.toLowerCase())}</a><a class="chip" href="/buy">Browse all stock</a></div>`;
   return shell({
-    title: cat.name, eyebrow: `${cat.group} · ${cat.count}`, crumbs: [["Browse", "/buy"], [cat.name, ""]],
+    title: cat.name, eyebrow: cat.group, crumbs: [["Browse", "/buy"], [cat.name, ""]],
     lead: `Browse ${cat.name.toLowerCase()} for sale across Islamabad & Rawalpindi. Check the condition grade, call or WhatsApp the seller, or ask us to source a specific model.`,
     cta: `<a class="btn btn-success" href="${WA}?text=${encodeURIComponent(`Assalam o Alaikum! I am looking for ${cat.name}.`)}" target="_blank" rel="noopener">${icon("whatsapp", 20)} Ask about ${escapeHtml(cat.name.toLowerCase())}</a>`,
     body,
