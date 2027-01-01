@@ -237,7 +237,7 @@ function footer() {
       ["Pickup &amp; delivery", "/locations"], ["Site visits for big jobs", "/sell"], ["Outside these areas?", "/contact"],
     ] },
     { title: "Company", links: [
-      ["About us", "/about"], ["Android app", "/app"], ["Guides", "/guides"], ["Blog", "/blog"],
+      ["About us", "/about"], ["Guides", "/guides"], ["Blog", "/blog"],
       ["Case studies", "/case-studies"], ["Reviews", "/reviews"], ["Become a vendor", "/become-a-vendor"], ["Vendor login", "/vendor/login"],
     ] },
     { title: "Help &amp; policies", wideOnMobile: true, links: [
@@ -258,7 +258,7 @@ function footer() {
     ["Mobiles &amp; Tablets prices", "/prices/mobiles-tablets"], ["Cameras, Gaming &amp; Gadgets prices", "/prices/cameras-gaming"],
     ["All price guides", "/prices"],
   ];
-  const legalLinks = [["Terms", "/terms"], ["Privacy", "/privacy"], ["Warranty policy", "/warranty-policy"], ["App privacy", "/privacy/app"]];
+  const legalLinks = [["Terms", "/terms"], ["Privacy", "/privacy"], ["Warranty policy", "/warranty-policy"]];
   return `<footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-top-grid">
