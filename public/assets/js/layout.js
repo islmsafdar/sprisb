@@ -71,6 +71,57 @@ export async function loadSiteSettings() {
   } catch {}
 }
 
+export function applyFooterSettings(footer = {}) {
+  for (const li of document.querySelectorAll("footer [data-footer-key]")) {
+    const cfg = footer[li.dataset.footerKey];
+    if (!cfg) continue;
+    li.hidden = cfg.show === false;
+    const a = li.querySelector("a");
+    if (a && cfg.label) a.textContent = cfg.label;
+  }
+  for (const group of document.querySelectorAll("footer .footer-col, footer .footer-browse-row")) {
+    const links = [...group.querySelectorAll("[data-footer-key]")];
+    group.hidden = links.length > 0 && links.every((li) => li.hidden);
+  }
+}
+
+export function applyPageSettings({ pages = {}, footer = {} } = {}) {
+  const route = (history.state?.demoRoute || location.pathname || "/buy").split("?")[0];
+  const cfg = pages[route];
+  const setMeta = (attrs, content) => {
+    if (!content) return;
+    let el = [...document.head.querySelectorAll("meta")].find((m) =>
+      Object.entries(attrs).every(([k, v]) => m.getAttribute(k) === v)
+    );
+    if (!el) {
+      el = document.createElement("meta");
+      for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+      document.head.appendChild(el);
+    }
+    el.setAttribute("content", content);
+  };
+  if (cfg?.title) document.title = cfg.title;
+  if (cfg?.description) setMeta({ name: "description" }, cfg.description);
+  if (cfg?.tags) setMeta({ name: "keywords" }, cfg.tags);
+  if (cfg?.image) {
+    setMeta({ property: "og:image" }, cfg.image);
+    setMeta({ name: "twitter:image" }, cfg.image);
+    setMeta({ property: "og:title" }, cfg.title || document.title);
+    setMeta({ property: "og:description" }, cfg.description || cfg.image);
+  }
+  applyFooterSettings(footer);
+}
+
+export async function loadPageSettings() {
+  try {
+    const res = await fetch("/api/page-settings", { cache: "no-store" });
+    if (!res.ok) return null;
+    const data = await res.json();
+    applyPageSettings(data);
+    return data;
+  } catch { return null; }
+}
+
 export const menus = {
   buy: {
     label: "Buy from us", icon: "bag", all: "Browse all stock", allHref: "/buy",
@@ -256,47 +307,57 @@ function topChrome() {
   </div>`;
 }
 
-const footerLink = ([label, href]) => `<li><a href="${href}">${label}</a></li>`;
+export const footerLinkKey = (label, href) => `${String(label).replace(/&amp;/g, "&")}|${href}`;
+const footerLink = ([label, href]) =>
+  `<li data-footer-key="${escapeText(footerLinkKey(label, href))}"><a href="${href}">${label}</a></li>`;
+
+export const footerCols = [
+  { title: "Buy from us", links: [
+    ["Browse all stock", "/buy"], ["Request a specific item", "/request"], ["Price guides", "/prices"],
+    ["15-day checking warranty", "/warranty-policy"], ["Customer reviews", "/reviews"], ["How buying works", "/how-it-works"],
+  ] },
+  { title: "Sell to us", links: [
+    ["How selling works", "/sell"], ["List your product yourself", "/add-product"],
+    ["Sell an air conditioner", "/sell/air-conditioners"], ["Sell a refrigerator", "/sell/refrigerators"],
+    ["Sell a washing machine", "/sell/washing-machines"], ["Sell home furniture", "/sell/home-furniture"],
+    ["House clearance", "/sell"], ["Office clearance", "/sell"],
+  ] },
+  { title: "Areas we cover", links: [
+    ["Islamabad", "/locations/islamabad"], ["Rawalpindi", "/locations/rawalpindi"], ["All covered areas", "/locations"],
+    ["Pickup &amp; delivery", "/locations"], ["Site visits for big jobs", "/sell"], ["Outside these areas?", "/contact"],
+  ] },
+  { title: "Company", links: [
+    ["About us", "/about"], ["Guides", "/guides"], ["Blog", "/blog"],
+    ["Case studies", "/case-studies"], ["Reviews", "/reviews"], ["Become a vendor", "/become-a-vendor"], ["Vendor login", "/vendor/login"],
+  ] },
+  { title: "Help &amp; policies", wideOnMobile: true, links: [
+    ["FAQ", "/faq"], ["Contact", "/contact"], ["Warranty policy", "/warranty-policy"], ["Terms", "/terms"],
+    ["Privacy policy", "/privacy"], ["AI summary (llms.txt)", "/llms.txt"], ["Full reference (llms-full.txt)", "/llms-full.txt"],
+  ] },
+];
+export const shopCats = [
+  ["Air Conditioners", "/buy/air-conditioners"], ["Refrigerators &amp; Freezers", "/buy/refrigerators"], ["Washing Machines", "/buy/washing-machines"],
+  ["Kitchen Appliances", "/buy/kitchen-appliances"], ["LED TVs &amp; Entertainment", "/buy/led-tv"], ["Laptops &amp; Computers", "/buy/laptops-computers"],
+  ["Mobiles &amp; Tablets", "/buy/mobiles-tablets"], ["Cameras, Gaming &amp; Gadgets", "/buy/cameras-gaming"], ["Home Furniture", "/buy/home-furniture"],
+  ["Office Furniture", "/buy/office-furniture"], ["Generators, UPS &amp; Solar", "/buy/generators-ups-solar"], ["Gym &amp; Fitness Equipment", "/buy/gym-fitness"],
+];
+export const priceGuides = [
+  ["Air Conditioners prices", "/prices/air-conditioners"], ["Refrigerators &amp; Freezers prices", "/prices/refrigerators"],
+  ["Washing Machines prices", "/prices/washing-machines"], ["Kitchen Appliances prices", "/prices/kitchen-appliances"],
+  ["LED TVs &amp; Entertainment prices", "/prices/led-tv"], ["Laptops &amp; Computers prices", "/prices/laptops-computers"],
+  ["Mobiles &amp; Tablets prices", "/prices/mobiles-tablets"], ["Cameras, Gaming &amp; Gadgets prices", "/prices/cameras-gaming"],
+  ["All price guides", "/prices"],
+];
+export const legalLinks = [["Terms", "/terms"], ["Privacy", "/privacy"], ["Warranty policy", "/warranty-policy"]];
+export const allFooterLinks = () => [
+  ...footerCols.flatMap((c) => c.links),
+  ...shopCats,
+  ...priceGuides,
+  ...legalLinks,
+];
 
 function footer() {
-  const cols = [
-    { title: "Buy from us", links: [
-      ["Browse all stock", "/buy"], ["Request a specific item", "/request"], ["Price guides", "/prices"],
-      ["15-day checking warranty", "/warranty-policy"], ["Customer reviews", "/reviews"], ["How buying works", "/how-it-works"],
-    ] },
-    { title: "Sell to us", links: [
-      ["How selling works", "/sell"], ["List your product yourself", "/add-product"],
-      ["Sell an air conditioner", "/sell/air-conditioners"], ["Sell a refrigerator", "/sell/refrigerators"],
-      ["Sell a washing machine", "/sell/washing-machines"], ["Sell home furniture", "/sell/home-furniture"],
-      ["House clearance", "/sell"], ["Office clearance", "/sell"],
-    ] },
-    { title: "Areas we cover", links: [
-      ["Islamabad", "/locations/islamabad"], ["Rawalpindi", "/locations/rawalpindi"], ["All covered areas", "/locations"],
-      ["Pickup &amp; delivery", "/locations"], ["Site visits for big jobs", "/sell"], ["Outside these areas?", "/contact"],
-    ] },
-    { title: "Company", links: [
-      ["About us", "/about"], ["Guides", "/guides"], ["Blog", "/blog"],
-      ["Case studies", "/case-studies"], ["Reviews", "/reviews"], ["Become a vendor", "/become-a-vendor"], ["Vendor login", "/vendor/login"],
-    ] },
-    { title: "Help &amp; policies", wideOnMobile: true, links: [
-      ["FAQ", "/faq"], ["Contact", "/contact"], ["Warranty policy", "/warranty-policy"], ["Terms", "/terms"],
-      ["Privacy policy", "/privacy"], ["AI summary (llms.txt)", "/llms.txt"], ["Full reference (llms-full.txt)", "/llms-full.txt"],
-    ] },
-  ];
-  const shopCats = [
-    ["Air Conditioners", "/buy/air-conditioners"], ["Refrigerators &amp; Freezers", "/buy/refrigerators"], ["Washing Machines", "/buy/washing-machines"],
-    ["Kitchen Appliances", "/buy/kitchen-appliances"], ["LED TVs &amp; Entertainment", "/buy/led-tv"], ["Laptops &amp; Computers", "/buy/laptops-computers"],
-    ["Mobiles &amp; Tablets", "/buy/mobiles-tablets"], ["Cameras, Gaming &amp; Gadgets", "/buy/cameras-gaming"], ["Home Furniture", "/buy/home-furniture"],
-    ["Office Furniture", "/buy/office-furniture"], ["Generators, UPS &amp; Solar", "/buy/generators-ups-solar"], ["Gym &amp; Fitness Equipment", "/buy/gym-fitness"],
-  ];
-  const priceGuides = [
-    ["Air Conditioners prices", "/prices/air-conditioners"], ["Refrigerators &amp; Freezers prices", "/prices/refrigerators"],
-    ["Washing Machines prices", "/prices/washing-machines"], ["Kitchen Appliances prices", "/prices/kitchen-appliances"],
-    ["LED TVs &amp; Entertainment prices", "/prices/led-tv"], ["Laptops &amp; Computers prices", "/prices/laptops-computers"],
-    ["Mobiles &amp; Tablets prices", "/prices/mobiles-tablets"], ["Cameras, Gaming &amp; Gadgets prices", "/prices/cameras-gaming"],
-    ["All price guides", "/prices"],
-  ];
-  const legalLinks = [["Terms", "/terms"], ["Privacy", "/privacy"], ["Warranty policy", "/warranty-policy"]];
+  const cols = footerCols;
   return `<footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-top-grid">
@@ -462,4 +523,5 @@ export function initLayout() {
   });
   loadTicker();
   loadSiteSettings();
+  loadPageSettings();
 }

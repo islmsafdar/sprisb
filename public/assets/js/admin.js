@@ -1,6 +1,6 @@
 // Admin site management (page is gated by Cloudflare Access).
 import { apiFetch } from "./api.js";
-import { initLayout, loadTicker, applySiteSettings } from "./layout.js";
+import { initLayout, loadTicker, applySiteSettings, applyPageSettings, footerCols, shopCats, priceGuides, legalLinks, footerLinkKey } from "./layout.js";
 import { renderStaticSections, escapeHtml, formatPrice } from "./ui.js";
 
 initLayout();
@@ -199,3 +199,110 @@ siteSave.addEventListener("click", async () => {
 });
 
 loadSiteForm();
+
+const pageSelect = document.getElementById("page-select");
+const pageFields = {
+  title: document.getElementById("page-title-input"),
+  tags: document.getElementById("page-tags-input"),
+  description: document.getElementById("page-desc-input"),
+  image: document.getElementById("page-image-input"),
+  footerLabel: document.getElementById("page-footer-label-input"),
+};
+const pageSave = document.getElementById("page-save-btn");
+const pageStatus = document.getElementById("page-settings-status");
+const footerList = document.getElementById("admin-footer-list");
+const footerSave = document.getElementById("footer-save-btn");
+const footerStatus = document.getElementById("footer-settings-status");
+let pageData = { pages: {}, footer: {} };
+
+const footerGroups = [
+  ...footerCols.map((c) => [c.title.replace(/&amp;/g, "&"), c.links]),
+  ["Shop by category", shopCats],
+  ["Price guides", priceGuides],
+  ["Legal", legalLinks],
+];
+
+function showPageFields() {
+  const cfg = pageData.pages[pageSelect.value] || {};
+  for (const [key, el] of Object.entries(pageFields)) el.value = cfg[key] || "";
+}
+
+function renderFooterLinks() {
+  footerList.innerHTML = footerGroups.map(([group, links]) => `
+    <div class="admin-footer-group">
+      <div class="admin-footer-group-title">${escapeHtml(group)}</div>
+      <div class="admin-footer-rows">${links.map(([label, href]) => {
+        const key = footerLinkKey(label, href);
+        const cfg = pageData.footer[key] || { show: true, label: "" };
+        const plain = label.replace(/&amp;/g, "&");
+        return `<div class="admin-footer-row" data-footer-key="${escapeHtml(key)}">
+          <label class="admin-footer-check"><input type="checkbox" data-footer-show ${cfg.show !== false ? "checked" : ""}><span>${escapeHtml(plain)}</span></label>
+          <span class="muted admin-footer-href">${escapeHtml(href)}</span>
+          <input type="text" data-footer-label maxlength="80" placeholder="Custom label" value="${escapeHtml(cfg.label || "")}">
+        </div>`;
+      }).join("")}</div>
+    </div>`).join("");
+}
+
+pageSelect.addEventListener("change", showPageFields);
+
+pageSave.addEventListener("click", async () => {
+  const path = pageSelect.value;
+  pageData.pages[path] = Object.fromEntries(Object.entries(pageFields).map(([k, el]) => [k, el.value.trim()]));
+  pageSave.disabled = true;
+  pageStatus.textContent = "Saving…";
+  try {
+    const { settings } = await apiFetch("/api/admin/page-settings", {
+      method: "PUT",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(pageData),
+    });
+    pageData = settings;
+    pageStatus.textContent = "Saved page SEO.";
+    applyPageSettings(pageData);
+  } catch (err) {
+    pageStatus.textContent = `Save failed: ${err.message}`;
+  } finally {
+    pageSave.disabled = false;
+  }
+});
+
+footerSave.addEventListener("click", async () => {
+  for (const row of footerList.querySelectorAll(".admin-footer-row")) {
+    pageData.footer[row.dataset.footerKey] = {
+      show: row.querySelector("[data-footer-show]")?.checked !== false,
+      label: row.querySelector("[data-footer-label]")?.value.trim() || "",
+    };
+  }
+  footerSave.disabled = true;
+  footerStatus.textContent = "Saving…";
+  try {
+    const { settings } = await apiFetch("/api/admin/page-settings", {
+      method: "PUT",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(pageData),
+    });
+    pageData = settings;
+    renderFooterLinks();
+    footerStatus.textContent = "Saved footer links.";
+    applyPageSettings(pageData);
+  } catch (err) {
+    footerStatus.textContent = `Save failed: ${err.message}`;
+  } finally {
+    footerSave.disabled = false;
+  }
+});
+
+async function loadPageData() {
+  try {
+    pageData = await apiFetch("/api/page-settings");
+    const paths = Object.keys(pageData.pages || {});
+    pageSelect.innerHTML = paths.map((p) => `<option value="${escapeHtml(p)}">${escapeHtml(p === "/buy" ? "Home (/buy)" : p)}</option>`).join("");
+    showPageFields();
+    renderFooterLinks();
+  } catch (err) {
+    pageStatus.textContent = `Could not load pages: ${err.message}`;
+  }
+}
+
+loadPageData();

@@ -5,7 +5,7 @@ import { getListings, getListingBySlug, createListing } from "./listings.js";
 import { getAdminListings, updateListing, deleteListing } from "./admin.js";
 import { renderListingPage, renderSitemap } from "./pages.js";
 import { ensureSeeded } from "./seed.js";
-import { getTickerLines, handleAdminTicker, getCategorySettings, handleAdminCategorySettings, getSiteSettings, handleAdminSiteSettings } from "./settings.js";
+import { getTickerLines, handleAdminTicker, getCategorySettings, handleAdminCategorySettings, getSiteSettings, handleAdminSiteSettings, getPageSettings, handleAdminPageSettings } from "./settings.js";
 
 const STATIC_CACHE = "public, max-age=3600";
 
@@ -34,6 +34,10 @@ export async function handleRequest(request, env, ctx) {
       response = json({ settings: await getSiteSettings(env) });
     } else if (pathname === "/api/admin/site-settings") {
       response = await handleAdminSiteSettings(request, env);
+    } else if (pathname === "/api/page-settings" && request.method === "GET") {
+      response = json(await getPageSettings(env));
+    } else if (pathname === "/api/admin/page-settings") {
+      response = await handleAdminPageSettings(request, env);
     } else if (pathname === "/api/listings" && request.method === "GET") {
       response = await getListings(request, env);
     } else if (pathname === "/api/listings" && request.method === "POST") {

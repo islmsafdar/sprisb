@@ -450,6 +450,17 @@ body.drawer-open::before { content: ""; position: fixed; inset: 0; z-index: 80; 
 .admin-panel-actions { display: flex; align-items: center; gap: 12px; margin-top: 10px; flex-wrap: wrap; }
 .admin-site-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 @media (max-width: 640px) { .admin-site-grid { grid-template-columns: 1fr; } }
+.admin-subhead { margin: 20px 0 10px; padding-top: 14px; border-top: 1px solid var(--border); font-weight: 700; font-size: 14px; }
+.admin-footer-list { display: grid; gap: 14px; }
+.admin-footer-group-title { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--muted-foreground); margin-bottom: 6px; }
+.admin-footer-rows { display: grid; gap: 6px; }
+.admin-footer-row { display: grid; grid-template-columns: minmax(140px, 1fr) auto minmax(120px, 200px); align-items: center; gap: 10px; padding: 6px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--background); font-size: 12px; }
+@media (min-width: 768px) { .admin-footer-rows { grid-template-columns: repeat(2, minmax(0, 1fr)); } .admin-footer-row { grid-template-columns: minmax(0, 1fr) auto minmax(90px, 150px); } }
+.admin-footer-check { display: inline-flex; align-items: center; gap: 7px; cursor: pointer; min-width: 0; }
+.admin-footer-check input { accent-color: var(--buy); width: 15px; height: 15px; flex: none; cursor: pointer; }
+.admin-footer-row input[type="text"] { width: 100%; padding: 5px 8px; border: 1px solid var(--input); border-radius: 6px; background: var(--card); color: var(--foreground); font: inherit; }
+@media (max-width: 640px) { .admin-footer-row { grid-template-columns: 1fr; gap: 4px; } }
+footer [data-footer-key][hidden], footer .footer-col[hidden], footer .footer-browse-row[hidden] { display: none !important; }
 .admin-cat-list { display: grid; gap: 8px; margin-top: 14px; }
 .admin-cat-row { display: grid; grid-template-columns: 26px minmax(140px, 1fr) auto auto; align-items: center; gap: 10px 14px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 9px; background: var(--background); font-size: 13px; }
 .admin-cat-num { color: var(--muted-foreground); font-weight: 700; }

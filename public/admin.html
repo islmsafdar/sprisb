@@ -96,8 +96,40 @@
         </div>
       </div>
     </section>
+
+    <section class="admin-panel" aria-labelledby="pages-heading">
+      <h2 class="admin-section-heading">
+        <button type="button" class="admin-toggle" aria-expanded="false" aria-controls="pages-body">
+          <span class="admin-section-title"><span class="admin-section-icon"><i data-icon="book"></i></span><span id="pages-heading">Update Pages</span></span>
+          <span class="admin-chevron"><i data-icon="chevronDown"></i></span>
+        </button>
+      </h2>
+      <div class="admin-panel-body" id="pages-body" hidden>
+        <p class="muted">Manage SEO meta title, description, tags, featured image and footer links for every page.</p>
+        <div class="field" style="margin-bottom:14px">
+          <label for="page-select">Page</label>
+          <select id="page-select"></select>
+        </div>
+        <div class="admin-site-grid">
+          <div class="field"><label for="page-title-input">SEO meta title</label><input id="page-title-input" type="text" maxlength="120" placeholder="Leave blank for default"></div>
+          <div class="field"><label for="page-tags-input">Tags (comma separated)</label><input id="page-tags-input" type="text" maxlength="300" placeholder="used appliances, islamabad, ac"></div>
+          <div class="field" style="grid-column:1 / -1"><label for="page-desc-input">SEO meta description</label><textarea id="page-desc-input" rows="2" maxlength="400" placeholder="Leave blank for default"></textarea></div>
+          <div class="field" style="grid-column:1 / -1"><label for="page-image-input">Featured image URL</label><input id="page-image-input" type="text" maxlength="300" placeholder="https://… or /assets/images/…"></div>
+          <div class="field"><label for="page-footer-label-input">Custom footer link label</label><input id="page-footer-label-input" type="text" maxlength="80" placeholder="Optional"></div>
+        </div>
+        <div class="admin-panel-actions">
+          <button type="button" class="btn-small" id="page-save-btn">Save page SEO</button>
+          <span id="page-settings-status" class="muted" aria-live="polite"></span>
+        </div>
+        <div class="admin-subhead">Footer links</div>
+        <div id="admin-footer-list" class="admin-footer-list" aria-live="polite"><p class="muted">Loading…</p></div>
+        <div class="admin-panel-actions">
+          <button type="button" class="btn-small" id="footer-save-btn">Save footer links</button>
+          <span id="footer-settings-status" class="muted" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
   </main>
-  <div data-chrome="bottom"></div>
   <script type="module" src="/assets/js/admin.js"></script>
 </body>
 </html>

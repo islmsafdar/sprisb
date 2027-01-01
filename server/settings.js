@@ -14,6 +14,7 @@ export const DEFAULT_TICKER_LINES = [
 const TICKER_KEY = "ticker_lines";
 const CATEGORY_SETTINGS_KEY = "category_settings";
 const SITE_SETTINGS_KEY = "site_settings";
+const PAGE_SETTINGS_KEY = "page_settings";
 export const DEFAULT_CATEGORY_COUNT = 10;
 const MAX_CATEGORY_COUNT = 24;
 const MAX_LINES = 12;
@@ -30,6 +31,54 @@ export const DEFAULT_SITE_SETTINGS = {
 };
 
 const SITE_FIELDS = Object.keys(DEFAULT_SITE_SETTINGS);
+
+export const PAGE_LIST = [
+  ["/buy", "Buy from us"],
+  ["/sell", "Sell to us"],
+  ["/add-product", "List your product yourself"],
+  ["/request", "Request a specific item"],
+  ["/prices", "Price guides"],
+  ["/warranty-policy", "15-day checking warranty"],
+  ["/reviews", "Customer reviews"],
+  ["/how-it-works", "How buying works"],
+  ["/locations", "Areas we cover"],
+  ["/locations/islamabad", "Islamabad"],
+  ["/locations/rawalpindi", "Rawalpindi"],
+  ["/about", "About us"],
+  ["/guides", "Guides"],
+  ["/blog", "Blog"],
+  ["/case-studies", "Case studies"],
+  ["/become-a-vendor", "Become a vendor"],
+  ["/vendor/login", "Vendor login"],
+  ["/faq", "FAQ"],
+  ["/contact", "Contact"],
+  ["/terms", "Terms"],
+  ["/privacy", "Privacy policy"],
+  ["/llms.txt", "AI summary (llms.txt)"],
+  ["/llms-full.txt", "Full reference (llms-full.txt)"],
+];
+
+const PAGE_FIELDS = ["title", "description", "tags", "image", "footerLabel"];
+const cleanText = (v, max = 300) => String(v ?? "").replace(/\s+/g, " ").trim().slice(0, max);
+
+export function normalizePageSettings(incoming) {
+  const src = incoming && typeof incoming === "object" ? incoming : {};
+  const pages = {};
+  for (const [path] of PAGE_LIST) {
+    const entry = src.pages?.[path] || {};
+    pages[path] = Object.fromEntries(PAGE_FIELDS.map((k) => [k, cleanText(entry[k], k === "description" ? 400 : 300)]));
+  }
+  const footer = {};
+  for (const [key, val] of Object.entries(src.footer || {})) {
+    if (typeof key !== "string" || key.length > 200) continue;
+    if (val && typeof val === "object") {
+      footer[key] = { show: val.show !== false, label: cleanText(val.label, 80) };
+    } else if (typeof val === "boolean") {
+      footer[key] = { show: val, label: "" };
+    }
+  }
+  return { pages, footer };
+}
 
 export function normalizeSiteSettings(incoming) {
   const out = {};
@@ -145,6 +194,27 @@ export async function handleAdminSiteSettings(request, env) {
   try { body = await request.json(); } catch { return json({ error: "Invalid JSON" }, 400); }
   if (!body || typeof body !== "object") return json({ error: "Expected a settings object" }, 400);
   return json({ settings: await saveSiteSettings(env, body) });
+}
+
+export async function getPageSettings(env) {
+  const saved = await readSetting(env, PAGE_SETTINGS_KEY, {});
+  return normalizePageSettings(saved);
+}
+
+export async function savePageSettings(env, incoming) {
+  const next = normalizePageSettings(incoming);
+  await writeSetting(env, PAGE_SETTINGS_KEY, next);
+  return next;
+}
+
+export async function handleAdminPageSettings(request, env) {
+  const denied = requireAdmin(request, env);
+  if (denied) return denied;
+  if (request.method !== "PUT" && request.method !== "POST") return json({ error: "Method not allowed" }, 405);
+  let body;
+  try { body = await request.json(); } catch { return json({ error: "Invalid JSON" }, 400); }
+  if (!body || typeof body !== "object") return json({ error: "Expected a settings object" }, 400);
+  return json({ settings: await savePageSettings(env, body) });
 }
 
 export async function handleAdminCategorySettings(request, env) {
