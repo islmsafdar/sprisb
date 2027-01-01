@@ -99,3 +99,48 @@ tickerSave.addEventListener("click", async () => {
 });
 
 loadTickerText();
+
+const catList = document.getElementById("admin-category-list");
+const catSave = document.getElementById("cat-settings-save-btn");
+const catStatus = document.getElementById("cat-settings-status");
+
+async function loadCategorySettings() {
+  try {
+    const { categories, settings } = await apiFetch("/api/category-settings");
+    catList.innerHTML = categories.map((c, i) => {
+      const cfg = settings[c.slug] || { show: true, count: 10 };
+      return `<div class="admin-cat-row" data-slug="${escapeHtml(c.slug)}">
+        <span class="admin-cat-num">${i + 1}.</span>
+        <span class="admin-cat-name">${escapeHtml(c.name || c.slug)}</span>
+        <label class="admin-cat-check"><input type="checkbox" data-cat-show ${cfg.show !== false ? "checked" : ""}><span>Show on frontpage</span></label>
+        <label class="admin-cat-count"><input type="number" data-cat-count min="1" max="24" value="${cfg.count}"><span>items on frontpage</span></label>
+      </div>`;
+    }).join("");
+  } catch (err) {
+    catList.innerHTML = `<p style="color:var(--critical)">Could not load categories: ${escapeHtml(err.message)}</p>`;
+  }
+}
+
+catSave.addEventListener("click", async () => {
+  const settings = {};
+  for (const row of catList.querySelectorAll(".admin-cat-row")) {
+    const count = Math.min(24, Math.max(1, Math.round(Number(row.querySelector("[data-cat-count]")?.value) || 10)));
+    settings[row.dataset.slug] = { show: row.querySelector("[data-cat-show]")?.checked !== false, count };
+  }
+  catSave.disabled = true;
+  catStatus.textContent = "Saving…";
+  try {
+    await apiFetch("/api/admin/category-settings", {
+      method: "PUT",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ settings }),
+    });
+    catStatus.textContent = `Saved ${Object.keys(settings).length} categories.`;
+  } catch (err) {
+    catStatus.textContent = `Save failed: ${err.message}`;
+  } finally {
+    catSave.disabled = false;
+  }
+});
+
+loadCategorySettings();

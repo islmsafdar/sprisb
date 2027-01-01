@@ -12,9 +12,30 @@ export const DEFAULT_TICKER_LINES = [
 ];
 
 const TICKER_KEY = "ticker_lines";
+const CATEGORY_SETTINGS_KEY = "category_settings";
+export const DEFAULT_CATEGORY_COUNT = 10;
+const MAX_CATEGORY_COUNT = 24;
 const MAX_LINES = 12;
 const MAX_LINE_LENGTH = 140;
 const checkedDbs = new WeakMap();
+
+function clampCount(value) {
+  const n = Math.round(Number(value));
+  return Number.isFinite(n) ? Math.min(MAX_CATEGORY_COUNT, Math.max(1, n)) : DEFAULT_CATEGORY_COUNT;
+}
+
+async function readSetting(env, key, fallback) {
+  await ensureSettings(env);
+  const row = await env.DB.prepare("SELECT value FROM settings WHERE key = ?").bind(key).first();
+  try { return row?.value ? JSON.parse(row.value) : fallback; } catch { return fallback; }
+}
+
+async function writeSetting(env, key, value) {
+  await ensureSettings(env);
+  await env.DB.prepare(
+    "INSERT INTO settings (key, value, updated_at) VALUES (?, ?, datetime('now')) ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at"
+  ).bind(key, JSON.stringify(value)).run();
+}
 
 export function normalizeTickerLines(value) {
   const raw = Array.isArray(value) ? value : typeof value === "string" ? value.split(/\r?\n/) : [];
@@ -38,21 +59,58 @@ export async function ensureSettings(env) {
 
 export async function getTickerLines(env) {
   await ensureSettings(env);
-  const row = await env.DB.prepare("SELECT value FROM settings WHERE key = ?").bind(TICKER_KEY).first();
-  try {
-    const parsed = row?.value ? JSON.parse(row.value) : null;
-    if (Array.isArray(parsed) && parsed.length) return normalizeTickerLines(parsed);
-  } catch {}
-  return DEFAULT_TICKER_LINES.slice();
+  const saved = await readSetting(env, TICKER_KEY, null);
+  return Array.isArray(saved) && saved.length ? normalizeTickerLines(saved) : DEFAULT_TICKER_LINES.slice();
 }
 
 export async function saveTickerLines(env, value) {
   await ensureSettings(env);
   const lines = normalizeTickerLines(value);
-  await env.DB.prepare(
-    "INSERT INTO settings (key, value, updated_at) VALUES (?, ?, datetime('now')) ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at"
-  ).bind(TICKER_KEY, JSON.stringify(lines)).run();
+  await writeSetting(env, TICKER_KEY, lines);
   return lines;
+}
+
+export async function getCategorySettings(env) {
+  await ensureSettings(env);
+  const [{ results: categories }, saved] = await Promise.all([
+    env.DB.prepare("SELECT id, name, slug FROM categories ORDER BY sort_order, name").all(),
+    readSetting(env, CATEGORY_SETTINGS_KEY, {}),
+  ]);
+  const settings = {};
+  for (const c of categories) {
+    const entry = saved?.[c.slug] || {};
+    settings[c.slug] = {
+      name: c.name,
+      show: entry.show !== false,
+      count: clampCount(entry.count ?? DEFAULT_CATEGORY_COUNT),
+    };
+  }
+  return { categories, settings };
+}
+
+export async function saveCategorySettings(env, incoming) {
+  const { categories } = await getCategorySettings(env);
+  const saved = await readSetting(env, CATEGORY_SETTINGS_KEY, {});
+  const validSlugs = new Set(categories.map((c) => c.slug));
+  const next = { ...(saved && typeof saved === "object" ? saved : {}) };
+  for (const [slug, cfg] of Object.entries(incoming || {})) {
+    if (!validSlugs.has(slug) || !cfg || typeof cfg !== "object") continue;
+    next[slug] = { show: cfg.show !== false, count: clampCount(cfg.count ?? DEFAULT_CATEGORY_COUNT) };
+  }
+  await writeSetting(env, CATEGORY_SETTINGS_KEY, next);
+  return (await getCategorySettings(env)).settings;
+}
+
+export async function handleAdminCategorySettings(request, env) {
+  const denied = requireAdmin(request, env);
+  if (denied) return denied;
+  if (request.method !== "PUT" && request.method !== "POST") return json({ error: "Method not allowed" }, 405);
+  let body;
+  try { body = await request.json(); } catch { return json({ error: "Invalid JSON" }, 400); }
+  if (!body || !body.settings || typeof body.settings !== "object" || Array.isArray(body.settings)) {
+    return json({ error: "Expected a settings object" }, 400);
+  }
+  return json({ settings: await saveCategorySettings(env, body.settings) });
 }
 
 export async function handleAdminTicker(request, env) {

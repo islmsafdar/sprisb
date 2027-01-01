@@ -440,6 +440,20 @@ body.drawer-open::before { content: ""; position: fixed; inset: 0; z-index: 80; 
 .admin-panel p { margin: 0 0 12px; font-size: 13px; }
 .admin-panel textarea { min-height: 110px; resize: vertical; line-height: 1.6; }
 .admin-panel-actions { display: flex; align-items: center; gap: 12px; margin-top: 10px; flex-wrap: wrap; }
+.admin-panel-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.admin-cat-list { display: grid; gap: 8px; margin-top: 14px; }
+.admin-cat-row { display: grid; grid-template-columns: 26px minmax(140px, 1fr) auto auto; align-items: center; gap: 10px 14px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 9px; background: var(--background); font-size: 13px; }
+.admin-cat-num { color: var(--muted-foreground); font-weight: 700; }
+.admin-cat-name { font-weight: 600; min-width: 0; }
+.admin-cat-check, .admin-cat-count { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; color: var(--muted-foreground); font-size: 12px; cursor: pointer; }
+.admin-cat-check input { accent-color: var(--buy); width: 16px; height: 16px; cursor: pointer; }
+.admin-cat-count input { width: 62px; padding: 5px 7px; border: 1px solid var(--input); border-radius: 6px; background: var(--card); color: var(--foreground); font: inherit; text-align: center; }
+@media (max-width: 640px) {
+  .admin-cat-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+  .admin-cat-num { flex: none; }
+  .admin-cat-name { flex: 1 1 calc(100% - 34px); }
+  .admin-cat-check, .admin-cat-count { margin-left: 32px; }
+}
 
 /* ---------- Footer (matched to reference breakpoints & spacing) ---------- */
 .site-footer { position: relative; isolation: isolate; overflow: hidden; background: var(--ink); color: var(--on-ink-soft); border-top: 1px solid var(--ink-line); }

@@ -1,7 +1,7 @@
 // Homepage carousel + browse / search / filter / paginate listings.
 import { apiFetch } from "./api.js";
 import { initLayout } from "./layout.js";
-import { renderStaticSections, listingCard, escapeHtml } from "./ui.js";
+import { renderStaticSections, renderHomeCategories, listingCard, escapeHtml } from "./ui.js";
 import { bannerArt } from "./icons.js";
 
 const BANNER_BASE = new URL("../../assets/images/banners/", import.meta.url).href;
@@ -109,7 +109,11 @@ async function load() {
 
 async function loadSections() {
   try {
-    const { items } = await apiFetch("/api/listings?size=120");
+    const [{ items }, catData] = await Promise.all([
+      apiFetch("/api/listings?size=120"),
+      apiFetch("/api/category-settings"),
+    ]);
+    renderHomeCategories(catData, items);
     const under = document.getElementById("under-results");
     if (under) {
       under.innerHTML = items.filter((i) => i.price <= 10000).slice(0, 12).map((i) => listingCard(i, { showCategory: true })).join("");
@@ -124,13 +128,6 @@ async function loadSections() {
       next?.addEventListener("click", () => under.scrollBy({ left: step(), behavior: "smooth" }));
       under.addEventListener("scroll", syncNav, { passive: true });
       syncNav();
-    }
-    for (const grid of document.querySelectorAll("[data-stock]")) {
-      const cat = grid.dataset.stock.replace(/&amp;/g, "&");
-      const matches = items.filter((i) => i.category.toLowerCase() === cat.toLowerCase()).slice(0, 6);
-      grid.innerHTML = matches.length
-        ? matches.map((i) => listingCard(i, { showCategory: false })).join("")
-        : '<p class="muted" style="font-size:13px">More items coming soon.</p>';
     }
   } catch {}
 }

@@ -28,6 +28,19 @@
         <span id="ticker-status" class="muted" aria-live="polite"></span>
       </div>
     </section>
+    <section class="admin-panel" aria-labelledby="cat-settings-heading">
+      <div class="admin-panel-head">
+        <div>
+          <h2 id="cat-settings-heading">Frontpage categories</h2>
+          <p class="muted">Choose which categories appear on the frontpage and how many items each shows.</p>
+        </div>
+        <button type="button" class="btn-small" id="cat-settings-save-btn">Save categories</button>
+      </div>
+      <div id="admin-category-list" class="admin-cat-list" aria-live="polite"><p class="muted">Loading…</p></div>
+      <div class="admin-panel-actions">
+        <span id="cat-settings-status" class="muted" aria-live="polite"></span>
+      </div>
+    </section>
     <div class="tabs">
       <button type="button" data-status="pending" class="btn-small active">Pending</button>
       <button type="button" data-status="live" class="btn-small">Live</button>
