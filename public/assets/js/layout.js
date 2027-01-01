@@ -3,7 +3,20 @@ import { icon, waGlyph } from "./icons.js";
 import { initTheme } from "./theme.js";
 
 const BRAND_BASE = new URL("../../assets/brand/", import.meta.url).href;
-const men = "https://wa.me/923043536659?text=Assalam%20o%20Alaikum!%20I%20have%20a%20question.";
+const DEFAULT_SITE = {
+  siteName: "CompanyName",
+  tagline: "Buy · Sell · Free pickup",
+  contactPhone: "0304 3536659",
+  hours: "9 AM – 9 PM, seven days a week",
+  pickupArea: "Free pickup across Islamabad & Rawalpindi",
+  footerTagline: "We buy your used goods for cash and sell quality used & new goods — Islamabad & Rawalpindi.",
+  whatsappMessage: "Assalam o Alaikum! I have a question.",
+  phoneIntl: "+923043536659",
+  whatsappDigits: "923043536659",
+};
+let siteSettings = { ...DEFAULT_SITE };
+const waUrl = () => `https://wa.me/${siteSettings.whatsappDigits}?text=${encodeURIComponent(siteSettings.whatsappMessage)}`;
+const telUrl = () => `tel:${siteSettings.phoneIntl}`;
 const tickerItems = [
   "Free pickup across Islamabad & Rawalpindi",
   "Same-day cash offers",
@@ -28,6 +41,33 @@ export async function loadTicker() {
     if (!Array.isArray(data.lines) || !data.lines.length) return;
     const el = document.querySelector(".news-ticker");
     if (el) el.innerHTML = tickerMarkup(data.lines);
+  } catch {}
+}
+
+export function applySiteSettings(settings) {
+  siteSettings = { ...DEFAULT_SITE, ...(settings || {}) };
+  const s = siteSettings;
+  const wa = waUrl();
+  const tel = telUrl();
+  const text = (sel, value) => document.querySelectorAll(sel).forEach((el) => { el.textContent = value; });
+  const attr = (sel, name, value) => document.querySelectorAll(sel).forEach((el) => el.setAttribute(name, value));
+  text("[data-site-name]", s.siteName);
+  text("[data-site-tagline]", s.tagline);
+  text("[data-site-phone]", s.contactPhone);
+  text("[data-site-hours]", s.hours);
+  text("[data-site-pickup]", " · " + s.pickupArea);
+  text("[data-site-footer-tagline]", s.footerTagline);
+  attr("[data-site-tel]", "href", tel);
+  attr("[data-site-wa]", "href", wa);
+  attr("[data-site-home-label]", "aria-label", `${s.siteName} home`);
+}
+
+export async function loadSiteSettings() {
+  try {
+    const res = await fetch("/api/site-settings", { cache: "no-store" });
+    if (!res.ok) return;
+    const data = await res.json();
+    if (data.settings) applySiteSettings(data.settings);
   } catch {}
 }
 
@@ -171,26 +211,26 @@ function topChrome() {
   return `
   <div class="utility-bar">
     <div class="container utility-inner">
-      <a class="utility-phone" href="tel:+923043536659">${icon("phone", 14)} <span class="mono">0304 3536659</span><span class="hide-sm" style="font-weight:400;color:var(--on-ink-soft)"> · Call or WhatsApp</span></a>
-      <span class="utility-hours"><span class="status-dot"></span>9 AM – 9 PM, seven days a week <span class="hide-md"> · Free pickup across Islamabad &amp; Rawalpindi</span></span>
+      <a class="utility-phone" data-site-tel href="${telUrl()}">${icon("phone", 14)} <span class="mono" data-site-phone>${siteSettings.contactPhone}</span><span class="hide-sm" style="font-weight:400;color:var(--on-ink-soft)"> · Call or WhatsApp</span></a>
+      <span class="utility-hours"><span class="status-dot"></span><span data-site-hours>${siteSettings.hours}</span> <span class="hide-md" data-site-pickup> · ${siteSettings.pickupArea}</span></span>
       <span class="utility-actions">
-        <a class="utility-link" href="${men}" target="_blank" rel="noopener">Ask Us →</a>
+        <a class="utility-link" data-site-wa href="${waUrl()}" target="_blank" rel="noopener">Ask Us →</a>
         <button type="button" class="utility-theme" data-theme-toggle aria-label="Switch theme"></button>
       </span>
     </div>
   </div>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="/buy" aria-label="CompanyName home">
+      <a class="brand" href="/buy" data-site-home-label aria-label="${siteSettings.siteName} home">
         <span class="brand-mark"><img src="${BRAND_BASE}logo.png" alt="" width="56" height="56"></span>
-        <span class="brand-text"><strong>CompanyName</strong><small>Buy · Sell · Free pickup</small></span>
+        <span class="brand-text"><strong data-site-name>${siteSettings.siteName}</strong><small data-site-tagline>${siteSettings.tagline}</small></span>
       </a>
       <form class="header-search" id="header-search-form" role="search">
         <input id="header-search-input" type="search" name="q" placeholder="Search fridge, AC, sofa…" maxlength="80" aria-label="Search items for sale">
         <button type="submit" aria-label="Search">${icon("search", 22)}<span class="hide-mobile">Search</span></button>
       </form>
       <div class="header-actions">
-        <a class="btn-help hide-md" href="${men}" target="_blank" rel="noopener" aria-label="Ask Us on WhatsApp">${waGlyph(30)}</a>
+        <a class="btn-help hide-md" data-site-wa href="${waUrl()}" target="_blank" rel="noopener" aria-label="Ask Us on WhatsApp">${waGlyph(30)}</a>
         <a class="btn-post hide-md" href="/sell">${icon("plus", 18)}<span>Post your item</span></a>
         <button type="button" class="icon-btn menu-btn" id="menu-open-btn" aria-label="Open menu" aria-expanded="false">${icon("menu", 20)}</button>
       </div>
@@ -205,7 +245,7 @@ function topChrome() {
     </nav>
   </header>
   <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
-    <div class="drawer-head"><span class="brand-mini">CompanyName</span><button type="button" class="icon-btn" id="menu-close-btn" aria-label="Close menu">${icon("x", 20)}</button></div>
+    <div class="drawer-head"><span class="brand-mini" data-site-name>${siteSettings.siteName}</span><button type="button" class="icon-btn" id="menu-close-btn" aria-label="Close menu">${icon("x", 20)}</button></div>
     <div class="drawer-links">
       ${Object.entries(drawerMenu).map(([k, links]) => `<div class="drawer-group">
         <button type="button" class="drawer-toggle" aria-expanded="false" aria-controls="drawer-panel-${k}"><span>${menus[k].label}</span>${icon("chevronDown", 14)}</button>
@@ -263,16 +303,16 @@ function footer() {
         <div class="footer-brand">
           <a class="footer-logo" href="/buy">
             <span class="footer-logo-box"><img src="${BRAND_BASE}logo.png" alt="" width="44" height="44"></span>
-            <span class="footer-logo-name">CompanyName</span>
+            <span class="footer-logo-name" data-site-name>${siteSettings.siteName}</span>
           </a>
-          <p class="footer-tagline">We buy your used goods for cash and sell quality used &amp; new goods — Islamabad &amp; Rawalpindi.</p>
-          <a class="footer-phone" href="tel:+923043536659">${icon("phone", 20, "footer-phone-icon")}<span>0304 3536659</span></a>
+          <p class="footer-tagline" data-site-footer-tagline>${siteSettings.footerTagline}</p>
+          <a class="footer-phone" data-site-tel href="${telUrl()}">${icon("phone", 20, "footer-phone-icon")}<span data-site-phone>${siteSettings.contactPhone}</span></a>
           <ul class="footer-meta">
-            <li>${icon("clock", 16)}<span>9 AM – 9 PM, seven days a week</span></li>
+            <li>${icon("clock", 16)}<span data-site-hours>${siteSettings.hours}</span></li>
             <li>${icon("pin", 16)}<span>Serving Islamabad &amp; Rawalpindi</span></li>
           </ul>
           <div class="footer-cta">
-            <a class="footer-whatsapp-btn" href="${men}" target="_blank" rel="noopener">${waGlyph(18)}<span>Message us</span></a>
+            <a class="footer-whatsapp-btn" data-site-wa href="${waUrl()}" target="_blank" rel="noopener">${waGlyph(18)}<span>Message us</span></a>
           </div>
         </div>
         <div class="footer-cols">
@@ -287,20 +327,20 @@ function footer() {
     <div class="footer-legal-bar">
       <div class="footer-legal-inner">
         <div class="footer-legal-block">
-          <p>© ${new Date().getFullYear()} CompanyName. Serving Islamabad &amp; Rawalpindi. A principal dealer — we buy and sell directly. Items marked "Listed by" a seller are posted by that seller, not by us.</p>
+          <p>© ${new Date().getFullYear()} <span data-site-name>${siteSettings.siteName}</span>. Serving Islamabad &amp; Rawalpindi. A principal dealer — we buy and sell directly. Items marked "Listed by" a seller are posted by that seller, not by us.</p>
           <ul class="footer-legal-links">${legalLinks.map(footerLink).join("")}</ul>
         </div>
         <p class="footer-credit">Powered and Developed by <a href="#">Design Point</a></p>
       </div>
     </div>
   </footer>
-  <a class="whatsapp-fab" href="${men}" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">${waGlyph(32)}</a>
+  <a class="whatsapp-fab" data-site-wa href="${waUrl()}" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">${waGlyph(32)}</a>
   <nav class="mobile-bottom-nav" aria-label="Quick actions">
     <a href="/buy" aria-current="page">${icon("home", 20)}<span>Home</span></a>
     <a href="/buy">${icon("grid", 20)}<span>Browse</span></a>
     <a href="/sell" class="mobile-sell-tab"><span class="mobile-sell-btn">${icon("plus", 24)}</span><span>Sell</span></a>
-    <a href="${men}" target="_blank" rel="noopener" class="mobile-wa-tab">${waGlyph(22)}<span>WhatsApp</span></a>
-    <a href="tel:+923043536659">${icon("phone", 20)}<span>Call</span></a>
+    <a data-site-wa href="${waUrl()}" target="_blank" rel="noopener" class="mobile-wa-tab">${waGlyph(22)}<span>WhatsApp</span></a>
+    <a data-site-tel href="${telUrl()}">${icon("phone", 20)}<span>Call</span></a>
   </nav>`;
 }
 
@@ -421,4 +461,5 @@ export function initLayout() {
     else a.removeAttribute("aria-current");
   });
   loadTicker();
+  loadSiteSettings();
 }

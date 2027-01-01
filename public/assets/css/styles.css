@@ -440,7 +440,13 @@ body.drawer-open::before { content: ""; position: fixed; inset: 0; z-index: 80; 
 .admin-panel p { margin: 0 0 12px; font-size: 13px; }
 .admin-panel textarea { min-height: 110px; resize: vertical; line-height: 1.6; }
 .admin-panel-actions { display: flex; align-items: center; gap: 12px; margin-top: 10px; flex-wrap: wrap; }
-.admin-panel-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.admin-section-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
+.admin-section-title { display: flex; align-items: center; gap: 12px; min-width: 0; }
+.admin-section-icon { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 10px; flex: none; background: var(--buy); color: var(--buy-foreground); }
+.admin-section-head h2 { font-size: 16px; margin: 0; }
+.admin-section-head p { margin: 4px 0 0; font-size: 13px; }
+.admin-site-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 640px) { .admin-site-grid { grid-template-columns: 1fr; } }
 .admin-cat-list { display: grid; gap: 8px; margin-top: 14px; }
 .admin-cat-row { display: grid; grid-template-columns: 26px minmax(140px, 1fr) auto auto; align-items: center; gap: 10px 14px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 9px; background: var(--background); font-size: 13px; }
 .admin-cat-num { color: var(--muted-foreground); font-weight: 700; }

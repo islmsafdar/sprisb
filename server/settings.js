@@ -13,10 +13,35 @@ export const DEFAULT_TICKER_LINES = [
 
 const TICKER_KEY = "ticker_lines";
 const CATEGORY_SETTINGS_KEY = "category_settings";
+const SITE_SETTINGS_KEY = "site_settings";
 export const DEFAULT_CATEGORY_COUNT = 10;
 const MAX_CATEGORY_COUNT = 24;
 const MAX_LINES = 12;
 const MAX_LINE_LENGTH = 140;
+
+export const DEFAULT_SITE_SETTINGS = {
+  siteName: "CompanyName",
+  tagline: "Buy · Sell · Free pickup",
+  contactPhone: "0304 3536659",
+  hours: "9 AM – 9 PM, seven days a week",
+  pickupArea: "Free pickup across Islamabad & Rawalpindi",
+  footerTagline: "We buy your used goods for cash and sell quality used & new goods — Islamabad & Rawalpindi.",
+  whatsappMessage: "Assalam o Alaikum! I have a question.",
+};
+
+const SITE_FIELDS = Object.keys(DEFAULT_SITE_SETTINGS);
+
+export function normalizeSiteSettings(incoming) {
+  const out = {};
+  for (const key of SITE_FIELDS) {
+    const value = String(incoming?.[key] ?? "").replace(/\s+/g, " ").trim().slice(0, 160);
+    out[key] = value || DEFAULT_SITE_SETTINGS[key];
+  }
+  let digits = out.contactPhone.replace(/\D/g, "");
+  if (digits.startsWith("03") && digits.length === 11) digits = "92" + digits.slice(1);
+  if (!digits) digits = "923043536659";
+  return { ...out, phoneIntl: "+" + digits, whatsappDigits: digits };
+}
 const checkedDbs = new WeakMap();
 
 function clampCount(value) {
@@ -99,6 +124,27 @@ export async function saveCategorySettings(env, incoming) {
   }
   await writeSetting(env, CATEGORY_SETTINGS_KEY, next);
   return (await getCategorySettings(env)).settings;
+}
+
+export async function getSiteSettings(env) {
+  const saved = await readSetting(env, SITE_SETTINGS_KEY, {});
+  return normalizeSiteSettings(saved);
+}
+
+export async function saveSiteSettings(env, incoming) {
+  const next = normalizeSiteSettings(incoming);
+  await writeSetting(env, SITE_SETTINGS_KEY, Object.fromEntries(SITE_FIELDS.map((k) => [k, next[k]])));
+  return next;
+}
+
+export async function handleAdminSiteSettings(request, env) {
+  const denied = requireAdmin(request, env);
+  if (denied) return denied;
+  if (request.method !== "PUT" && request.method !== "POST") return json({ error: "Method not allowed" }, 405);
+  let body;
+  try { body = await request.json(); } catch { return json({ error: "Invalid JSON" }, 400); }
+  if (!body || typeof body !== "object") return json({ error: "Expected a settings object" }, 400);
+  return json({ settings: await saveSiteSettings(env, body) });
 }
 
 export async function handleAdminCategorySettings(request, env) {

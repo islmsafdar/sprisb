@@ -1,6 +1,6 @@
-// Admin moderation queue (page is gated by Cloudflare Access).
+// Admin site management (page is gated by Cloudflare Access).
 import { apiFetch } from "./api.js";
-import { initLayout, loadTicker } from "./layout.js";
+import { initLayout, loadTicker, applySiteSettings } from "./layout.js";
 import { renderStaticSections, escapeHtml, formatPrice } from "./ui.js";
 
 initLayout();
@@ -144,3 +144,45 @@ catSave.addEventListener("click", async () => {
 });
 
 loadCategorySettings();
+
+const siteFields = {
+  siteName: document.getElementById("site-name-input"),
+  tagline: document.getElementById("site-tagline-input"),
+  contactPhone: document.getElementById("site-phone-input"),
+  hours: document.getElementById("site-hours-input"),
+  pickupArea: document.getElementById("site-pickup-input"),
+  footerTagline: document.getElementById("site-footer-tagline-input"),
+};
+const siteSave = document.getElementById("site-settings-save-btn");
+const siteStatus = document.getElementById("site-settings-status");
+
+async function loadSiteForm() {
+  try {
+    const { settings } = await apiFetch("/api/site-settings");
+    for (const [key, el] of Object.entries(siteFields)) el.value = settings?.[key] || "";
+  } catch (err) {
+    siteStatus.textContent = `Could not load site settings: ${err.message}`;
+  }
+}
+
+siteSave.addEventListener("click", async () => {
+  const payload = Object.fromEntries(Object.entries(siteFields).map(([key, el]) => [key, el.value.trim()]));
+  siteSave.disabled = true;
+  siteStatus.textContent = "Saving…";
+  try {
+    const { settings } = await apiFetch("/api/admin/site-settings", {
+      method: "PUT",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(payload),
+    });
+    for (const [key, el] of Object.entries(siteFields)) el.value = settings?.[key] || el.value;
+    applySiteSettings(settings);
+    siteStatus.textContent = "Saved. Site name, tagline and contact updated.";
+  } catch (err) {
+    siteStatus.textContent = `Save failed: ${err.message}`;
+  } finally {
+    siteSave.disabled = false;
+  }
+});
+
+loadSiteForm();
