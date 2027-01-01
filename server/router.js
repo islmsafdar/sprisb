@@ -55,7 +55,7 @@ export async function handleRequest(request, env, ctx) {
           headers.set("cache-control", "public, max-age=3600");
           response = new Response(asset.body, { status: asset.status, headers });
         }
-      } else if (!/^img\/[a-f0-9-]+\.(webp|png|jpg)$/.test(key)) {
+      } else if (!/^img\/[a-zA-Z0-9_-]+\.(webp|png|jpg)$/.test(key)) {
         response = json({ error: "Invalid image" }, 400);
       } else {
         const obj = await env.BUCKET.get(key);
