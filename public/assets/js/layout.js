@@ -231,6 +231,8 @@ function renderMenu(key, m) {
 }
 
 function topChrome() {
+  const route = (history.state?.demoRoute || location.pathname || "/buy").split("?")[0];
+  const isAdmin = route === "/admin" || route.startsWith("/admin/");
   const drawerMenu = {
     buy: [
       ["Browse all stock", "/buy"],
@@ -297,13 +299,12 @@ function topChrome() {
   </header>
   <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
     <div class="drawer-head"><span class="brand-mini" data-site-name>${siteSettings.siteName}</span><button type="button" class="icon-btn" id="menu-close-btn" aria-label="Close menu">${icon("x", 20)}</button></div>
-    <div class="drawer-links">
-      ${Object.entries(drawerMenu).map(([k, links]) => `<div class="drawer-group">
+    <div class="drawer-links">${isAdmin ? "" : Object.entries(drawerMenu).map(([k, links]) => `<div class="drawer-group">
         <button type="button" class="drawer-toggle" aria-expanded="false" aria-controls="drawer-panel-${k}"><span>${menus[k].label}</span>${icon("chevronDown", 14)}</button>
         <div class="drawer-panel" id="drawer-panel-${k}" hidden>${links.map(([l, href]) => `<a href="${href}">${l}</a>`).join("")}</div>
       </div>`).join("")}
     </div>
-    <div class="drawer-actions"><a class="btn-post" href="/sell">${icon("plus", 18)} Post your item</a></div>
+    ${isAdmin ? "" : `<div class="drawer-actions"><a class="btn-post" href="/sell">${icon("plus", 18)} Post your item</a></div>`}
   </div>`;
 }
 
