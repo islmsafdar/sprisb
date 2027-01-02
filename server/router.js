@@ -167,9 +167,18 @@ export async function handleRequest(request, env, ctx) {
       response = item ? json(item) : json({ error: "Listing not found" }, 404);
     }
     // --- Admin API (authenticated) ---
-    else if (pathname.startsWith("/api/admin/")) {
+    else if (pathname === "/api/admin" || pathname.startsWith("/api/admin/")) {
       const denied = await requireAdmin(request, env);
       if (denied) response = denied;
+      else if (pathname === "/api/admin" || pathname === "/api/admin/") response = json({
+        ok: true,
+        authenticated: true,
+        endpoints: [
+          "/api/admin/session", "/api/admin/login", "/api/admin/logout",
+          "/api/admin/listings", "/api/admin/ticker",
+          "/api/admin/category-settings", "/api/admin/site-settings", "/api/admin/page-settings",
+        ],
+      });
       else if (pathname === "/api/admin/session") response = json({ ok: true, authenticated: true });
       else if (pathname === "/api/admin/ticker") response = await handleAdminTicker(request, env);
       else if (pathname === "/api/admin/category-settings") response = await handleAdminCategorySettings(request, env);
