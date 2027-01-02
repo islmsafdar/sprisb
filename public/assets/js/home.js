@@ -1,1 +1,206 @@
-Ly8gSG9tZXBhZ2UgY2Fyb3VzZWwgKyBicm93c2UgLyBzZWFyY2ggLyBmaWx0ZXIgLyBwYWdpbmF0ZSBsaXN0aW5ncy4KaW1wb3J0IHsgYXBpRmV0Y2gsIGZldGNoQWxsTGlzdGluZ3MgfSBmcm9tICIuL2FwaS5qcyI7CmltcG9ydCB7IGluaXRMYXlvdXQgfSBmcm9tICIuL2xheW91dC5qcyI7CmltcG9ydCB7IHJlbmRlclN0YXRpY1NlY3Rpb25zLCByZW5kZXJIb21lQ2F0ZWdvcmllcywgbGlzdGluZ0NhcmQsIGVzY2FwZUh0bWwgfSBmcm9tICIuL3VpLmpzIjsKaW1wb3J0IHsgYmFubmVyQXJ0IH0gZnJvbSAiLi9pY29ucy5qcyI7Cgpjb25zdCBCQU5ORVJfQkFTRSA9IG5ldyBVUkwoIi4uLy4uL2Fzc2V0cy9pbWFnZXMvYmFubmVycy8iLCBpbXBvcnQubWV0YS51cmwpLmhyZWY7Cgppbml0TGF5b3V0KCk7CnJlbmRlclN0YXRpY1NlY3Rpb25zKCk7CmNvbnN0IHJlZHVjZWRNb3Rpb24gPSB3aW5kb3cubWF0Y2hNZWRpYT8uKCIocHJlZmVycy1yZWR1Y2VkLW1vdGlvbjogcmVkdWNlKSIpLm1hdGNoZXM7CmlmICh3aW5kb3cuX19ob21lQ2Fyb3VzZWxUaW1lcikgeyBjbGVhckludGVydmFsKHdpbmRvdy5fX2hvbWVDYXJvdXNlbFRpbWVyKTsgd2luZG93Ll9faG9tZUNhcm91c2VsVGltZXIgPSBudWxsOyB9CgovLyAtLS0tLS0tLS0tIE9mZmVycyBjYXJvdXNlbCAtLS0tLS0tLS0tCmNvbnN0IHRyYWNrID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImNhcm91c2VsLXRyYWNrIik7CmNvbnN0IHNsaWRlcyA9IFsuLi4odHJhY2s/LnF1ZXJ5U2VsZWN0b3JBbGwoIi5zbGlkZSIpIHx8IFtdKV07CmNvbnN0IGRvdHNFbCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJjYXJvdXNlbC1kb3RzIik7CmxldCBzbGlkZUluZGV4ID0gMDsKCmZvciAoY29uc3QgZWwgb2YgZG9jdW1lbnQucXVlcnlTZWxlY3RvckFsbCgiW2RhdGEtYmFubmVyXSIpKSB7CiAgY29uc3QgdG9uZSA9IGVsLmRhdGFzZXQuYmFubmVyOwogIGNvbnN0IGltZyA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoImltZyIpOwogIGltZy5zcmMgPSBgJHtCQU5ORVJfQkFTRX1iYW5uZXItJHt0b25lfS53ZWJwYDsKICBpbWcuYWx0ID0gIiI7CiAgaW1nLmNsYXNzTmFtZSA9ICJiYW5uZXItYXJ0IjsKICBpbWcubG9hZGluZyA9ICJlYWdlciI7CiAgaW1nLmRlY29kaW5nID0gImFzeW5jIjsKICBpbWcuYWRkRXZlbnRMaXN0ZW5lcigiZXJyb3IiLCAoKSA9PiBpbWcub3V0ZXJIVE1MID0gYmFubmVyQXJ0KHRvbmUpLCB7IG9uY2U6IHRydWUgfSk7CiAgZWwucmVwbGFjZVdpdGgoaW1nKTsKfQoKaWYgKHNsaWRlcy5sZW5ndGgpIHsKICBjb25zdCBkb3RzID0gc2xpZGVzLm1hcCgoXywgaSkgPT4gewogICAgY29uc3QgYiA9IGRvY3VtZW50LmNyZWF0ZUVsZW1lbnQoImJ1dHRvbiIpOwogICAgYi50eXBlID0gImJ1dHRvbiI7CiAgICBiLmNsYXNzTmFtZSA9ICJjYXJvdXNlbC1kb3QiICsgKGkgPT09IDAgPyAiIGFjdGl2ZSIgOiAiIik7CiAgICBiLnNldEF0dHJpYnV0ZSgiYXJpYS1sYWJlbCIsIGBHbyB0byBzbGlkZSAke2kgKyAxfWApOwogICAgYi5zZXRBdHRyaWJ1dGUoImFyaWEtY3VycmVudCIsIGkgPT09IDAgPyAidHJ1ZSIgOiAiZmFsc2UiKTsKICAgIGIuYWRkRXZlbnRMaXN0ZW5lcigiY2xpY2siLCAoKSA9PiBzaG93U2xpZGUoaSwgdHJ1ZSkpOwogICAgZG90c0VsPy5hcHBlbmRDaGlsZChiKTsKICAgIHJldHVybiBiOwogIH0pOwoKICBmdW5jdGlvbiBzaG93U2xpZGUoaSwgcmVzZXQgPSBmYWxzZSkgewogICAgc2xpZGVJbmRleCA9IChpICsgc2xpZGVzLmxlbmd0aCkgJSBzbGlkZXMubGVuZ3RoOwogICAgaWYgKHRyYWNrKSB0cmFjay5zdHlsZS50cmFuc2Zvcm0gPSBgdHJhbnNsYXRlM2QoLSR7c2xpZGVJbmRleCAqIDEwMH0lLCAwLCAwKWA7CiAgICBzbGlkZXMuZm9yRWFjaCgocywgbikgPT4gcy5zZXRBdHRyaWJ1dGUoImFyaWEtaGlkZGVuIiwgU3RyaW5nKG4gIT09IHNsaWRlSW5kZXgpKSk7CiAgICBkb3RzLmZvckVhY2goKGQsIG4pID0+IHsKICAgICAgZC5jbGFzc0xpc3QudG9nZ2xlKCJhY3RpdmUiLCBuID09PSBzbGlkZUluZGV4KTsKICAgICAgZC5zZXRBdHRyaWJ1dGUoImFyaWEtY3VycmVudCIsIG4gPT09IHNsaWRlSW5kZXggPyAidHJ1ZSIgOiAiZmFsc2UiKTsKICAgIH0pOwogICAgaWYgKHJlc2V0KSByZXN0YXJ0Q2Fyb3VzZWwoKTsKICB9CiAgZnVuY3Rpb24gcmVzdGFydENhcm91c2VsKCkgewogICAgaWYgKHdpbmRvdy5fX2hvbWVDYXJvdXNlbFRpbWVyKSBjbGVhckludGVydmFsKHdpbmRvdy5fX2hvbWVDYXJvdXNlbFRpbWVyKTsKICAgIHdpbmRvdy5fX2hvbWVDYXJvdXNlbFRpbWVyID0gbnVsbDsKICAgIGlmIChyZWR1Y2VkTW90aW9uKSByZXR1cm47CiAgICB3aW5kb3cuX19ob21lQ2Fyb3VzZWxUaW1lciA9IHNldEludGVydmFsKCgpID0+IHNob3dTbGlkZShzbGlkZUluZGV4ICsgMSksIDYwMDApOwogIH0KICBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiY2Fyb3VzZWwtcHJldiIpPy5hZGRFdmVudExpc3RlbmVyKCJjbGljayIsICgpID0+IHNob3dTbGlkZShzbGlkZUluZGV4IC0gMSwgdHJ1ZSkpOwogIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJjYXJvdXNlbC1uZXh0Iik/LmFkZEV2ZW50TGlzdGVuZXIoImNsaWNrIiwgKCkgPT4gc2hvd1NsaWRlKHNsaWRlSW5kZXggKyAxLCB0cnVlKSk7CiAgc2hvd1NsaWRlKDAsIHRydWUpOwogIGNvbnN0IGNhcm91c2VsID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImhlcm8tY2Fyb3VzZWwiKTsKICBjYXJvdXNlbD8uYWRkRXZlbnRMaXN0ZW5lcigibW91c2VlbnRlciIsICgpID0+IHsgaWYgKHdpbmRvdy5fX2hvbWVDYXJvdXNlbFRpbWVyKSB7IGNsZWFySW50ZXJ2YWwod2luZG93Ll9faG9tZUNhcm91c2VsVGltZXIpOyB3aW5kb3cuX19ob21lQ2Fyb3VzZWxUaW1lciA9IG51bGw7IH0gfSk7CiAgY2Fyb3VzZWw/LmFkZEV2ZW50TGlzdGVuZXIoIm1vdXNlbGVhdmUiLCByZXN0YXJ0Q2Fyb3VzZWwpOwogIGNhcm91c2VsPy5hZGRFdmVudExpc3RlbmVyKCJmb2N1c2luIiwgKCkgPT4geyBpZiAod2luZG93Ll9faG9tZUNhcm91c2VsVGltZXIpIHsgY2xlYXJJbnRlcnZhbCh3aW5kb3cuX19ob21lQ2Fyb3VzZWxUaW1lcik7IHdpbmRvdy5fX2hvbWVDYXJvdXNlbFRpbWVyID0gbnVsbDsgfSB9KTsKICBjYXJvdXNlbD8uYWRkRXZlbnRMaXN0ZW5lcigiZm9jdXNvdXQiLCByZXN0YXJ0Q2Fyb3VzZWwpOwp9CgovLyAtLS0tLS0tLS0tIExpc3RpbmdzIC0tLS0tLS0tLS0KY29uc3QgZm9ybSA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJmaWx0ZXJzIik7CmNvbnN0IHJlc3VsdHMgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgicmVzdWx0cyIpOwpjb25zdCBwYWdpbmF0aW9uID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoInBhZ2luYXRpb24iKTsKCmZ1bmN0aW9uIGFjdGl2ZVBhcmFtcygpIHsKICByZXR1cm4gbmV3IFVSTFNlYXJjaFBhcmFtcyhsb2NhdGlvbi5zZWFyY2guc2xpY2UoMSkpOwp9CgpmdW5jdGlvbiBzZWN0aW9uUGFyYW1zKCkgewogIGNvbnN0IHBhcmFtcyA9IGFjdGl2ZVBhcmFtcygpOwogIHBhcmFtcy5kZWxldGUoInBhZ2UiKTsKICBwYXJhbXMuZGVsZXRlKCJzaXplIik7CiAgcmV0dXJuIHBhcmFtczsKfQoKZnVuY3Rpb24gcGFnZUJ1dHRvbnModG90YWxQYWdlcywgY3VycmVudFBhZ2UpIHsKICBjb25zdCBwYWdlcyA9IG5ldyBTZXQoWzEsIHRvdGFsUGFnZXMsIGN1cnJlbnRQYWdlIC0gMiwgY3VycmVudFBhZ2UgLSAxLCBjdXJyZW50UGFnZSwgY3VycmVudFBhZ2UgKyAxLCBjdXJyZW50UGFnZSArIDJdCiAgICAuZmlsdGVyKChwKSA9PiBwID49IDEgJiYgcCA8PSB0b3RhbFBhZ2VzKSk7CiAgY29uc3QgbGlzdCA9IFsuLi5wYWdlc10uc29ydCgoYSwgYikgPT4gYSAtIGIpOwogIGNvbnN0IGZyYWcgPSBkb2N1bWVudC5jcmVhdGVEb2N1bWVudEZyYWdtZW50KCk7CiAgbGV0IHByZXYgPSAwOwogIGZvciAoY29uc3QgcCBvZiBsaXN0KSB7CiAgICBpZiAocCAtIHByZXYgPiAxKSB7CiAgICAgIGNvbnN0IGRvdHMgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCJzcGFuIik7CiAgICAgIGRvdHMuY2xhc3NOYW1lID0gIm11dGVkIjsKICAgICAgZG90cy50ZXh0Q29udGVudCA9ICLigKYiOwogICAgICBmcmFnLmFwcGVuZENoaWxkKGRvdHMpOwogICAgfQogICAgY29uc3QgYnRuID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgiYnV0dG9uIik7CiAgICBidG4uY2xhc3NOYW1lID0gImJ0bi1zbWFsbCIgKyAocCA9PT0gY3VycmVudFBhZ2UgPyAiIGFjdGl2ZSIgOiAiIik7CiAgICBidG4udGV4dENvbnRlbnQgPSBTdHJpbmcocCk7CiAgICBidG4ub25jbGljayA9ICgpID0+IGdvKHsgcGFnZTogU3RyaW5nKHApIH0pOwogICAgZnJhZy5hcHBlbmRDaGlsZChidG4pOwogICAgcHJldiA9IHA7CiAgfQogIHJldHVybiBmcmFnOwp9Cgphc3luYyBmdW5jdGlvbiBsb2FkKCkgewogIGNvbnN0IGNoaXBQYXJhbXMgPSBhY3RpdmVQYXJhbXMoKTsKICBjb25zdCBxdWVyeSA9IGNoaXBQYXJhbXMudG9TdHJpbmcoKSA/ICI/IiArIGNoaXBQYXJhbXMudG9TdHJpbmcoKSA6ICI/cGFnZT0xIjsKICBkb2N1bWVudC5xdWVyeVNlbGVjdG9yQWxsKCIjZmlsdGVyLWNoaXBzIC5jaGlwIikuZm9yRWFjaCgoY2hpcCkgPT4gewogICAgY29uc3QgY3AgPSBuZXcgVVJMU2VhcmNoUGFyYW1zKChjaGlwLmdldEF0dHJpYnV0ZSgiaHJlZiIpIHx8ICIiKS5zcGxpdCgiPyIpWzFdIHx8ICIiKTsKICAgIGNvbnN0IGFjdGl2ZSA9IFsuLi5jcF0ubGVuZ3RoCiAgICAgID8gWy4uLmNwXS5ldmVyeSgoW2ssIHZdKSA9PiBjaGlwUGFyYW1zLmdldChrKSA9PT0gdikKICAgICAgOiAhY2hpcFBhcmFtcy5oYXMoImNvbmRpdGlvbiIpICYmICFjaGlwUGFyYW1zLmhhcygibWF4Iik7CiAgICBjaGlwLmNsYXNzTGlzdC50b2dnbGUoImFjdGl2ZSIsIGFjdGl2ZSk7CiAgICBpZiAoYWN0aXZlKSBjaGlwLnNldEF0dHJpYnV0ZSgiYXJpYS1jdXJyZW50IiwgInRydWUiKTsKICAgIGVsc2UgY2hpcC5yZW1vdmVBdHRyaWJ1dGUoImFyaWEtY3VycmVudCIpOwogIH0pOwogIHRyeSB7CiAgICBjb25zdCB7IGl0ZW1zLCB0b3RhbCwgcGFnZSwgcGFnZXMgfSA9IGF3YWl0IGFwaUZldGNoKGAvYXBpL2xpc3RpbmdzJHtxdWVyeX1gKTsKICAgIGNvbnN0IGhlcm9Db3VudCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJoZXJvLWNvdW50Iik7CiAgICBpZiAoaGVyb0NvdW50KSBoZXJvQ291bnQudGV4dENvbnRlbnQgPSBTdHJpbmcodG90YWwpOwogICAgaWYgKHJlc3VsdHMpIHJlc3VsdHMuaW5uZXJIVE1MID0gaXRlbXMubGVuZ3RoCiAgICAgID8gaXRlbXMubWFwKChpdGVtKSA9PiBsaXN0aW5nQ2FyZChpdGVtLCB7IHNob3dDYXRlZ29yeTogdHJ1ZSB9KSkuam9pbigiIikKICAgICAgOiAnPHAgY2xhc3M9Im11dGVkIj5ObyBsaXN0aW5ncyBmb3VuZC4gVHJ5IGNsZWFyaW5nIHlvdXIgZmlsdGVycy48L3A+JzsKCiAgICBpZiAocGFnaW5hdGlvbikgewogICAgICBwYWdpbmF0aW9uLmlubmVySFRNTCA9ICIiOwogICAgICBpZiAocGFnZXMgPiAxKSBwYWdpbmF0aW9uLmFwcGVuZENoaWxkKHBhZ2VCdXR0b25zKHBhZ2VzLCBwYWdlKSk7CiAgICB9CiAgfSBjYXRjaCAoZXJyKSB7CiAgICBpZiAocmVzdWx0cykgcmVzdWx0cy5pbm5lckhUTUwgPSBgPHAgY2xhc3M9Im11dGVkIj4ke2VzY2FwZUh0bWwoZXJyLm1lc3NhZ2UpfTwvcD5gOwogIH0KfQoKbGV0IHNlY3Rpb25zVG9rZW4gPSAwOwphc3luYyBmdW5jdGlvbiBsb2FkU2VjdGlvbnMoKSB7CiAgY29uc3QgdG9rZW4gPSArK3NlY3Rpb25zVG9rZW47CiAgY29uc3QgcGFyYW1zID0gc2VjdGlvblBhcmFtcygpOwogIGNvbnN0IGZpbHRlcmVkID0gcGFyYW1zLnRvU3RyaW5nKCkubGVuZ3RoID4gMDsKICBjb25zdCBsaW5rUGFyYW1zID0gbmV3IFVSTFNlYXJjaFBhcmFtcyhwYXJhbXMpOwogIGxpbmtQYXJhbXMuZGVsZXRlKCJjYXRlZ29yeSIpOwogIGNvbnN0IGxpbmtTdWZmaXggPSBsaW5rUGFyYW1zLnRvU3RyaW5nKCkgPyAiJiIgKyBsaW5rUGFyYW1zLnRvU3RyaW5nKCkgOiAiIjsKICB0cnkgewogICAgY29uc3QgW3sgaXRlbXMgfSwgY2F0RGF0YV0gPSBhd2FpdCBQcm9taXNlLmFsbChbCiAgICAgIGZldGNoQWxsTGlzdGluZ3MocGFyYW1zLnRvU3RyaW5nKCkpLAogICAgICBhcGlGZXRjaCgiL2FwaS9jYXRlZ29yeS1zZXR0aW5ncyIpLAogICAgXSk7CiAgICBpZiAodG9rZW4gIT09IHNlY3Rpb25zVG9rZW4pIHJldHVybjsKICAgIHJlbmRlckhvbWVDYXRlZ29yaWVzKGNhdERhdGEsIGl0ZW1zLCB7IGZpbHRlcmVkLCBsaW5rUGFyYW1zOiBsaW5rU3VmZml4IH0pOwogICAgY29uc3QgdW5kZXIgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgidW5kZXItcmVzdWx0cyIpOwogICAgaWYgKHVuZGVyKSB7CiAgICAgIGNvbnN0IHVuZGVyTGluayA9IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3IoIiN1bmRlci0xMDAwMCAuc2VjdGlvbi1saW5rIik7CiAgICAgIGlmICh1bmRlckxpbmspIHVuZGVyTGluay5zZXRBdHRyaWJ1dGUoImhyZWYiLCAiLz9tYXg9MTAwMDAiICsgbGlua1N1ZmZpeCk7CiAgICAgIHVuZGVyLmlubmVySFRNTCA9IGl0ZW1zLmZpbHRlcigoaSkgPT4gaS5wcmljZSA+IDAgJiYgaS5wcmljZSA8PSAxMDAwMCkuc2xpY2UoMCwgMTIpLm1hcCgoaSkgPT4gbGlzdGluZ0NhcmQoaSwgeyBzaG93Q2F0ZWdvcnk6IHRydWUgfSkpLmpvaW4oIiIpOwogICAgICBjb25zdCBwcmV2ID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoInVuZGVyLXByZXYiKTsKICAgICAgY29uc3QgbmV4dCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJ1bmRlci1uZXh0Iik7CiAgICAgIGNvbnN0IHN5bmNOYXYgPSAoKSA9PiB7CiAgICAgICAgaWYgKHByZXYpIHByZXYuZGlzYWJsZWQgPSB1bmRlci5zY3JvbGxMZWZ0IDw9IDI7CiAgICAgICAgaWYgKG5leHQpIG5leHQuZGlzYWJsZWQgPSB1bmRlci5zY3JvbGxMZWZ0ICsgdW5kZXIuY2xpZW50V2lkdGggPj0gdW5kZXIuc2Nyb2xsV2lkdGggLSAyOwogICAgICB9OwogICAgICBpZiAoIXVuZGVyLmRhdGFzZXQubmF2Qm91bmQpIHsKICAgICAgICB1bmRlci5kYXRhc2V0Lm5hdkJvdW5kID0gIjEiOwogICAgICAgIGNvbnN0IHN0ZXAgPSAoKSA9PiAodW5kZXIucXVlcnlTZWxlY3RvcigiLmNhcmQiKT8uZ2V0Qm91bmRpbmdDbGllbnRSZWN0KCkud2lkdGggfHwgMTgwKSArIDEyOwogICAgICAgIHByZXY/LmFkZEV2ZW50TGlzdGVuZXIoImNsaWNrIiwgKCkgPT4gdW5kZXIuc2Nyb2xsQnkoeyBsZWZ0OiAtc3RlcCgpLCBiZWhhdmlvcjogInNtb290aCIgfSkpOwogICAgICAgIG5leHQ/LmFkZEV2ZW50TGlzdGVuZXIoImNsaWNrIiwgKCkgPT4gdW5kZXIuc2Nyb2xsQnkoeyBsZWZ0OiBzdGVwKCksIGJlaGF2aW9yOiAic21vb3RoIiB9KSk7CiAgICAgICAgdW5kZXIuYWRkRXZlbnRMaXN0ZW5lcigic2Nyb2xsIiwgc3luY05hdiwgeyBwYXNzaXZlOiB0cnVlIH0pOwogICAgICB9CiAgICAgIHN5bmNOYXYoKTsKICAgIH0KICB9IGNhdGNoIHt9Cn0KCmZ1bmN0aW9uIGdvKG92ZXJyaWRlcyA9IHt9KSB7CiAgY29uc3QgbmV4dCA9IGFjdGl2ZVBhcmFtcygpOwogIG5leHQuZGVsZXRlKCJwYWdlIik7CiAgaWYgKGZvcm0pIGZvciAoY29uc3QgW2ssIHZdIG9mIG5ldyBGb3JtRGF0YShmb3JtKSkgaWYgKHYpIG5leHQuc2V0KGssIFN0cmluZyh2KSk7CiAgZm9yIChjb25zdCBbaywgdl0gb2YgT2JqZWN0LmVudHJpZXMob3ZlcnJpZGVzKSkgewogICAgaWYgKHYgPT09IG51bGwgfHwgdiA9PT0gdW5kZWZpbmVkIHx8IHYgPT09ICIiKSBuZXh0LmRlbGV0ZShrKTsKICAgIGVsc2UgbmV4dC5zZXQoaywgU3RyaW5nKHYpKTsKICB9CiAgY29uc3QgcXMgPSBuZXh0LnRvU3RyaW5nKCk7CiAgaGlzdG9yeS5wdXNoU3RhdGUoe30sICIiLCAiLyIgKyAocXMgPyAiPyIgKyBxcyA6ICIiKSk7CiAgbG9hZCgpOwogIGxvYWRTZWN0aW9ucygpOwp9CgovLyBRdWljayBmaWx0ZXIgY2hpcHMgYXJlIG11dHVhbGx5IGV4Y2x1c2l2ZSBjb25kaXRpb24vcHJpY2UgZmlsdGVycy4KZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImZpbHRlci1jaGlwcyIpPy5hZGRFdmVudExpc3RlbmVyKCJjbGljayIsIChlKSA9PiB7CiAgY29uc3QgY2hpcCA9IGUudGFyZ2V0LmNsb3Nlc3QoImEuY2hpcCIpOwogIGlmICghY2hpcCB8fCBlLmRlZmF1bHRQcmV2ZW50ZWQgfHwgZS5idXR0b24gIT09IDAgfHwgZS5tZXRhS2V5IHx8IGUuY3RybEtleSB8fCBlLnNoaWZ0S2V5IHx8IGUuYWx0S2V5KSByZXR1cm47CiAgZS5wcmV2ZW50RGVmYXVsdCgpOwogIGNvbnN0IGNwID0gbmV3IFVSTFNlYXJjaFBhcmFtcygoY2hpcC5nZXRBdHRyaWJ1dGUoImhyZWYiKSB8fCAiIikuc3BsaXQoIj8iKVsxXSB8fCAiIik7CiAgZ28oeyBjb25kaXRpb246IG51bGwsIG1heDogbnVsbCwgLi4uT2JqZWN0LmZyb21FbnRyaWVzKGNwKSB9KTsKfSk7CgppZiAoZm9ybSkgZm9ybS5hZGRFdmVudExpc3RlbmVyKCJzdWJtaXQiLCAoZSkgPT4geyBlLnByZXZlbnREZWZhdWx0KCk7IGdvKCk7IH0pOwp3aW5kb3cuX19ob21lUmVsb2FkID0gKCkgPT4geyBsb2FkKCk7IGxvYWRTZWN0aW9ucygpOyB9OwppZiAoIXdpbmRvdy5fX2hvbWVQb3BzdGF0ZUJvdW5kKSB7CiAgd2luZG93Ll9faG9tZVBvcHN0YXRlQm91bmQgPSB0cnVlOwogIHdpbmRvdy5hZGRFdmVudExpc3RlbmVyKCJwb3BzdGF0ZSIsICgpID0+IHdpbmRvdy5fX2hvbWVSZWxvYWQ/LigpKTsKfQpsb2FkKCk7CmxvYWRTZWN0aW9ucygpOwo=
+// Homepage carousel + browse / search / filter / paginate listings.
+import { apiFetch, fetchAllListings } from "./api.js";
+import { initLayout } from "./layout.js";
+import { renderStaticSections, renderHomeCategories, listingCard, escapeHtml } from "./ui.js";
+import { bannerArt } from "./icons.js";
+
+const BANNER_BASE = new URL("../../assets/images/banners/", import.meta.url).href;
+
+initLayout();
+renderStaticSections();
+const reducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+if (window.__homeCarouselTimer) { clearInterval(window.__homeCarouselTimer); window.__homeCarouselTimer = null; }
+
+// ---------- Offers carousel ----------
+const track = document.getElementById("carousel-track");
+const slides = [...(track?.querySelectorAll(".slide") || [])];
+const dotsEl = document.getElementById("carousel-dots");
+let slideIndex = 0;
+
+for (const el of document.querySelectorAll("[data-banner]")) {
+  const tone = el.dataset.banner;
+  const img = document.createElement("img");
+  img.src = `${BANNER_BASE}banner-${tone}.webp`;
+  img.alt = "";
+  img.className = "banner-art";
+  img.loading = "eager";
+  img.decoding = "async";
+  img.addEventListener("error", () => img.outerHTML = bannerArt(tone), { once: true });
+  el.replaceWith(img);
+}
+
+if (slides.length) {
+  const dots = slides.map((_, i) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "carousel-dot" + (i === 0 ? " active" : "");
+    b.setAttribute("aria-label", `Go to slide ${i + 1}`);
+    b.setAttribute("aria-current", i === 0 ? "true" : "false");
+    b.addEventListener("click", () => showSlide(i, true));
+    dotsEl?.appendChild(b);
+    return b;
+  });
+
+  function showSlide(i, reset = false) {
+    slideIndex = (i + slides.length) % slides.length;
+    if (track) track.style.transform = `translate3d(-${slideIndex * 100}%, 0, 0)`;
+    slides.forEach((s, n) => s.setAttribute("aria-hidden", String(n !== slideIndex)));
+    dots.forEach((d, n) => {
+      d.classList.toggle("active", n === slideIndex);
+      d.setAttribute("aria-current", n === slideIndex ? "true" : "false");
+    });
+    if (reset) restartCarousel();
+  }
+  function restartCarousel() {
+    if (window.__homeCarouselTimer) clearInterval(window.__homeCarouselTimer);
+    window.__homeCarouselTimer = null;
+    if (reducedMotion) return;
+    window.__homeCarouselTimer = setInterval(() => showSlide(slideIndex + 1), 6000);
+  }
+  document.getElementById("carousel-prev")?.addEventListener("click", () => showSlide(slideIndex - 1, true));
+  document.getElementById("carousel-next")?.addEventListener("click", () => showSlide(slideIndex + 1, true));
+  showSlide(0, true);
+  const carousel = document.getElementById("hero-carousel");
+  carousel?.addEventListener("mouseenter", () => { if (window.__homeCarouselTimer) { clearInterval(window.__homeCarouselTimer); window.__homeCarouselTimer = null; } });
+  carousel?.addEventListener("mouseleave", restartCarousel);
+  carousel?.addEventListener("focusin", () => { if (window.__homeCarouselTimer) { clearInterval(window.__homeCarouselTimer); window.__homeCarouselTimer = null; } });
+  carousel?.addEventListener("focusout", restartCarousel);
+}
+
+// ---------- Listings ----------
+const form = document.getElementById("filters");
+const results = document.getElementById("results");
+const pagination = document.getElementById("pagination");
+
+function activeParams() {
+  return new URLSearchParams(location.search.slice(1));
+}
+
+function sectionParams() {
+  const params = activeParams();
+  params.delete("page");
+  params.delete("size");
+  return params;
+}
+
+function pageButtons(totalPages, currentPage) {
+  const pages = new Set([1, totalPages, currentPage - 2, currentPage - 1, currentPage, currentPage + 1, currentPage + 2]
+    .filter((p) => p >= 1 && p <= totalPages));
+  const list = [...pages].sort((a, b) => a - b);
+  const frag = document.createDocumentFragment();
+  let prev = 0;
+  for (const p of list) {
+    if (p - prev > 1) {
+      const dots = document.createElement("span");
+      dots.className = "muted";
+      dots.textContent = "…";
+      frag.appendChild(dots);
+    }
+    const btn = document.createElement("button");
+    btn.className = "btn-small" + (p === currentPage ? " active" : "");
+    btn.textContent = String(p);
+    btn.onclick = () => go({ page: String(p) });
+    frag.appendChild(btn);
+    prev = p;
+  }
+  return frag;
+}
+
+async function load() {
+  const chipParams = activeParams();
+  const query = chipParams.toString() ? "?" + chipParams.toString() : "?page=1";
+  document.querySelectorAll("#filter-chips .chip").forEach((chip) => {
+    const cp = new URLSearchParams((chip.getAttribute("href") || "").split("?")[1] || "");
+    const active = [...cp].length
+      ? [...cp].every(([k, v]) => chipParams.get(k) === v)
+      : !chipParams.has("condition") && !chipParams.has("max");
+    chip.classList.toggle("active", active);
+    if (active) chip.setAttribute("aria-current", "true");
+    else chip.removeAttribute("aria-current");
+  });
+  try {
+    const { items, total, page, pages } = await apiFetch(`/api/listings${query}`);
+    const heroCount = document.getElementById("hero-count");
+    if (heroCount) heroCount.textContent = String(total);
+    if (results) results.innerHTML = items.length
+      ? items.map((item) => listingCard(item, { showCategory: true })).join("")
+      : '<p class="muted">No listings found. Try clearing your filters.</p>';
+
+    if (pagination) {
+      pagination.innerHTML = "";
+      if (pages > 1) pagination.appendChild(pageButtons(pages, page));
+    }
+  } catch (err) {
+    if (results) results.innerHTML = `<p class="muted">${escapeHtml(err.message)}</p>`;
+  }
+}
+
+let sectionsToken = 0;
+async function loadSections() {
+  const token = ++sectionsToken;
+  const params = sectionParams();
+  const filtered = params.toString().length > 0;
+  const linkParams = new URLSearchParams(params);
+  linkParams.delete("category");
+  const linkSuffix = linkParams.toString() ? "&" + linkParams.toString() : "";
+  try {
+    const [{ items }, catData] = await Promise.all([
+      fetchAllListings(params.toString()),
+      apiFetch("/api/category-settings"),
+    ]);
+    if (token !== sectionsToken) return;
+    renderHomeCategories(catData, items, { filtered, linkParams: linkSuffix });
+    const under = document.getElementById("under-results");
+    if (under) {
+      const underLink = document.querySelector("#under-10000 .section-link");
+      if (underLink) underLink.setAttribute("href", "/?max=10000" + linkSuffix);
+      under.innerHTML = items.filter((i) => i.price > 0 && i.price <= 10000).slice(0, 12).map((i) => listingCard(i, { showCategory: true })).join("");
+      const prev = document.getElementById("under-prev");
+      const next = document.getElementById("under-next");
+      const syncNav = () => {
+        if (prev) prev.disabled = under.scrollLeft <= 2;
+        if (next) next.disabled = under.scrollLeft + under.clientWidth >= under.scrollWidth - 2;
+      };
+      if (!under.dataset.navBound) {
+        under.dataset.navBound = "1";
+        const step = () => (under.querySelector(".card")?.getBoundingClientRect().width || 180) + 12;
+        prev?.addEventListener("click", () => under.scrollBy({ left: -step(), behavior: "smooth" }));
+        next?.addEventListener("click", () => under.scrollBy({ left: step(), behavior: "smooth" }));
+        under.addEventListener("scroll", syncNav, { passive: true });
+      }
+      syncNav();
+    }
+  } catch {}
+}
+
+function go(overrides = {}) {
+  const next = activeParams();
+  next.delete("page");
+  if (form) for (const [k, v] of new FormData(form)) if (v) next.set(k, String(v));
+  for (const [k, v] of Object.entries(overrides)) {
+    if (v === null || v === undefined || v === "") next.delete(k);
+    else next.set(k, String(v));
+  }
+  const qs = next.toString();
+  history.pushState({}, "", "/" + (qs ? "?" + qs : ""));
+  load();
+  loadSections();
+}
+
+// Quick filter chips are mutually exclusive condition/price filters.
+document.getElementById("filter-chips")?.addEventListener("click", (e) => {
+  const chip = e.target.closest("a.chip");
+  if (!chip || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  e.preventDefault();
+  const cp = new URLSearchParams((chip.getAttribute("href") || "").split("?")[1] || "");
+  go({ condition: null, max: null, ...Object.fromEntries(cp) });
+});
+
+if (form) form.addEventListener("submit", (e) => { e.preventDefault(); go(); });
+window.__homeReload = () => { load(); loadSections(); };
+if (!window.__homePopstateBound) {
+  window.__homePopstateBound = true;
+  window.addEventListener("popstate", () => window.__homeReload?.());
+}
+load();
+loadSections();

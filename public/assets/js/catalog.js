@@ -1,1 +1,89 @@
-Ly8gQ2F0ZWdvcnkgY2F0YWxvZyBpbmplY3RlZCBieSB0aGUgV29ya2VyIGZyb20gRDEgKCNjYXRhbG9nLWRhdGEpLgovLyBTaW5nbGUgc291cmNlIG9mIHRydXRoIGZvciBtYWluL3N1YiBjYXRlZ29yeSBoaWVyYXJjaHkgb24gdGhlIGNsaWVudC4KCmNvbnN0IEFMSUFTRVMgPSB7CiAgYWM6ICJhaXItY29uZGl0aW9uZXJzIiwgYWNzOiAiYWlyLWNvbmRpdGlvbmVycyIsIGZyaWRnZTogInJlZnJpZ2VyYXRvcnMiLCBmcmlkZ2VzOiAicmVmcmlnZXJhdG9ycyIsCiAgd2FzaGVyczogIndhc2hpbmctbWFjaGluZXMiLCBraXRjaGVuOiAia2l0Y2hlbi1hcHBsaWFuY2VzIiwgbGVkOiAibGVkLXR2IiwgImxlZC10dnMiOiAibGVkLXR2IiwKICB0dnM6ICJsZWQtdHYiLCB0djogImxlZC10diIsIGxhcHRvcHM6ICJsYXB0b3BzLWNvbXB1dGVycyIsIG1vYmlsZXM6ICJtb2JpbGVzLXRhYmxldHMiLAogIGdhbWluZzogImNhbWVyYXMtZ2FtaW5nIiwgY2FtZXJhczogImNhbWVyYXMtZ2FtaW5nIiwgZnVybml0dXJlOiAiaG9tZS1mdXJuaXR1cmUiLAogIG9mZmljZTogIm9mZmljZS1mdXJuaXR1cmUiLCBwb3dlcjogImdlbmVyYXRvcnMtdXBzLXNvbGFyIiwgZml0bmVzczogImd5bS1maXRuZXNzIiwKICBneW06ICJneW0tZml0bmVzcyIsICJiYWJ5LWtpZHMiOiAiYmFieS1raWRzLWl0ZW1zIiwgImJvb2tzLXN0YXRpb25lcnkiOiAiYm9va3MtbXVzaWMtaG9iYmllcyIsCiAgY2xvdGhpbmc6ICJtaXNjZWxsYW5lb3VzIiwgcGV0czogIm1pc2NlbGxhbmVvdXMiLCAiYnVpbGRpbmctbWF0ZXJpYWxzIjogInBvd2VyLXRvb2xzLWhhcmR3YXJlIiwKICBhcHBsaWFuY2VzOiAiaG9tZS1hcHBsaWFuY2VzIiwgZWxlY3Ryb25pY3M6ICJlbGVjdHJvbmljcy1jb21wdXRpbmciLAogICJwb3dlci10b29scyI6ICJwb3dlci10b29scy1tYWNoaW5lcnkiLCBsaWZlc3R5bGU6ICJsaWZlc3R5bGUtb3RoZXIiLAp9OwoKY29uc3QgREFUQSA9ICgoKSA9PiB7CiAgdHJ5IHsKICAgIGNvbnN0IGVsID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImNhdGFsb2ctZGF0YSIpOwogICAgY29uc3QgcGFyc2VkID0gZWwgPyBKU09OLnBhcnNlKGVsLnRleHRDb250ZW50KSA6IHt9OwogICAgY29uc3QgYWxsID0gQXJyYXkuaXNBcnJheShwYXJzZWQuYWxsKSA/IHBhcnNlZC5hbGwgOiBbXTsKICAgIGNvbnN0IGJ5U2x1ZyA9IE9iamVjdC5mcm9tRW50cmllcyhhbGwubWFwKChjKSA9PiBbU3RyaW5nKGMuc2x1ZykudG9Mb3dlckNhc2UoKSwgY10pKTsKICAgIGNvbnN0IGJ5TmFtZSA9IE9iamVjdC5mcm9tRW50cmllcyhhbGwubWFwKChjKSA9PiBbU3RyaW5nKGMubmFtZSkudG9Mb3dlckNhc2UoKSwgY10pKTsKICAgIGNvbnN0IG1haW5zID0gYWxsLmZpbHRlcigoYykgPT4gIWMucGFyZW50X2lkKTsKICAgIGNvbnN0IHN1YnMgPSBhbGwuZmlsdGVyKChjKSA9PiBjLnBhcmVudF9pZCk7CiAgICBjb25zdCBjaGlsZHJlbiA9IHt9OwogICAgZm9yIChjb25zdCBjIG9mIHN1YnMpIChjaGlsZHJlbltjLnBhcmVudF9pZF0gfHw9IFtdKS5wdXNoKGMpOwogICAgY29uc3QgdHJlZSA9IE9iamVjdC5mcm9tRW50cmllcyhtYWlucy5tYXAoKG0pID0+IFttLnNsdWcsIChjaGlsZHJlblttLmlkXSB8fCBbXSkubWFwKChzKSA9PiBzLnNsdWcpXSkpOwogICAgcmV0dXJuIHsgYWxsLCBtYWlucywgc3VicywgYnlTbHVnLCBieU5hbWUsIHRyZWUgfTsKICB9IGNhdGNoIHsgcmV0dXJuIHsgYWxsOiBbXSwgbWFpbnM6IFtdLCBzdWJzOiBbXSwgYnlTbHVnOiB7fSwgYnlOYW1lOiB7fSwgdHJlZToge30gfTsgfQp9KSgpOwoKZXhwb3J0IGNvbnN0IGNhdGFsb2cgPSBEQVRBOwpleHBvcnQgY29uc3QgZ2V0TWFpbnMgPSAoKSA9PiBEQVRBLm1haW5zOwpleHBvcnQgY29uc3QgZ2V0U3VicyA9ICgpID0+IERBVEEuc3ViczsKZXhwb3J0IGNvbnN0IGdldEFsbENhdGVnb3JpZXMgPSAoKSA9PiBEQVRBLmFsbDsKCmV4cG9ydCBmdW5jdGlvbiByZXNvbHZlU2x1Zyh2YWx1ZSkgewogIGNvbnN0IHRlcm0gPSBTdHJpbmcodmFsdWUgfHwgIiIpLnRyaW0oKS50b0xvd2VyQ2FzZSgpOwogIGlmICghdGVybSkgcmV0dXJuICIiOwogIGlmIChBTElBU0VTW3Rlcm1dICYmIERBVEEuYnlTbHVnW0FMSUFTRVNbdGVybV1dKSByZXR1cm4gREFUQS5ieVNsdWdbQUxJQVNFU1t0ZXJtXV0uc2x1ZzsKICBpZiAoREFUQS5ieVNsdWdbdGVybV0pIHJldHVybiBEQVRBLmJ5U2x1Z1t0ZXJtXS5zbHVnOwogIGlmIChEQVRBLmJ5TmFtZVt0ZXJtXSkgcmV0dXJuIERBVEEuYnlOYW1lW3Rlcm1dLnNsdWc7CiAgY29uc3QgZnV6enkgPSAocykgPT4gcy50b0xvd2VyQ2FzZSgpLnJlcGxhY2UoL1teYS16MC05XSsvZywgIi0iKS5yZXBsYWNlKC9eLXwtJC9nLCAiIik7CiAgcmV0dXJuIERBVEEuYWxsLmZpbmQoKGMpID0+IGZ1enp5KGMubmFtZSkgPT09IHRlcm0pPy5zbHVnIHx8ICIiOwp9CgpleHBvcnQgZnVuY3Rpb24gY2F0QnlTbHVnKHNsdWcpIHsKICBjb25zdCBrZXkgPSByZXNvbHZlU2x1ZyhzbHVnKTsKICByZXR1cm4ga2V5ID8gREFUQS5ieVNsdWdba2V5XSA6IG51bGw7Cn0KCmV4cG9ydCBmdW5jdGlvbiBjYXRCeU5hbWUobmFtZSkgewogIHJldHVybiBEQVRBLmJ5TmFtZVtTdHJpbmcobmFtZSB8fCAiIikudG9Mb3dlckNhc2UoKV0gfHwgbnVsbDsKfQoKZXhwb3J0IGZ1bmN0aW9uIGlzTWFpbihjYXQpIHsKICByZXR1cm4gQm9vbGVhbihjYXQgJiYgIWNhdC5wYXJlbnRfaWQpOwp9CgpleHBvcnQgZnVuY3Rpb24gY2hpbGRyZW5PZihtYWluU2x1ZykgewogIHJldHVybiAoREFUQS50cmVlW21haW5TbHVnXSB8fCBbXSkubWFwKChzKSA9PiBEQVRBLmJ5U2x1Z1tzXSkuZmlsdGVyKEJvb2xlYW4pOwp9CgpleHBvcnQgZnVuY3Rpb24gbWFpbk9mKHZhbHVlKSB7CiAgY29uc3Qgc2x1ZyA9IHJlc29sdmVTbHVnKHZhbHVlKTsKICBpZiAoIXNsdWcpIHJldHVybiBudWxsOwogIGNvbnN0IGNhdCA9IERBVEEuYnlTbHVnW3NsdWddOwogIGlmICghY2F0LnBhcmVudF9pZCkgcmV0dXJuIGNhdDsKICByZXR1cm4gREFUQS5hbGwuZmluZCgoYykgPT4gYy5pZCA9PT0gY2F0LnBhcmVudF9pZCkgfHwgbnVsbDsKfQoKLy8gQWxsIGNhdGVnb3J5IG5hbWVzIGNvdmVyZWQgYnkgYSBtYWluIGNhdGVnb3J5IChtYWluICsgaXRzIHN1YmNhdGVnb3JpZXMpLAovLyBvciB0aGUgc2luZ2xlIG5hbWUgd2hlbiBnaXZlbiBhIHN1YmNhdGVnb3J5LgpleHBvcnQgZnVuY3Rpb24gbmFtZXNGb3IodmFsdWUpIHsKICBjb25zdCBzbHVnID0gcmVzb2x2ZVNsdWcodmFsdWUpOwogIGlmICghc2x1ZykgcmV0dXJuIFtdOwogIGNvbnN0IGNhdCA9IERBVEEuYnlTbHVnW3NsdWddOwogIGlmICghY2F0LnBhcmVudF9pZCkgcmV0dXJuIFtjYXQubmFtZSwgLi4uY2hpbGRyZW5PZihjYXQuc2x1ZykubWFwKChjKSA9PiBjLm5hbWUpXTsKICByZXR1cm4gW2NhdC5uYW1lXTsKfQoKZXhwb3J0IGZ1bmN0aW9uIG1haW5OYW1lRm9yKGNhdGVnb3J5TmFtZSkgewogIHJldHVybiBtYWluT2YoY2F0ZWdvcnlOYW1lKT8ubmFtZSB8fCBjYXRlZ29yeU5hbWUgfHwgIiI7Cn0KCmV4cG9ydCBmdW5jdGlvbiBjYXRlZ29yeUhyZWYodmFsdWUpIHsKICBjb25zdCBzbHVnID0gcmVzb2x2ZVNsdWcodmFsdWUpOwogIHJldHVybiBzbHVnID8gYC9idXkvJHtlbmNvZGVVUklDb21wb25lbnQoc2x1Zyl9YCA6ICIvIjsKfQo=
+// Category catalog injected by the Worker from D1 (#catalog-data).
+// Single source of truth for main/sub category hierarchy on the client.
+
+const ALIASES = {
+  ac: "air-conditioners", acs: "air-conditioners", fridge: "refrigerators", fridges: "refrigerators",
+  washers: "washing-machines", kitchen: "kitchen-appliances", led: "led-tv", "led-tvs": "led-tv",
+  tvs: "led-tv", tv: "led-tv", laptops: "laptops-computers", mobiles: "mobiles-tablets",
+  gaming: "cameras-gaming", cameras: "cameras-gaming", furniture: "home-furniture",
+  office: "office-furniture", power: "generators-ups-solar", fitness: "gym-fitness",
+  gym: "gym-fitness", "baby-kids": "baby-kids-items", "books-stationery": "books-music-hobbies",
+  clothing: "miscellaneous", pets: "miscellaneous", "building-materials": "power-tools-hardware",
+  appliances: "home-appliances", electronics: "electronics-computing",
+  "power-tools": "power-tools-machinery", lifestyle: "lifestyle-other",
+};
+
+const DATA = (() => {
+  try {
+    const el = document.getElementById("catalog-data");
+    const parsed = el ? JSON.parse(el.textContent) : {};
+    const all = Array.isArray(parsed.all) ? parsed.all : [];
+    const bySlug = Object.fromEntries(all.map((c) => [String(c.slug).toLowerCase(), c]));
+    const byName = Object.fromEntries(all.map((c) => [String(c.name).toLowerCase(), c]));
+    const mains = all.filter((c) => !c.parent_id);
+    const subs = all.filter((c) => c.parent_id);
+    const children = {};
+    for (const c of subs) (children[c.parent_id] ||= []).push(c);
+    const tree = Object.fromEntries(mains.map((m) => [m.slug, (children[m.id] || []).map((s) => s.slug)]));
+    return { all, mains, subs, bySlug, byName, tree };
+  } catch { return { all: [], mains: [], subs: [], bySlug: {}, byName: {}, tree: {} }; }
+})();
+
+export const catalog = DATA;
+export const getMains = () => DATA.mains;
+export const getSubs = () => DATA.subs;
+export const getAllCategories = () => DATA.all;
+
+export function resolveSlug(value) {
+  const term = String(value || "").trim().toLowerCase();
+  if (!term) return "";
+  if (ALIASES[term] && DATA.bySlug[ALIASES[term]]) return DATA.bySlug[ALIASES[term]].slug;
+  if (DATA.bySlug[term]) return DATA.bySlug[term].slug;
+  if (DATA.byName[term]) return DATA.byName[term].slug;
+  const fuzzy = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  return DATA.all.find((c) => fuzzy(c.name) === term)?.slug || "";
+}
+
+export function catBySlug(slug) {
+  const key = resolveSlug(slug);
+  return key ? DATA.bySlug[key] : null;
+}
+
+export function catByName(name) {
+  return DATA.byName[String(name || "").toLowerCase()] || null;
+}
+
+export function isMain(cat) {
+  return Boolean(cat && !cat.parent_id);
+}
+
+export function childrenOf(mainSlug) {
+  return (DATA.tree[mainSlug] || []).map((s) => DATA.bySlug[s]).filter(Boolean);
+}
+
+export function mainOf(value) {
+  const slug = resolveSlug(value);
+  if (!slug) return null;
+  const cat = DATA.bySlug[slug];
+  if (!cat.parent_id) return cat;
+  return DATA.all.find((c) => c.id === cat.parent_id) || null;
+}
+
+// All category names covered by a main category (main + its subcategories),
+// or the single name when given a subcategory.
+export function namesFor(value) {
+  const slug = resolveSlug(value);
+  if (!slug) return [];
+  const cat = DATA.bySlug[slug];
+  if (!cat.parent_id) return [cat.name, ...childrenOf(cat.slug).map((c) => c.name)];
+  return [cat.name];
+}
+
+export function mainNameFor(categoryName) {
+  return mainOf(categoryName)?.name || categoryName || "";
+}
+
+export function categoryHref(value) {
+  const slug = resolveSlug(value);
+  return slug ? `/buy/${encodeURIComponent(slug)}` : "/";
+}

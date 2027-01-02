@@ -1,1 +1,136 @@
-Ly8gTGlzdGluZyBkZXRhaWwgcGFnZTogZ2FsbGVyeSwgY29uZGl0aW9uLCBwcmljZSwgV2hhdHNBcHAvY2FsbCBhY3Rpb25zIGFuZCByZWxhdGVkIHN0b2NrLgppbXBvcnQgeyBpbml0TGF5b3V0IH0gZnJvbSAiLi9sYXlvdXQuanMiOwppbXBvcnQgeyBlc2NhcGVIdG1sLCBmaWxsU3RhdGljSWNvbnMsIGZvcm1hdFByaWNlLCBsaXN0aW5nQ2FyZCB9IGZyb20gIi4vdWkuanMiOwppbXBvcnQgeyBpY29uIH0gZnJvbSAiLi9pY29ucy5qcyI7CmltcG9ydCB7IGFwaUZldGNoIH0gZnJvbSAiLi9hcGkuanMiOwppbXBvcnQgeyBnZXRTaXRlU2V0dGluZ3MsIGFwcGx5U2l0ZVRvRG9tIH0gZnJvbSAiLi9zaXRlLmpzIjsKaW1wb3J0IHsgbWFpbk9mLCBjYXRlZ29yeUhyZWYgfSBmcm9tICIuL2NhdGFsb2cuanMiOwoKY29uc3QgV0FfQkFTRSA9ICJodHRwczovL3dhLm1lLyI7CgpmdW5jdGlvbiBnYWxsZXJ5SHRtbChpdGVtKSB7CiAgY29uc3QgaW1ncyA9IChpdGVtLmltYWdlcyB8fCBbXSkKICAgIC5tYXAoKGkpID0+ICh7IHVybDogaS51cmwgfHwgaS50aHVtYiwgdGh1bWI6IGkudGh1bWIgfHwgaS51cmwgfSkpCiAgICAuZmlsdGVyKChpKSA9PiBpLnVybCk7CiAgaWYgKCFpbWdzLmxlbmd0aCkgewogICAgY29uc3QgbWFpbiA9IG1haW5PZihpdGVtLmNhdGVnb3J5KTsKICAgIHJldHVybiBgPGRpdiBjbGFzcz0iZGV0YWlsLWdhbGxlcnkiPjxkaXYgY2xhc3M9ImRldGFpbC1tYWluIj48ZGl2IGNsYXNzPSJtZWRpYS1wbGFjZWhvbGRlciIgZGF0YS1jYXQ9IiR7ZXNjYXBlSHRtbChtYWluPy5zbHVnIHx8ICJhbGwiKX0iPiR7aWNvbigiYm94IiwgNDgpfTxzcGFuIGNsYXNzPSJtZWRpYS1jYXQiPiR7ZXNjYXBlSHRtbChpdGVtLnRpdGxlLnNsaWNlKDAsIDM2KSl9PC9zcGFuPjwvZGl2PjwvZGl2PjwvZGl2PmA7CiAgfQogIHJldHVybiBgPGRpdiBjbGFzcz0iZGV0YWlsLWdhbGxlcnkiPgogICAgPGRpdiBjbGFzcz0iZGV0YWlsLW1haW4iPjxpbWcgaWQ9ImRldGFpbC1tYWluLWltZyIgc3JjPSIke2VzY2FwZUh0bWwoaW1nc1swXS51cmwpfSIgYWx0PSIke2VzY2FwZUh0bWwoaXRlbS50aXRsZSl9IiBsb2FkaW5nPSJlYWdlciIgZGVjb2Rpbmc9ImFzeW5jIj48L2Rpdj4KICAgICR7aW1ncy5sZW5ndGggPiAxID8gYDxkaXYgY2xhc3M9ImRldGFpbC10aHVtYnMiPiR7aW1ncy5tYXAoKGksIG4pID0+CiAgICAgIGA8YnV0dG9uIHR5cGU9ImJ1dHRvbiIgY2xhc3M9ImRldGFpbC10aHVtYiR7biA9PT0gMCA/ICIgYWN0aXZlIiA6ICIifSIgZGF0YS1zcmM9IiR7ZXNjYXBlSHRtbChpLnVybCl9IiBhcmlhLWxhYmVsPSJTaG93IHBob3RvICR7biArIDF9Ij48aW1nIHNyYz0iJHtlc2NhcGVIdG1sKGkudGh1bWIpfSIgYWx0PSIiIGxvYWRpbmc9ImxhenkiIGRlY29kaW5nPSJhc3luYyI+PC9idXR0b24+YAogICAgKS5qb2luKCIiKX08L2Rpdj5gIDogIiJ9CiAgPC9kaXY+YDsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHJlbmRlclByb2R1Y3RQYWdlKHJvb3QsIGl0ZW0pIHsKICBpZiAoIWl0ZW0pIHsKICAgIHJvb3QuaW5uZXJIVE1MID0gYDxkaXYgZGF0YS1jaHJvbWU9InRvcCI+PC9kaXY+CiAgICAgIDxtYWluIGNsYXNzPSJjb250YWluZXIgcGFnZS1jb250ZW50IGNvbnRlbnQtcGFnZSI+CiAgICAgICAgPG5hdiBjbGFzcz0iYnJlYWRjcnVtYiIgYXJpYS1sYWJlbD0iQnJlYWRjcnVtYiI+PGEgaHJlZj0iLyI+SG9tZTwvYT48c3BhbiBhcmlhLWhpZGRlbj0idHJ1ZSI+Lzwvc3Bhbj48c3BhbiBhcmlhLWN1cnJlbnQ9InBhZ2UiPkxpc3Rpbmcgbm90IGZvdW5kPC9zcGFuPjwvbmF2PgogICAgICAgIDxoZWFkZXIgY2xhc3M9InBhZ2UtaGVybyI+PHNwYW4gY2xhc3M9ImV5ZWJyb3ciPjQwNDwvc3Bhbj48aDE+TGlzdGluZyBub3QgZm91bmQ8L2gxPjxwIGNsYXNzPSJwYWdlLWxlYWQiPlRoaXMgaXRlbSBtYXkgaGF2ZSBiZWVuIHNvbGQgb3IgcmVtb3ZlZC4gQnJvd3NlIGN1cnJlbnQgc3RvY2sgaW5zdGVhZC48L3A+CiAgICAgICAgPGRpdiBjbGFzcz0ic2VsbC1jdGEtcm93Ij48YSBjbGFzcz0iYnRuIGJ0bi1wcmltYXJ5IiBocmVmPSIvIj5Ccm93c2UgYWxsIHN0b2NrPC9hPjxhIGNsYXNzPSJidG4gYnRuLW91dGxpbmUiIGhyZWY9Ii9zZWxsIj5TZWxsIHlvdXIgaXRlbTwvYT48L2Rpdj48L2hlYWRlcj4KICAgICAgPC9tYWluPjxkaXYgZGF0YS1jaHJvbWU9ImJvdHRvbSI+PC9kaXY+YDsKICAgIGluaXRMYXlvdXQoKTsKICAgIGZpbGxTdGF0aWNJY29ucyhyb290KTsKICAgIGRvY3VtZW50LnRpdGxlID0gYExpc3Rpbmcgbm90IGZvdW5kIHwgJHtnZXRTaXRlU2V0dGluZ3MoKS5zaXRlTmFtZX1gOwogICAgcmV0dXJuOwogIH0KCiAgY29uc3QgZXNjID0gZXNjYXBlSHRtbDsKICBjb25zdCBzaXRlID0gZ2V0U2l0ZVNldHRpbmdzKCk7CiAgY29uc3Qgd2FEaWdpdHMgPSBTdHJpbmcoaXRlbS53aGF0c2FwcCB8fCBpdGVtLnNlbGxlcl9waG9uZSB8fCAiIikucmVwbGFjZSgvXEQvZywgIiIpOwogIGNvbnN0IHdhTnVtYmVyID0gL145Mlxkezl9JC8udGVzdCh3YURpZ2l0cykgPyB3YURpZ2l0cyA6IC9eM1xkezl9JC8udGVzdCh3YURpZ2l0cykgPyAiOTIiICsgd2FEaWdpdHMgOiAiIjsKICBjb25zdCB3YUhyZWYgPSB3YU51bWJlcgogICAgPyBgJHtXQV9CQVNFfSR7d2FOdW1iZXJ9P3RleHQ9JHtlbmNvZGVVUklDb21wb25lbnQoYEFzc2FsYW0gbyBBbGFpa3VtISBJcyAiJHtpdGVtLnRpdGxlfSIgc3RpbGwgYXZhaWxhYmxlP2ApfWAKICAgIDogc2l0ZS53YVVybDsKICBjb25zdCBwaG9uZURpZ2l0cyA9IFN0cmluZyhpdGVtLnNlbGxlcl9waG9uZSB8fCAiIikucmVwbGFjZSgvW14rXGRdL2csICIiKTsKICBjb25zdCBjYWxsSHJlZiA9IHBob25lRGlnaXRzID8gYHRlbDoke3Bob25lRGlnaXRzfWAgOiBzaXRlLnRlbFVybDsKICBjb25zdCBzb2xkID0gaXRlbS5zdGF0dXMgPT09ICJzb2xkIjsKICBjb25zdCBsb2NhdGlvbiA9IFtpdGVtLmFyZWEsIGl0ZW0uY2l0eV0uZmlsdGVyKEJvb2xlYW4pLmpvaW4oIiwgIik7CiAgY29uc3QgbWFpbiA9IG1haW5PZihpdGVtLmNhdGVnb3J5KTsKICBjb25zdCBjYXRIcmVmID0gY2F0ZWdvcnlIcmVmKGl0ZW0uY2F0ZWdvcnkpOwogIGNvbnN0IGNvbmRpdGlvbiA9IFsiTmV3IiwgIkxpa2UgTmV3IiwgIkdvb2QgVXNlZCIsICJGb3IgUGFydHMgLyBSZXBhaXIiXS5pbmNsdWRlcyhpdGVtLmNvbmRpdGlvbikgPyBpdGVtLmNvbmRpdGlvbiA6ICJHb29kIFVzZWQiOwoKICBsZXQgcmVsYXRlZCA9IFtdOwogIHRyeSB7CiAgICBjb25zdCByZXMgPSBhd2FpdCBhcGlGZXRjaChgL2FwaS9saXN0aW5ncz9jYXRlZ29yeT0ke2VuY29kZVVSSUNvbXBvbmVudChpdGVtLmNhdGVnb3J5KX0mc2l6ZT03YCk7CiAgICByZWxhdGVkID0gKHJlcy5pdGVtcyB8fCBbXSkuZmlsdGVyKChpKSA9PiBpLnNsdWcgIT09IGl0ZW0uc2x1Zykuc2xpY2UoMCwgNik7CiAgfSBjYXRjaCB7fQoKICByb290LmlubmVySFRNTCA9IGA8ZGl2IGRhdGEtY2hyb21lPSJ0b3AiPjwvZGl2PgogICAgPG1haW4gY2xhc3M9ImNvbnRhaW5lciBwYWdlLWNvbnRlbnQgZGV0YWlsLXBhZ2UiPgogICAgICA8bmF2IGNsYXNzPSJicmVhZGNydW1iIiBhcmlhLWxhYmVsPSJCcmVhZGNydW1iIj4KICAgICAgICA8YSBocmVmPSIvIj5Ib21lPC9hPjxzcGFuIGFyaWEtaGlkZGVuPSJ0cnVlIj4vPC9zcGFuPgogICAgICAgICR7bWFpbiA/IGA8YSBocmVmPSIke2NhdEhyZWZ9Ij4ke2VzYyhtYWluLm5hbWUpfTwvYT48c3BhbiBhcmlhLWhpZGRlbj0idHJ1ZSI+Lzwvc3Bhbj5gIDogIiJ9CiAgICAgICAgPGEgaHJlZj0iJHtjYXRIcmVmfSI+JHtlc2MoaXRlbS5jYXRlZ29yeSl9PC9hPjxzcGFuIGFyaWEtaGlkZGVuPSJ0cnVlIj4vPC9zcGFuPgogICAgICAgIDxzcGFuIGFyaWEtY3VycmVudD0icGFnZSI+JHtlc2MoaXRlbS50aXRsZSl9PC9zcGFuPgogICAgICA8L25hdj4KICAgICAgPGRpdiBjbGFzcz0iZGV0YWlsLWxheW91dCI+CiAgICAgICAgPGRpdiBjbGFzcz0iZGV0YWlsLWxlZnQiPgogICAgICAgICAgJHtnYWxsZXJ5SHRtbChpdGVtKX0KICAgICAgICAgIDxzZWN0aW9uIGNsYXNzPSJkZXRhaWwtYmxvY2siPgogICAgICAgICAgICA8aDI+RGVzY3JpcHRpb248L2gyPgogICAgICAgICAgICA8cCBjbGFzcz0iZGV0YWlsLWRlc2NyaXB0aW9uIj4ke2VzYyhpdGVtLmRlc2NyaXB0aW9uIHx8ICJObyBkZXNjcmlwdGlvbiBwcm92aWRlZC4gQ29udGFjdCB0aGUgc2VsbGVyIGZvciBkZXRhaWxzLiIpLnJlcGxhY2UoL1xuL2csICI8YnI+Iil9PC9wPgogICAgICAgICAgPC9zZWN0aW9uPgogICAgICAgIDwvZGl2PgogICAgICAgIDxhc2lkZSBjbGFzcz0iZGV0YWlsLXJpZ2h0Ij4KICAgICAgICAgIDxkaXYgY2xhc3M9ImRldGFpbC1zdW1tYXJ5Ij4KICAgICAgICAgICAgJHtzb2xkID8gJzxkaXYgY2xhc3M9ImRldGFpbC1zb2xkLWJhbm5lciI+PHN0cm9uZz5Tb2xkPC9zdHJvbmc+PHNwYW4+VGhpcyBpdGVtIGlzIG5vIGxvbmdlciBhdmFpbGFibGUuIEJyb3dzZSBzaW1pbGFyIHN0b2NrIG9yIGFzayB1cyB0byBzb3VyY2Ugb25lLjwvc3Bhbj48L2Rpdj4nIDogIiJ9CiAgICAgICAgICAgIDxzcGFuIGNsYXNzPSJiYWRnZS1raWNrZXIgZGV0YWlsLWNvbmRpdGlvbiI+JHtzb2xkID8gIlNvbGQiIDogZXNjKGNvbmRpdGlvbil9PC9zcGFuPgogICAgICAgICAgICA8aDE+JHtlc2MoaXRlbS50aXRsZSl9PC9oMT4KICAgICAgICAgICAgPHAgY2xhc3M9ImRldGFpbC1wcmljZSR7c29sZCA/ICIgaXMtc29sZCIgOiAiIn0iPiR7ZXNjKGZvcm1hdFByaWNlKGl0ZW0ucHJpY2UsIGl0ZW0uY3VycmVuY3kgfHwgIlJzIikpfTwvcD4KICAgICAgICAgICAgPHAgY2xhc3M9ImRldGFpbC1sb2NhdGlvbiI+JHtpY29uKCJwaW4iLCAxNCl9PHNwYW4+JHtlc2MobG9jYXRpb24gfHwgInt7c2VydmljZUFyZWF9fSIpfTwvc3Bhbj48c3BhbiBjbGFzcz0iZG90LXNlcCI+wrc8L3NwYW4+PGEgaHJlZj0iJHtjYXRIcmVmfSI+JHtlc2MoaXRlbS5jYXRlZ29yeSl9PC9hPjwvcD4KICAgICAgICAgICAgJHtpdGVtLnNlbGxlcl9uYW1lID8gYDxwIGNsYXNzPSJkZXRhaWwtc2VsbGVyIj5MaXN0ZWQgYnkgPHN0cm9uZz4ke2VzYyhpdGVtLnNlbGxlcl9uYW1lKX08L3N0cm9uZz48L3A+YCA6ICIifQogICAgICAgICAgICA8ZGl2IGNsYXNzPSJkZXRhaWwtYWN0aW9ucyI+CiAgICAgICAgICAgICAgJHtzb2xkCiAgICAgICAgICAgICAgICA/IGA8YSBjbGFzcz0iYnRuIGJ0bi1wcmltYXJ5IiBocmVmPSIke2NhdEhyZWZ9Ij5Ccm93c2Ugc2ltaWxhciBzdG9jazwvYT5gCiAgICAgICAgICAgICAgICA6IGA8YSBjbGFzcz0iYnRuIGJ0bi1zdWNjZXNzIiBocmVmPSIke3dhSHJlZn0iIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIj4ke2ljb24oIndoYXRzYXBwIiwgMjApfSBXaGF0c0FwcCBzZWxsZXI8L2E+CiAgICAgICAgICAgICAgICAgICA8YSBjbGFzcz0iYnRuIGJ0bi1wcmltYXJ5IiBocmVmPSIke2NhbGxIcmVmfSI+JHtpY29uKCJwaG9uZSIsIDE4KX0gQ2FsbCBzZWxsZXI8L2E+YH0KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgIDxwIGNsYXNzPSJkZXRhaWwtbm90ZSI+JHtzb2xkCiAgICAgICAgICAgICAgPyAiVGhpcyBsaXN0aW5nIHdhcyBtYXJrZWQgc29sZCBhbmQgaXMga2VwdCBmb3IgcmVmZXJlbmNlLiBXZSBjYW4gaGVscCBmaW5kIGEgc2ltaWxhciBpdGVtLiIKICAgICAgICAgICAgICA6IGBJbnNwZWN0IGJlZm9yZSBwYXlpbmcuIEVsaWdpYmxlIHVzZWQgYXBwbGlhbmNlcyBzb2xkIGJ5IHVzIGluY2x1ZGUgYSA8YSBocmVmPSIvd2FycmFudHktcG9saWN5Ij4xNS1kYXkgY2hlY2tpbmcgd2FycmFudHk8L2E+LiBTZWxsZXIgY29udGFjdCBkZXRhaWxzIGFyZSBkaXNwbGF5ZWQgcHVibGljbHkgb24gdGhpcyBsaXN0aW5nLmB9PC9wPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8ZGl2IGNsYXNzPSJkZXRhaWwtbWV0YS1ib3giPgogICAgICAgICAgICA8ZGl2PjxzcGFuPkNvbmRpdGlvbjwvc3Bhbj48c3Ryb25nPiR7ZXNjKGNvbmRpdGlvbil9PC9zdHJvbmc+PC9kaXY+CiAgICAgICAgICAgIDxkaXY+PHNwYW4+Q2F0ZWdvcnk8L3NwYW4+PGEgaHJlZj0iJHtjYXRIcmVmfSI+JHtlc2MoaXRlbS5jYXRlZ29yeSl9PC9hPjwvZGl2PgogICAgICAgICAgICA8ZGl2PjxzcGFuPkFyZWE8L3NwYW4+PHN0cm9uZz4ke2VzYyhsb2NhdGlvbiB8fCAi4oCUIil9PC9zdHJvbmc+PC9kaXY+CiAgICAgICAgICAgICR7IXNvbGQgJiYgcGhvbmVEaWdpdHMgPyBgPGRpdj48c3Bhbj5QaG9uZTwvc3Bhbj48YSBocmVmPSIke2VzYyhjYWxsSHJlZil9Ij4ke2VzYyhpdGVtLnNlbGxlcl9waG9uZSl9PC9hPjwvZGl2PmAgOiAiIn0KICAgICAgICAgICAgPGRpdj48c3Bhbj5MaXN0ZWQ8L3NwYW4+PHN0cm9uZz4ke2VzYyhTdHJpbmcoaXRlbS5jcmVhdGVkX2F0IHx8ICIiKS5zbGljZSgwLCAxMCkgfHwgIlJlY2VudGx5Iil9PC9zdHJvbmc+PC9kaXY+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3M9ImRldGFpbC1oZWxwIj4KICAgICAgICAgICAgPHNwYW4gY2xhc3M9ImV5ZWJyb3ciPk5lZWQgaGVscD88L3NwYW4+CiAgICAgICAgICAgIDxwPk91ciB0ZWFtIGNhbiBoZWxwIGFycmFuZ2Ugdmlld2luZywgZGVsaXZlcnkgb3IgZmluZCBhIHNpbWlsYXIgaXRlbS48L3A+CiAgICAgICAgICAgIDxhIGNsYXNzPSJidG4gYnRuLW91dGxpbmUiIGRhdGEtc2l0ZS13YSBkYXRhLWhlbHAtd2EgZGF0YS13YS10ZXh0PSJBc3NhbGFtIG8gQWxhaWt1bSEgSSBoYXZlIGEgcXVlc3Rpb24gYWJvdXQgJnF1b3Q7JHtlc2MoaXRlbS50aXRsZSl9JnF1b3Q7LiIgaHJlZj0ie3t3YVVybH19IiB0YXJnZXQ9Il9ibGFuayIgcmVsPSJub29wZW5lciI+TWVzc2FnZSB7e3NpdGVOYW1lfX08L2E+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2FzaWRlPgogICAgICA8L2Rpdj4KICAgICAgJHtyZWxhdGVkLmxlbmd0aCA/IGA8c2VjdGlvbiBjbGFzcz0iZGV0YWlsLXJlbGF0ZWQiPjxkaXYgY2xhc3M9InNlY3Rpb24taGVhZCI+PGgyPk1vcmUgaW4gJHtlc2MoaXRlbS5jYXRlZ29yeSl9PC9oMj48YSBjbGFzcz0ic2VjdGlvbi1saW5rIiBocmVmPSIke2NhdEhyZWZ9Ij5TZWUgYWxsICR7aWNvbigiYXJyb3dSaWdodCIsIDE0KX08L2E+PC9kaXY+PGRpdiBjbGFzcz0iZ3JpZCI+JHtyZWxhdGVkLm1hcCgoaSkgPT4gbGlzdGluZ0NhcmQoaSwgeyBzaG93Q2F0ZWdvcnk6IGZhbHNlIH0pKS5qb2luKCIiKX08L2Rpdj48L3NlY3Rpb24+YCA6ICIifQogICAgPC9tYWluPjxkaXYgZGF0YS1jaHJvbWU9ImJvdHRvbSI+PC9kaXY+YDsKCiAgYXBwbHlTaXRlVG9Eb20ocm9vdCk7CiAgaW5pdExheW91dCgpOwogIGZpbGxTdGF0aWNJY29ucyhyb290KTsKCiAgLy8gQnVpbGQgdGhlIFdoYXRzQXBwIGxpbmsgd2l0aCBpdGVtLXNwZWNpZmljIHRleHQgYXQgY2xpY2sgdGltZSBzbyBpdCB3b3JrcwogIC8vIGV2ZW4gaWYgYWRtaW4gc2V0dGluZ3MgYXJyaXZlIGFmdGVyIHRoaXMgcGFnZSB3YXMgcmVuZGVyZWQuCiAgcm9vdC5xdWVyeVNlbGVjdG9yKCJbZGF0YS1oZWxwLXdhXSIpPy5hZGRFdmVudExpc3RlbmVyKCJjbGljayIsIChlKSA9PiB7CiAgICBjb25zdCBkaWdpdHMgPSBnZXRTaXRlU2V0dGluZ3MoKS53aGF0c2FwcERpZ2l0czsKICAgIGlmICghZGlnaXRzKSByZXR1cm47CiAgICBlLnByZXZlbnREZWZhdWx0KCk7CiAgICB3aW5kb3cub3BlbihgJHtXQV9CQVNFfSR7ZGlnaXRzfT90ZXh0PSR7ZW5jb2RlVVJJQ29tcG9uZW50KGUuY3VycmVudFRhcmdldC5kYXRhc2V0LndhVGV4dCB8fCAiIil9YCwgIl9ibGFuayIsICJub29wZW5lciIpOwogIH0pOwoKICByb290LnF1ZXJ5U2VsZWN0b3JBbGwoIi5kZXRhaWwtdGh1bWIiKS5mb3JFYWNoKChidG4pID0+IHsKICAgIGJ0bi5hZGRFdmVudExpc3RlbmVyKCJjbGljayIsICgpID0+IHsKICAgICAgY29uc3QgbWFpbkltZyA9IHJvb3QucXVlcnlTZWxlY3RvcigiI2RldGFpbC1tYWluLWltZyIpOwogICAgICBpZiAobWFpbkltZykgbWFpbkltZy5zcmMgPSBidG4uZGF0YXNldC5zcmM7CiAgICAgIHJvb3QucXVlcnlTZWxlY3RvckFsbCgiLmRldGFpbC10aHVtYiIpLmZvckVhY2goKGIpID0+IGIuY2xhc3NMaXN0LnRvZ2dsZSgiYWN0aXZlIiwgYiA9PT0gYnRuKSk7CiAgICB9KTsKICB9KTsKCiAgLy8gQ2Fub25pY2FsIHRpdGxlLCBkZXNjcmlwdGlvbiwgT3BlbiBHcmFwaCBhbmQgSlNPTi1MRCBhcmUgc2VydmVyLXJlbmRlcmVkCiAgLy8gd2l0aCBTSVRFX1VSTCBpbiBsaXN0aW5nU2VvSGVhZDsgZG8gbm90IG92ZXJ3cml0ZSBkb2N1bWVudC50aXRsZSBoZXJlLgp9Cg==
+// Listing detail page: gallery, condition, price, WhatsApp/call actions and related stock.
+import { initLayout } from "./layout.js";
+import { escapeHtml, fillStaticIcons, formatPrice, listingCard } from "./ui.js";
+import { icon } from "./icons.js";
+import { apiFetch } from "./api.js";
+import { getSiteSettings, applySiteToDom } from "./site.js";
+import { mainOf, categoryHref } from "./catalog.js";
+
+const WA_BASE = "https://wa.me/";
+
+function galleryHtml(item) {
+  const imgs = (item.images || [])
+    .map((i) => ({ url: i.url || i.thumb, thumb: i.thumb || i.url }))
+    .filter((i) => i.url);
+  if (!imgs.length) {
+    const main = mainOf(item.category);
+    return `<div class="detail-gallery"><div class="detail-main"><div class="media-placeholder" data-cat="${escapeHtml(main?.slug || "all")}">${icon("box", 48)}<span class="media-cat">${escapeHtml(item.title.slice(0, 36))}</span></div></div></div>`;
+  }
+  return `<div class="detail-gallery">
+    <div class="detail-main"><img id="detail-main-img" src="${escapeHtml(imgs[0].url)}" alt="${escapeHtml(item.title)}" loading="eager" decoding="async"></div>
+    ${imgs.length > 1 ? `<div class="detail-thumbs">${imgs.map((i, n) =>
+      `<button type="button" class="detail-thumb${n === 0 ? " active" : ""}" data-src="${escapeHtml(i.url)}" aria-label="Show photo ${n + 1}"><img src="${escapeHtml(i.thumb)}" alt="" loading="lazy" decoding="async"></button>`
+    ).join("")}</div>` : ""}
+  </div>`;
+}
+
+export async function renderProductPage(root, item) {
+  if (!item) {
+    root.innerHTML = `<div data-chrome="top"></div>
+      <main class="container page-content content-page">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">Listing not found</span></nav>
+        <header class="page-hero"><span class="eyebrow">404</span><h1>Listing not found</h1><p class="page-lead">This item may have been sold or removed. Browse current stock instead.</p>
+        <div class="sell-cta-row"><a class="btn btn-primary" href="/">Browse all stock</a><a class="btn btn-outline" href="/sell">Sell your item</a></div></header>
+      </main><div data-chrome="bottom"></div>`;
+    initLayout();
+    fillStaticIcons(root);
+    document.title = `Listing not found | ${getSiteSettings().siteName}`;
+    return;
+  }
+
+  const esc = escapeHtml;
+  const site = getSiteSettings();
+  const waDigits = String(item.whatsapp || item.seller_phone || "").replace(/\D/g, "");
+  const waNumber = /^92\d{9}$/.test(waDigits) ? waDigits : /^3\d{9}$/.test(waDigits) ? "92" + waDigits : "";
+  const waHref = waNumber
+    ? `${WA_BASE}${waNumber}?text=${encodeURIComponent(`Assalam o Alaikum! Is "${item.title}" still available?`)}`
+    : site.waUrl;
+  const phoneDigits = String(item.seller_phone || "").replace(/[^+\d]/g, "");
+  const callHref = phoneDigits ? `tel:${phoneDigits}` : site.telUrl;
+  const sold = item.status === "sold";
+  const location = [item.area, item.city].filter(Boolean).join(", ");
+  const main = mainOf(item.category);
+  const catHref = categoryHref(item.category);
+  const condition = ["New", "Like New", "Good Used", "For Parts / Repair"].includes(item.condition) ? item.condition : "Good Used";
+
+  let related = [];
+  try {
+    const res = await apiFetch(`/api/listings?category=${encodeURIComponent(item.category)}&size=7`);
+    related = (res.items || []).filter((i) => i.slug !== item.slug).slice(0, 6);
+  } catch {}
+
+  root.innerHTML = `<div data-chrome="top"></div>
+    <main class="container page-content detail-page">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span>
+        ${main ? `<a href="${catHref}">${esc(main.name)}</a><span aria-hidden="true">/</span>` : ""}
+        <a href="${catHref}">${esc(item.category)}</a><span aria-hidden="true">/</span>
+        <span aria-current="page">${esc(item.title)}</span>
+      </nav>
+      <div class="detail-layout">
+        <div class="detail-left">
+          ${galleryHtml(item)}
+          <section class="detail-block">
+            <h2>Description</h2>
+            <p class="detail-description">${esc(item.description || "No description provided. Contact the seller for details.").replace(/\n/g, "<br>")}</p>
+          </section>
+        </div>
+        <aside class="detail-right">
+          <div class="detail-summary">
+            ${sold ? '<div class="detail-sold-banner"><strong>Sold</strong><span>This item is no longer available. Browse similar stock or ask us to source one.</span></div>' : ""}
+            <span class="badge-kicker detail-condition">${sold ? "Sold" : esc(condition)}</span>
+            <h1>${esc(item.title)}</h1>
+            <p class="detail-price${sold ? " is-sold" : ""}">${esc(formatPrice(item.price, item.currency || "Rs"))}</p>
+            <p class="detail-location">${icon("pin", 14)}<span>${esc(location || "{{serviceArea}}")}</span><span class="dot-sep">·</span><a href="${catHref}">${esc(item.category)}</a></p>
+            ${item.seller_name ? `<p class="detail-seller">Listed by <strong>${esc(item.seller_name)}</strong></p>` : ""}
+            <div class="detail-actions">
+              ${sold
+                ? `<a class="btn btn-primary" href="${catHref}">Browse similar stock</a>`
+                : `<a class="btn btn-success" href="${waHref}" target="_blank" rel="noopener">${icon("whatsapp", 20)} WhatsApp seller</a>
+                   <a class="btn btn-primary" href="${callHref}">${icon("phone", 18)} Call seller</a>`}
+            </div>
+            <p class="detail-note">${sold
+              ? "This listing was marked sold and is kept for reference. We can help find a similar item."
+              : `Inspect before paying. Eligible used appliances sold by us include a <a href="/warranty-policy">15-day checking warranty</a>. Seller contact details are displayed publicly on this listing.`}</p>
+          </div>
+          <div class="detail-meta-box">
+            <div><span>Condition</span><strong>${esc(condition)}</strong></div>
+            <div><span>Category</span><a href="${catHref}">${esc(item.category)}</a></div>
+            <div><span>Area</span><strong>${esc(location || "—")}</strong></div>
+            ${!sold && phoneDigits ? `<div><span>Phone</span><a href="${esc(callHref)}">${esc(item.seller_phone)}</a></div>` : ""}
+            <div><span>Listed</span><strong>${esc(String(item.created_at || "").slice(0, 10) || "Recently")}</strong></div>
+          </div>
+          <div class="detail-help">
+            <span class="eyebrow">Need help?</span>
+            <p>Our team can help arrange viewing, delivery or find a similar item.</p>
+            <a class="btn btn-outline" data-site-wa data-help-wa data-wa-text="Assalam o Alaikum! I have a question about &quot;${esc(item.title)}&quot;." href="{{waUrl}}" target="_blank" rel="noopener">Message {{siteName}}</a>
+          </div>
+        </aside>
+      </div>
+      ${related.length ? `<section class="detail-related"><div class="section-head"><h2>More in ${esc(item.category)}</h2><a class="section-link" href="${catHref}">See all ${icon("arrowRight", 14)}</a></div><div class="grid">${related.map((i) => listingCard(i, { showCategory: false })).join("")}</div></section>` : ""}
+    </main><div data-chrome="bottom"></div>`;
+
+  applySiteToDom(root);
+  initLayout();
+  fillStaticIcons(root);
+
+  // Build the WhatsApp link with item-specific text at click time so it works
+  // even if admin settings arrive after this page was rendered.
+  root.querySelector("[data-help-wa]")?.addEventListener("click", (e) => {
+    const digits = getSiteSettings().whatsappDigits;
+    if (!digits) return;
+    e.preventDefault();
+    window.open(`${WA_BASE}${digits}?text=${encodeURIComponent(e.currentTarget.dataset.waText || "")}`, "_blank", "noopener");
+  });
+
+  root.querySelectorAll(".detail-thumb").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const mainImg = root.querySelector("#detail-main-img");
+      if (mainImg) mainImg.src = btn.dataset.src;
+      root.querySelectorAll(".detail-thumb").forEach((b) => b.classList.toggle("active", b === btn));
+    });
+  });
+
+  // Canonical title, description, Open Graph and JSON-LD are server-rendered
+  // with SITE_URL in listingSeoHead; do not overwrite document.title here.
+}

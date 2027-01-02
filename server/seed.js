@@ -1,1 +1,73 @@
-Ly8gQXV0by1zZWVkIGNhbm9uaWNhbCBjYXRlZ29yeSBoaWVyYXJjaHkgYW5kIChvbmNlKSBzYW1wbGUgbGl2ZSBsaXN0aW5ncy4KLy8gU2FtcGxlIGxpc3RpbmcgcGhvdG9zIGFyZSBzZXJ2ZWQgZnJvbSBzdGF0aWMgYXNzZXRzIHZpYSAvaW1nL2RlbW8vLi4uIHNvIG5vIFIyIHVwbG9hZCBpcyBuZWVkZWQuCmltcG9ydCB7IGVuc3VyZVNldHRpbmdzIH0gZnJvbSAiLi9zZXR0aW5ncy5qcyI7CmltcG9ydCB7IE1BSU5fQ0FURUdPUklFUywgU1VCQ0FURUdPUklFUywgZW5zdXJlQ2F0ZWdvcnlDb2x1bW4gfSBmcm9tICIuL2NhdGVnb3JpZXMuanMiOwoKY29uc3QgREVNT19MSVNUSU5HUyA9IFsKICBbImRlbW8taGFpZXItMS01LXRvbi1hYyIsICJIYWllciAxLjUgVG9uIEludmVydGVyIEFDIOKAlCBleGNlbGxlbnQgY29uZGl0aW9uIiwgODUwMDAsICJBaXIgQ29uZGl0aW9uZXJzIiwgIklzbGFtYWJhZCIsICJHLTEzLzQiLCAiR29vZCBVc2VkIiwgIlVzZWQgdHdvIHN1bW1lcnMsIHNlcnZpY2VkIGJlZm9yZSBsaXN0aW5nLCBmdWxsIGNvb2xpbmcgd2l0aCByZW1vdGUgYW5kIG91dGRvb3IgdW5pdC4iLCAiSGFzaG1hdCBLaGFuIiwgImNhdGVnb3JpZXMvYWlyLWNvbmRpdGlvbmVycy53ZWJwIl0sCiAgWyJkZW1vLWRhd2xhbmNlLWZyaWRnZSIsICJEYXdsYW5jZSAzMjBMIEdsYWNpZXIgUmVmcmlnZXJhdG9yIOKAlCBsaWtlIG5ldyIsIDYyMDAwLCAiUmVmcmlnZXJhdG9ycyAmIEZyZWV6ZXJzIiwgIlJhd2FscGluZGkiLCAiU2FkZGFyIiwgIkxpa2UgTmV3IiwgIkNsZWFuIGludGVyaW9yLCB3b3JraW5nIGZyZWV6ZXIgYW5kIHRoZXJtb3N0YXQsIHJlY2VudGx5IG1vdmVkIHNvIHNlbGxpbmcuIiwgIkF5ZXNoYSBNYWxpayIsICJjYXRlZ29yaWVzL3JlZnJpZ2VyYXRvcnMud2VicCJdLAogIFsiZGVtby1sZy1mcm9udC1sb2FkIiwgIkxHIDhrZyBGcm9udCBMb2FkIFdhc2hpbmcgTWFjaGluZSIsIDQ4MDAwLCAiV2FzaGluZyBNYWNoaW5lcyIsICJJc2xhbWFiYWQiLCAiRi0xMSIsICJHb29kIFVzZWQiLCAiRnVsbHkgd29ya2luZywgc3BpbiBjeWNsZSBxdWlldCwgaW5jbHVkZXMgb3JpZ2luYWwgaG9zZSBhbmQgbWFudWFsLiIsICJCaWxhbCBBaG1lZCIsICJjYXRlZ29yaWVzL3dhc2hpbmctbWFjaGluZXMud2VicCJdLAogIFsiZGVtby1raXRjaGVuLXJhbmdlIiwgIlBlYXJsIEdhcyBDb29raW5nIFJhbmdlIHdpdGggT3ZlbiIsIDkwMDAsICJLaXRjaGVuIEFwcGxpYW5jZXMiLCAiUmF3YWxwaW5kaSIsICJCYWhyaWEgVG93biIsICJHb29kIFVzZWQiLCAiRm91ciBidXJuZXJzIGFuZCBvdmVuIGluIHdvcmtpbmcgb3JkZXIsIG1pbm9yIGNvc21ldGljIG1hcmtzIG9uIHNpZGUuIiwgIlNhbmEgVGFyaXEiLCAiY2F0ZWdvcmllcy9raXRjaGVuLWFwcGxpYW5jZXMud2VicCJdLAogIFsiZGVtby1zYW1zdW5nLTU1LXR2IiwgIlNhbXN1bmcgNTUgaW5jaCA0SyBMRUQgU21hcnQgVFYiLCA3MjAwMCwgIkxFRCBUVnMgJiBFbnRlcnRhaW5tZW50IiwgIklzbGFtYWJhZCIsICJESEEgUGhhc2UgMiIsICJMaWtlIE5ldyIsICJXYWxsIG1vdW50IGluY2x1ZGVkLCByZW1vdGUgYW5kIG9yaWdpbmFsIHN0YW5kLCBubyBkZWFkIHBpeGVscy4iLCAiVXNtYW4gUmF6YSIsICJjYXRlZ29yaWVzL2xlZC10di53ZWJwIl0sCiAgWyJkZW1vLWxhcHRvcC1pNSIsICJIUCBQYXZpbGlvbiBpNSAxMXRoIEdlbiDCtyAxNkdCIFJBTSDCtyA1MTJHQiBTU0QiLCA5NTAwMCwgIkxhcHRvcHMgJiBDb21wdXRlcnMiLCAiSXNsYW1hYmFkIiwgIkctNiIsICJHb29kIFVzZWQiLCAiQmF0dGVyeSBoZWFsdGggZ29vZCwgY2xlYW4gc2NyZWVuLCBvcmlnaW5hbCBjaGFyZ2VyIGluY2x1ZGVkLiIsICJNYXJ5YW0gQmF0b29sIiwgImNhdGVnb3JpZXMvbGFwdG9wcy1jb21wdXRlcnMud2VicCJdLAogIFsiZGVtby1pcGhvbmUtMTIiLCAiaVBob25lIDEyIDEyOEdCIOKAlCBiYXR0ZXJ5IDg5JSIsIDEwNTAwMCwgIk1vYmlsZXMgJiBUYWJsZXRzIiwgIlJhd2FscGluZGkiLCAiQ2FudHQiLCAiR29vZCBVc2VkIiwgIlVubG9ja2VkLCBQVEEgYXBwcm92ZWQsIGluY2x1ZGVzIGNhc2UgYW5kIGNhYmxlLCBubyBzY3JhdGNoZXMgb24gZGlzcGxheS4iLCAiWmFpbiBBYmJhcyIsICJjYXRlZ29yaWVzL21vYmlsZXMtdGFibGV0cy53ZWJwIl0sCiAgWyJkZW1vLWdhbWluZy1jb25zb2xlIiwgIlBsYXlTdGF0aW9uIDUgU2xpbSB3aXRoIHR3byBjb250cm9sbGVycyIsIDExNTAwMCwgIkNhbWVyYXMsIEdhbWluZyAmIEdhZGdldHMiLCAiSXNsYW1hYmFkIiwgIkYtMTAiLCAiTGlrZSBOZXciLCAiQmFyZWx5IHVzZWQsIGJveCBhbmQgYm90aCBEdWFsU2Vuc2UgY29udHJvbGxlcnMgaW5jbHVkZWQuIiwgIkFsaSBIYXNzYW4iLCAiY2F0ZWdvcmllcy9jYW1lcmFzLWdhbWluZy53ZWJwIl0sCiAgWyJkZW1vLXNvZmEtc2V0IiwgIlRocmVlLXNlYXRlciBmYWJyaWMgc29mYSBzZXQgd2l0aCBjdXNoaW9ucyIsIDU1MDAwLCAiSG9tZSBGdXJuaXR1cmUiLCAiUmF3YWxwaW5kaSIsICJQV0QiLCAiR29vZCBVc2VkIiwgIlNvbGlkIGZyYW1lLCBmcmVzaCBjb3ZlcnMsIGNhbiBhcnJhbmdlIGRlbGl2ZXJ5IGFjcm9zcyB0aGUgc2VydmljZSBhcmVhLiIsICJSYXphIFNoYWgiLCAiY2F0ZWdvcmllcy9ob21lLWZ1cm5pdHVyZS53ZWJwIl0sCiAgWyJkZW1vLW9mZmljZS1kZXNrIiwgIkV4ZWN1dGl2ZSBvZmZpY2UgZGVzayB3aXRoIHNpZGUgY2FiaW5ldCIsIDMyMDAwLCAiT2ZmaWNlIEZ1cm5pdHVyZSIsICJJc2xhbWFiYWQiLCAiQmx1ZSBBcmVhIiwgIkdvb2QgVXNlZCIsICJTcGFjaW91cyB3b29kZW4gZGVzaywgc3R1cmR5IGRyYXdlcnMsIGlkZWFsIGZvciBob21lIG9mZmljZS4iLCAiTmFkaWEgRmFyb29xIiwgImNhdGVnb3JpZXMvb2ZmaWNlLWZ1cm5pdHVyZS53ZWJwIl0sCiAgWyJkZW1vLXVwcy0xMDAwdyIsICIxMDAwVyBVUFMgd2l0aCBmcmVzaCAxMlYgYmF0dGVyeSIsIDk1MDAsICJHZW5lcmF0b3JzLCBVUFMgJiBTb2xhciIsICJJc2xhbWFiYWQiLCAiQi0xNyIsICJOZXciLCAiQnJhbmQgbmV3IHVuaXQgd2l0aCBmcmVzaCAxMlYgYmF0dGVyeSwgc3VwcG9ydHMgZmFucywgbGlnaHRzIGFuZCByb3V0ZXIuIiwgIk1hbGlrIFNhZWVkIiwgImNhdGVnb3JpZXMvZ2VuZXJhdG9ycy11cHMtc29sYXIud2VicCJdLAogIFsiZGVtby10cmVhZG1pbGwiLCAiSG9tZSB0cmVhZG1pbGwg4oCUIGZvbGRhYmxlLCBnZW50bGUgdXNlIiwgOTAwMCwgIkd5bSAmIEZpdG5lc3MgRXF1aXBtZW50IiwgIlJhd2FscGluZGkiLCAiREhBIFJhd2FscGluZGkiLCAiR29vZCBVc2VkIiwgIk1vdG9yIHF1aWV0LCBiZWx0IGluIGdvb2QgY29uZGl0aW9uLCBmb2xkaW5nIHdoZWVscyB3b3JrLiIsICJIYW16YSBJcWJhbCIsICJjYXRlZ29yaWVzL2d5bS1maXRuZXNzLndlYnAiXSwKXTsKCmxldCBjYXRlZ29yaWVzUmVhZHkgPSBmYWxzZTsKbGV0IGRlbW9TZWVkQXR0ZW1wdGVkID0gZmFsc2U7CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZW5zdXJlU2VlZGVkKGVudiwgeyBzZWVkRGVtbyA9IGZhbHNlIH0gPSB7fSkgewogIGlmIChjYXRlZ29yaWVzUmVhZHkgJiYgKCFzZWVkRGVtbyB8fCBkZW1vU2VlZEF0dGVtcHRlZCkpIHJldHVybjsKICB0cnkgewogICAgYXdhaXQgZW5zdXJlU2V0dGluZ3MoZW52KTsKICAgIGF3YWl0IGVuc3VyZUNhdGVnb3J5Q29sdW1uKGVudik7CiAgICBjb25zdCBjYXRDb3VudCA9IGF3YWl0IGVudi5EQi5wcmVwYXJlKCJTRUxFQ1QgQ09VTlQoKikgQVMgbiBGUk9NIGNhdGVnb3JpZXMiKS5maXJzdCgpOwogICAgY29uc3QgZnJlc2hEYiA9ICFjYXRDb3VudD8ubjsKICAgIGlmIChmcmVzaERiKSB7CiAgICAgIGZvciAobGV0IGkgPSAwOyBpIDwgTUFJTl9DQVRFR09SSUVTLmxlbmd0aDsgaSsrKSB7CiAgICAgICAgY29uc3QgW25hbWUsIHNsdWddID0gTUFJTl9DQVRFR09SSUVTW2ldOwogICAgICAgIGF3YWl0IGVudi5EQi5wcmVwYXJlKCJJTlNFUlQgT1IgSUdOT1JFIElOVE8gY2F0ZWdvcmllcyAobmFtZSwgc2x1ZywgcGFyZW50X2lkLCBzb3J0X29yZGVyKSBWQUxVRVMgKD8sID8sIE5VTEwsID8pIikKICAgICAgICAgIC5iaW5kKG5hbWUsIHNsdWcsIGkgKyAxKS5ydW4oKTsKICAgICAgfQogICAgICBjb25zdCBpZHMgPSBPYmplY3QuZnJvbUVudHJpZXMoKGF3YWl0IGVudi5EQi5wcmVwYXJlKCJTRUxFQ1QgaWQsIHNsdWcgRlJPTSBjYXRlZ29yaWVzIikuYWxsKCkpLnJlc3VsdHMubWFwKChjKSA9PiBbYy5zbHVnLCBjLmlkXSkpOwogICAgICBmb3IgKGxldCBpID0gMDsgaSA8IFNVQkNBVEVHT1JJRVMubGVuZ3RoOyBpKyspIHsKICAgICAgICBjb25zdCBbbmFtZSwgc2x1ZywgcGFyZW50XSA9IFNVQkNBVEVHT1JJRVNbaV07CiAgICAgICAgYXdhaXQgZW52LkRCLnByZXBhcmUoIklOU0VSVCBPUiBJR05PUkUgSU5UTyBjYXRlZ29yaWVzIChuYW1lLCBzbHVnLCBwYXJlbnRfaWQsIHNvcnRfb3JkZXIpIFZBTFVFUyAoPywgPywgPywgPykiKQogICAgICAgICAgLmJpbmQobmFtZSwgc2x1ZywgaWRzW3BhcmVudF0gPz8gbnVsbCwgaSArIDEwKS5ydW4oKTsKICAgICAgfQogICAgICAvLyBBdHRhY2ggcGFyZW50cyB0byBjYXRlZ29yaWVzIHRoYXQgZXhpc3RlZCBiZWZvcmUgcGFyZW50X2lkIHdhcyBpbnRyb2R1Y2VkLgogICAgICBmb3IgKGNvbnN0IFtuYW1lLCBzbHVnLCBwYXJlbnRdIG9mIFNVQkNBVEVHT1JJRVMpIHsKICAgICAgICBhd2FpdCBlbnYuREIucHJlcGFyZSgiVVBEQVRFIGNhdGVnb3JpZXMgU0VUIHBhcmVudF9pZCA9IChTRUxFQ1QgaWQgRlJPTSBjYXRlZ29yaWVzIFdIRVJFIHNsdWcgPSA/KSBXSEVSRSBzbHVnID0gPyBBTkQgcGFyZW50X2lkIElTIE5VTEwiKQogICAgICAgICAgLmJpbmQocGFyZW50LCBzbHVnKS5ydW4oKTsKICAgICAgfQogICAgfQogICAgY2F0ZWdvcmllc1JlYWR5ID0gdHJ1ZTsKCiAgICBpZiAoIXNlZWREZW1vIHx8IGRlbW9TZWVkQXR0ZW1wdGVkKSByZXR1cm47CiAgICBkZW1vU2VlZEF0dGVtcHRlZCA9IHRydWU7CiAgICBpZiAoIWZyZXNoRGIgfHwgZW52LlNFRURfREVNTyA9PT0gImZhbHNlIikgcmV0dXJuOwogICAgY29uc3QgbGlzdGluZ0NvdW50ID0gYXdhaXQgZW52LkRCLnByZXBhcmUoIlNFTEVDVCBDT1VOVCgqKSBBUyBuIEZST00gbGlzdGluZ3MiKS5maXJzdCgpOwogICAgaWYgKGxpc3RpbmdDb3VudD8ubikgcmV0dXJuOwogICAgZm9yIChjb25zdCBbc2x1ZywgdGl0bGUsIHByaWNlLCBjYXRlZ29yeSwgY2l0eSwgYXJlYSwgY29uZGl0aW9uLCBkZXNjcmlwdGlvbiwgc2VsbGVyLCBwaG90b10gb2YgREVNT19MSVNUSU5HUykgewogICAgICBjb25zdCBpbmZvID0gYXdhaXQgZW52LkRCLnByZXBhcmUoCiAgICAgICAgYElOU0VSVCBPUiBJR05PUkUgSU5UTyBsaXN0aW5ncyAoc2x1ZywgdGl0bGUsIHByaWNlLCBjYXRlZ29yeSwgY2l0eSwgYXJlYSwgY29uZGl0aW9uLCBkZXNjcmlwdGlvbiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBzZWxsZXJfbmFtZSwgc3RhdHVzLCBmZWF0dXJlZCkKICAgICAgICAgVkFMVUVTICg/LCA/LCA/LCA/LCA/LCA/LCA/LCA/LCA/LCAnbGl2ZScsIDApYAogICAgICApLmJpbmQoc2x1ZywgdGl0bGUsIHByaWNlLCBjYXRlZ29yeSwgY2l0eSwgYXJlYSwgY29uZGl0aW9uLCBkZXNjcmlwdGlvbiwgc2VsbGVyKS5ydW4oKTsKICAgICAgY29uc3QgaWQgPSBpbmZvLm1ldGE/Lmxhc3Rfcm93X2lkOwogICAgICBpZiAoIWlkKSBjb250aW51ZTsKICAgICAgY29uc3Qga2V5ID0gYGRlbW8vJHtwaG90b31gOwogICAgICBhd2FpdCBlbnYuREIucHJlcGFyZSgiSU5TRVJUIElOVE8gaW1hZ2VzIChsaXN0aW5nX2lkLCByMl9rZXksIHRodW1iX2tleSwgcG9zaXRpb24pIFZBTFVFUyAoPywgPywgPywgMCkiKQogICAgICAgIC5iaW5kKGlkLCBrZXksIGtleSkucnVuKCk7CiAgICB9CiAgfSBjYXRjaCAoZXJyKSB7CiAgICBjYXRlZ29yaWVzUmVhZHkgPSBmYWxzZTsKICAgIGRlbW9TZWVkQXR0ZW1wdGVkID0gZmFsc2U7CiAgICBjb25zb2xlLmVycm9yKCJTZWVkIGZhaWxlZDoiLCBlcnIpOwogIH0KfQo=
+// Auto-seed canonical category hierarchy and (once) sample live listings.
+// Sample listing photos are served from static assets via /img/demo/... so no R2 upload is needed.
+import { ensureSettings } from "./settings.js";
+import { MAIN_CATEGORIES, SUBCATEGORIES, ensureCategoryColumn } from "./categories.js";
+
+const DEMO_LISTINGS = [
+  ["demo-haier-1-5-ton-ac", "Haier 1.5 Ton Inverter AC — excellent condition", 85000, "Air Conditioners", "Islamabad", "G-13/4", "Good Used", "Used two summers, serviced before listing, full cooling with remote and outdoor unit.", "Hashmat Khan", "categories/air-conditioners.webp"],
+  ["demo-dawlance-fridge", "Dawlance 320L Glacier Refrigerator — like new", 62000, "Refrigerators & Freezers", "Rawalpindi", "Saddar", "Like New", "Clean interior, working freezer and thermostat, recently moved so selling.", "Ayesha Malik", "categories/refrigerators.webp"],
+  ["demo-lg-front-load", "LG 8kg Front Load Washing Machine", 48000, "Washing Machines", "Islamabad", "F-11", "Good Used", "Fully working, spin cycle quiet, includes original hose and manual.", "Bilal Ahmed", "categories/washing-machines.webp"],
+  ["demo-kitchen-range", "Pearl Gas Cooking Range with Oven", 9000, "Kitchen Appliances", "Rawalpindi", "Bahria Town", "Good Used", "Four burners and oven in working order, minor cosmetic marks on side.", "Sana Tariq", "categories/kitchen-appliances.webp"],
+  ["demo-samsung-55-tv", "Samsung 55 inch 4K LED Smart TV", 72000, "LED TVs & Entertainment", "Islamabad", "DHA Phase 2", "Like New", "Wall mount included, remote and original stand, no dead pixels.", "Usman Raza", "categories/led-tv.webp"],
+  ["demo-laptop-i5", "HP Pavilion i5 11th Gen · 16GB RAM · 512GB SSD", 95000, "Laptops & Computers", "Islamabad", "G-6", "Good Used", "Battery health good, clean screen, original charger included.", "Maryam Batool", "categories/laptops-computers.webp"],
+  ["demo-iphone-12", "iPhone 12 128GB — battery 89%", 105000, "Mobiles & Tablets", "Rawalpindi", "Cantt", "Good Used", "Unlocked, PTA approved, includes case and cable, no scratches on display.", "Zain Abbas", "categories/mobiles-tablets.webp"],
+  ["demo-gaming-console", "PlayStation 5 Slim with two controllers", 115000, "Cameras, Gaming & Gadgets", "Islamabad", "F-10", "Like New", "Barely used, box and both DualSense controllers included.", "Ali Hassan", "categories/cameras-gaming.webp"],
+  ["demo-sofa-set", "Three-seater fabric sofa set with cushions", 55000, "Home Furniture", "Rawalpindi", "PWD", "Good Used", "Solid frame, fresh covers, can arrange delivery across the service area.", "Raza Shah", "categories/home-furniture.webp"],
+  ["demo-office-desk", "Executive office desk with side cabinet", 32000, "Office Furniture", "Islamabad", "Blue Area", "Good Used", "Spacious wooden desk, sturdy drawers, ideal for home office.", "Nadia Farooq", "categories/office-furniture.webp"],
+  ["demo-ups-1000w", "1000W UPS with fresh 12V battery", 9500, "Generators, UPS & Solar", "Islamabad", "B-17", "New", "Brand new unit with fresh 12V battery, supports fans, lights and router.", "Malik Saeed", "categories/generators-ups-solar.webp"],
+  ["demo-treadmill", "Home treadmill — foldable, gentle use", 9000, "Gym & Fitness Equipment", "Rawalpindi", "DHA Rawalpindi", "Good Used", "Motor quiet, belt in good condition, folding wheels work.", "Hamza Iqbal", "categories/gym-fitness.webp"],
+];
+
+let categoriesReady = false;
+let demoSeedAttempted = false;
+
+export async function ensureSeeded(env, { seedDemo = false } = {}) {
+  if (categoriesReady && (!seedDemo || demoSeedAttempted)) return;
+  try {
+    await ensureSettings(env);
+    await ensureCategoryColumn(env);
+    const catCount = await env.DB.prepare("SELECT COUNT(*) AS n FROM categories").first();
+    const freshDb = !catCount?.n;
+    if (freshDb) {
+      for (let i = 0; i < MAIN_CATEGORIES.length; i++) {
+        const [name, slug] = MAIN_CATEGORIES[i];
+        await env.DB.prepare("INSERT OR IGNORE INTO categories (name, slug, parent_id, sort_order) VALUES (?, ?, NULL, ?)")
+          .bind(name, slug, i + 1).run();
+      }
+      const ids = Object.fromEntries((await env.DB.prepare("SELECT id, slug FROM categories").all()).results.map((c) => [c.slug, c.id]));
+      for (let i = 0; i < SUBCATEGORIES.length; i++) {
+        const [name, slug, parent] = SUBCATEGORIES[i];
+        await env.DB.prepare("INSERT OR IGNORE INTO categories (name, slug, parent_id, sort_order) VALUES (?, ?, ?, ?)")
+          .bind(name, slug, ids[parent] ?? null, i + 10).run();
+      }
+      // Attach parents to categories that existed before parent_id was introduced.
+      for (const [name, slug, parent] of SUBCATEGORIES) {
+        await env.DB.prepare("UPDATE categories SET parent_id = (SELECT id FROM categories WHERE slug = ?) WHERE slug = ? AND parent_id IS NULL")
+          .bind(parent, slug).run();
+      }
+    }
+    categoriesReady = true;
+
+    if (!seedDemo || demoSeedAttempted) return;
+    demoSeedAttempted = true;
+    if (!freshDb || env.SEED_DEMO === "false") return;
+    const listingCount = await env.DB.prepare("SELECT COUNT(*) AS n FROM listings").first();
+    if (listingCount?.n) return;
+    for (const [slug, title, price, category, city, area, condition, description, seller, photo] of DEMO_LISTINGS) {
+      const info = await env.DB.prepare(
+        `INSERT OR IGNORE INTO listings (slug, title, price, category, city, area, condition, description,
+                                         seller_name, status, featured)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'live', 0)`
+      ).bind(slug, title, price, category, city, area, condition, description, seller).run();
+      const id = info.meta?.last_row_id;
+      if (!id) continue;
+      const key = `demo/${photo}`;
+      await env.DB.prepare("INSERT INTO images (listing_id, r2_key, thumb_key, position) VALUES (?, ?, ?, 0)")
+        .bind(id, key, key).run();
+    }
+  } catch (err) {
+    categoriesReady = false;
+    demoSeedAttempted = false;
+    console.error("Seed failed:", err);
+  }
+}

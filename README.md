@@ -1,1 +1,73 @@
-IyBTUFIgSVNCIOKAlCBCdXkgJiBTZWxsIFVzZWQgR29vZHMKCkNsb3VkZmxhcmUgV29ya2VyIHdpdGggc3RhdGljIGFzc2V0cywgRDEgKGNhdGVnb3JpZXMsIGxpc3RpbmdzLCBpbWFnZXMsIHJhdGUgbGltaXRzLCBhZG1pbiBzZXR0aW5ncyksIGFuZCBSMiAobGlzdGluZyBwaG90b3MpLiBTaXRlIG5hbWUsIHRhZ2xpbmUsIGNvbnRhY3QgZGV0YWlscywgd29ya2luZyBob3VycywgdGlja2VyIGxpbmVzIGFuZCBwYWdlIFNFTyBhcmUgZWRpdGVkIGluIGAvYWRtaW5gIGFuZCBzdG9yZWQgaW4gRDE7IHRlbXBsYXRlcyB1c2UgYHt7Li4ufX1gIHBsYWNlaG9sZGVycyByYXRoZXIgdGhhbiBoYXJkY29kZWQgYnJhbmRpbmcuCgojIyBCdWlsZCAmIGRlcGxveQoKYGBgYmFzaApucG0gaW5zdGFsbApucG0gcnVuIGJ1aWxkCm5weCB3cmFuZ2xlciBkZXBsb3kKYGBgCgpgbnBtIHJ1biBidWlsZGAgY29waWVzIGBwdWJsaWMvYCBpbnRvIGBkaXN0L2AgYW5kIGJ1bmRsZXMgYHNlcnZlci9yb3V0ZXIuanNgIGludG8gYGRpc3QvX3dvcmtlci5qc2Agd2l0aCBlc2J1aWxkLiBgd3JhbmdsZXIudG9tbGAgc2V0cyBgbWFpbiA9ICJkaXN0L193b3JrZXIuanMiYCwgYFthc3NldHNdIGRpcmVjdG9yeSA9ICIuL2Rpc3QiIGJpbmRpbmcgPSAiQVNTRVRTIiBydW5fd29ya2VyX2ZpcnN0ID0gdHJ1ZWAsIGBEQmAgKEQxKSwgYW5kIGBCVUNLRVRgIChSMikuCgpQdXNoZXMgdG8gYG1haW5gIHRyaWdnZXIgdGhlIFdvcmtlcnMgQnVpbGQgcHJvamVjdCAoQnVpbGQgY29tbWFuZCBgbnBtIHJ1biBidWlsZGAsIERlcGxveSBjb21tYW5kIGBucHggd3JhbmdsZXIgZGVwbG95YCkuCgojIyBSZXF1aXJlZCBEMSBzY2hlbWEKCkFwcGx5IGBEMS1TUUwudHh0YCB0byB0aGUgYHNwci1pc2JgIEQxIGRhdGFiYXNlOgoKYGBgYmFzaApucHggd3JhbmdsZXIgZDEgZXhlY3V0ZSBzcHItaXNiIC0tcmVtb3RlIC0tZmlsZT1EMS1TUUwudHh0CmBgYAoKQ2F0ZWdvcmllcyBhbmQgMTIgc2FtcGxlIGxpc3RpbmdzIGFyZSBhdXRvLXNlZWRlZCBmcm9tIGBzZXJ2ZXIvc2VlZC5qc2Agd2hlbiB0aGUgYGNhdGVnb3JpZXNgIG9yIGBsaXN0aW5nc2AgdGFibGVzIGFyZSBlbXB0eS4gQ2F0ZWdvcmllcyBhcmUgYSB0d28tbGV2ZWwgaGllcmFyY2h5OiA1IG1haW4gY2F0ZWdvcmllcyB3aXRoIHRoZWlyIHN1YmNhdGVnb3JpZXMgbGlua2VkIHZpYSBgY2F0ZWdvcmllcy5wYXJlbnRfaWRgIChzZWUgYEQxLVNRTC50eHRgIGZvciB0aGUgY29sdW1uIGFuZCBgRDEtY2F0ZWdvcmllcy5zcWxgIGZvciBtYW51YWwgc2VlZGluZykuIFRoZSBjYW5vbmljYWwgY2F0ZWdvcnkgdGF4b25vbXkgbGl2ZXMgaW4gYHNlcnZlci9jYXRlZ29yaWVzLmpzYCBhbmQgaXMgaW5qZWN0ZWQgaW50byBldmVyeSBIVE1MIHBhZ2UgYXMgYCNjYXRhbG9nLWRhdGFgIGZvciB0aGUgY2xpZW50IChgcHVibGljL2Fzc2V0cy9qcy9jYXRhbG9nLmpzYCkuIFRoZSBmcm9udHBhZ2Ugc2hvd3MgbWFpbiBjYXRlZ29yaWVzIG9ubHk7IHN1YmNhdGVnb3JpZXMgYXBwZWFyIG5lc3RlZCB1bmRlciB0aGVpciBwYXJlbnQgaW4gbWVudXMgYW5kIGFzIGZpbHRlciBjaGlwcyBvbiBlYWNoIG1haW4gY2F0ZWdvcnkgcGFnZS4gU2FtcGxlIGxpc3RpbmcgcGhvdG9zIGFyZSBzZXJ2ZWQgZnJvbSBzdGF0aWMgYXNzZXRzIHZpYSBgL2ltZy9kZW1vLypgLgoKQ292ZXJhZ2UgY2l0aWVzL2FyZWFzIGFyZSBtYW5hZ2VkIGluIGAvYWRtaW5gIHVuZGVyICoqTWFuYWdlIFNlcnZpY2UgQXJlYXMqKiBhbmQgc3RvcmVkIGluIEQxIChgc2V0dGluZ3NgIGtleSBgYXJlYXNgKS4gVGhleSBhcmUgaW5qZWN0ZWQgaW50byBldmVyeSBIVE1MIHBhZ2UgYXMgYCNhcmVhcy1kYXRhYCBhbmQgZHJpdmUgdGhlIGNvdmVyYWdlIG1lbnVzLCBgL2xvY2F0aW9uc2AsIGAvbG9jYXRpb25zLzxzbHVnPmAgYW5kIHRoZSBzZWxsIGZvcm0ncyBjaXR5IHNlbGVjdG9yLiBgcHVibGljL2Fzc2V0cy9qcy9hcmVhcy5qc2AgaG9sZHMgdGhlIHR3byBkZWZhdWx0IGNpdGllcyB1c2VkIGJlZm9yZSBhbiBhZG1pbiBzYXZlcyBhbnkgYXJlYXMuCgojIyBTZWNyZXRzIChzZXQgaW4gQ2xvdWRmbGFyZSBkYXNoYm9hcmQg4oaSIFdvcmtlcnMg4oaSIHNwci1pc2Ig4oaSIFNldHRpbmdzIOKGkiBWYXJpYWJsZXMgYW5kIFNlY3JldHMpCgp8IE5hbWUgfCBQdXJwb3NlIHwKfCAtLS0gfCAtLS0gfAp8IGBBRE1JTl9QQVNTV09SRGAgfCBFbmFibGVzIHBhc3N3b3JkIGxvZ2luIGF0IGAvYWRtaW5gIGFuZCBgL2FwaS9hZG1pbi9sb2dpbmAuICoqU2V0IHRoaXMgdG8gdXNlIHRoZSBtb2RlcmF0aW9uIHF1ZXVlLioqIHwKfCBgQURNSU5fU0VTU0lPTl9TRUNSRVRgIHwgT3B0aW9uYWwgSE1BQyBrZXkgZm9yIGFkbWluIHNlc3Npb24gY29va2llczsgZGVmYXVsdHMgdG8gYEFETUlOX1BBU1NXT1JEYC4gQ2hhbmdpbmcgaXQgc2lnbnMgb3V0IGFsbCBhZG1pbnMuIHwKfCBgQ0ZfQUNDRVNTX0FVRGAgfCBPcHRpb25hbCBDbG91ZGZsYXJlIEFjY2VzcyBhcHBsaWNhdGlvbiBBVUQgZm9yIGAvYWRtaW4qYCBhbmQgYC9hcGkvYWRtaW4vKmAuIElmIHVzaW5nIEFjY2VzcywgYXBwbHkgdGhlIEFjY2VzcyBwb2xpY3kgdG8gYm90aCBwYXRocy4gfAp8IGBUVVJOU1RJTEVfU0lURV9LRVlgIHwgT3B0aW9uYWwgVHVybnN0aWxlIHdpZGdldCBrZXkgaW5qZWN0ZWQgaW50byBgL3NlbGxgLiB8CnwgYFRVUk5TVElMRV9TRUNSRVRgIHwgVHVybnN0aWxlIHNlcnZlciBzZWNyZXQuICoqTXVzdCBiZSBzZXQgdG9nZXRoZXIgd2l0aCBgVFVSTlNUSUxFX1NJVEVfS0VZYCoqIOKAlCBzZXR0aW5nIG9ubHkgdGhlIHNlY3JldCBibG9ja3MgYWxsIHN1Ym1pc3Npb25zLiB8CgpPcHRpb25hbCB2YXJpYWJsZSBgU0lURV9VUkxgIHNldHMgdGhlIGNhbm9uaWNhbCBvcmlnaW4gZm9yIHNpdGVtYXAgYW5kIE9wZW4gR3JhcGggVVJMczsgd2hlbiBvbWl0dGVkLCB0aGUgaW5jb21pbmcgcmVxdWVzdCBvcmlnaW4gaXMgdXNlZCAod29ya3Mgb24gYm90aCBgd29ya2Vycy5kZXZgIGFuZCBjdXN0b20gZG9tYWlucykuCgojIyBBZG1pbiBmbG93CgoxLiBTZXQgYEFETUlOX1BBU1NXT1JEYCAob3IgZW5hYmxlIENsb3VkZmxhcmUgQWNjZXNzIG9uIGAvYWRtaW4qYCArIGAvYXBpL2FkbWluLypgIGFuZCBzZXQgYENGX0FDQ0VTU19BVURgKS4KMi4gVmlzaXQgYC9hZG1pbmAuIFdpdGhvdXQgY3JlZGVudGlhbHMsIHRoZSBXb3JrZXIgc2VydmVzIGEgc2lnbi1pbiBwYWdlIGFuZCBgL2FwaS9hZG1pbi8qYCByZXR1cm5zIGA0MDFgIChvciBgNTAzYCBpZiBuZWl0aGVyIGF1dGggbWV0aG9kIGlzIGNvbmZpZ3VyZWQpLgozLiBTaWduIGluIHRvIHJlY2VpdmUgYW4gSHR0cE9ubHksIFNlY3VyZSwgU2FtZVNpdGU9TGF4IEhNQUMtc2lnbmVkIHNlc3Npb24gY29va2llICg3IGRheXMpLgo0LiBUaGUgbW9kZXJhdGlvbiBxdWV1ZSBoYXMgUGVuZGluZy9MaXZlL1NvbGQvUmVqZWN0ZWQvQWxsIHRhYnMgd2l0aCBjb3VudHMsIHRodW1ibmFpbHMsIHNlbGxlciBuYW1lIGFuZCBwaG9uZS9XaGF0c0FwcCBsaW5rcywgYSBEZXRhaWxzIG1vZGFsIChhbGwgcGhvdG9zLCBmdWxsIGRlc2NyaXB0aW9uLCBzZWxsZXIgY2FsbC9XaGF0c0FwcCksIHNlYXJjaCAodGl0bGUsIHNlbGxlciwgcGhvbmUsIGNhdGVnb3J5LCBvciBgI2lkYCksIGFuZCBwYWdpbmF0aW9uICg1MCByb3dzIHBlciBwYWdlKS4KNS4gQWN0aW9uczogKipBcHByb3ZlKiogKGBsaXZlYCksICoqRmVhdHVyZSAvIFVuZmVhdHVyZSoqLCAqKlNvbGQqKiwgKipSZWplY3QqKiwgYW5kICoqRGVsZXRlKiogKGFsc28gcmVtb3ZlcyB0aGUgbGlzdGluZydzIFIyIGltYWdlcykuIEFwcHJvdmluZyBwdWJsaXNoZXMgdGhlIGl0ZW0gaW4gYC9hcGkvbGlzdGluZ3NgLCB0aGUgZnJvbnRwYWdlLCBhbmQgdGhlIHNpdGVtYXAuCgpgTWFuYWdlIFNpdGUgTmFtZSwgVGFnbGluZSAmIENvbnRhY3QgZXRjLmAsIGBNYW5hZ2UgRnJvbnRwYWdlYCwgYW5kIGBNYW5hZ2UgU2VydmljZSBBcmVhc2AgZWRpdCB0aGUgc2l0ZSBpZGVudGl0eSwgbWFpbi1jYXRlZ29yeSBmcm9udHBhZ2UgdmlzaWJpbGl0eS9pdGVtIGNvdW50cywgYW5kIGNvdmVyYWdlIGNpdGllcy9ibG9ja3M7IGBVcGRhdGUgUGFnZXNgIGVkaXRzIFNFTyBtZXRhZGF0YSBhbmQgZm9vdGVyIGxpbmtzLgoKYC9hZG1pbmAgYW5kIGAvYWRtaW4uaHRtbGAgYXJlIGdhdGVkIGluIHRoZSBXb3JrZXIgaXRzZWxmLCBzbyB0aGUgc3RhdGljIGFkbWluIGFzc2V0IGNhbm5vdCBiZSBvcGVuZWQgZGlyZWN0bHkuIFdpdGggQ2xvdWRmbGFyZSBBY2Nlc3MsIGFwcGx5IHRoZSBBY2Nlc3MgcG9saWN5IHRvICoqYm90aCoqIGAvYWRtaW4qYCBhbmQgYC9hcGkvYWRtaW4vKmA7IHRoZSBXb3JrZXIgYWxzbyB2ZXJpZmllcyB0aGUgYENmLUFjY2Vzcy1Kd3QtQXNzZXJ0aW9uYCBzaWduYXR1cmUgYWdhaW5zdCBDbG91ZGZsYXJlJ3MgYC9jZG4tY2dpL2FjY2Vzcy9jZXJ0c2AgSldLUywgaXRzIGBhdWRgLCBgaXNzYCBhbmQgYGV4cGAuCgojIyBSb3V0ZXMKCi0gYC9gIOKAlCBjYW5vbmljYWwgaG9tZSBhbmQgc3RvY2sgYnJvd3NlIChgL2J1eWAsIGAvYnV5L2AsIGAvaW5kZXguaHRtbGAgMzAxIGhlcmU7IHRyYWlsaW5nIHNsYXNoZXMgYXJlIG5vcm1hbGl6ZWQpCi0gYC9idXkvPGNhdGVnb3J5LXNsdWc+YCDigJQgbWFpbiBvciBzdWJjYXRlZ29yeSBzdG9jayBwYWdlCi0gYC9wcmljZXNgLCBgL3ByaWNlcy88Y2F0ZWdvcnktc2x1Zz5gLCBgL2xvY2F0aW9uc2AsIGAvbG9jYXRpb25zLzxjaXR5LXNsdWc+YCwgYC9hYm91dGAsIGAvZmFxYCwgYC9jb250YWN0YCwgYC9yZXF1ZXN0YCwgZXRjLiDigJQgY29udGVudCBwYWdlcwotIGAvc2VsbGAg4oCUIDMtc3RlcCBsaXN0aW5nIGZvcm0gKHBob3RvcyDihpIgZGV0YWlscyDihpIgc2VsbGVyKTsgYC9zZWxsLzxjYXRlZ29yeS1zbHVnPmAg4oCUIGNhdGVnb3J5LXNwZWNpZmljIHNlbGxpbmcgZ3VpZGVzCi0gYC9saXN0aW5nLzxzbHVnPmAg4oCUIHNlcnZlci1yZW5kZXJlZCBTRU8gbWV0YWRhdGEgKyBjbGllbnQgZGV0YWlsIHBhZ2UgKHNvbGQgbGlzdGluZ3MgcmVtYWluIHZpZXdhYmxlIHdpdGggYSBzb2xkIHN0YXRlIGFuZCBgT3V0T2ZTdG9ja2Agc2NoZW1hLm9yZyBtYXJrdXApCi0gYC9hcGkvaGVhbHRoYCwgYC9hcGkvY2F0ZWdvcmllc2AsIGAvYXBpL2xpc3RpbmdzYCwgYC9hcGkvbGlzdGluZ3MvPHNsdWc+YAotIGAvYXBpL2FyZWFzYCDigJQgYWRtaW4tbWFuYWdlZCBjb3ZlcmFnZSBhcmVhcwotIGAvYXBpL2FkbWluL2xvZ2luYCwgYC9hcGkvYWRtaW4vbG9nb3V0YCwgYC9hcGkvYWRtaW4vc2Vzc2lvbmAsIGAvYXBpL2FkbWluL2xpc3RpbmdzYCwgYC9hcGkvYWRtaW4vbGlzdGluZ3MvPGlkPmAKLSBgL2FwaS9hZG1pbi9hcmVhc2Ag4oCUIEdFVC9QVVQgY292ZXJhZ2UgYXJlYXMKLSBgL2ltZy88cjIta2V5PmAg4oCUIGxpc3RpbmcgaW1hZ2VzIHNlcnZlZCBmcm9tIFIyCi0gYC9yb2JvdHMudHh0YCwgYC9zaXRlbWFwLnhtbGAsIGAvbGxtcy50eHRgLCBgL2xsbXMtZnVsbC50eHRgCgojIyBMb2NhbCBkZXZlbG9wbWVudAoKYGBgYmFzaApucHggd3JhbmdsZXIgZDEgZXhlY3V0ZSBzcHItaXNiIC0tbG9jYWwgLS1maWxlPUQxLVNRTC50eHQKJGVudjpBRE1JTl9QQVNTV09SRCA9ICJsb2NhbC1kZXYtcGFzc3dvcmQiCm5weCB3cmFuZ2xlciBkZXYgLS1sb2NhbApgYGAK
+# SPR ISB — Buy & Sell Used Goods
+
+Cloudflare Worker with static assets, D1 (categories, listings, images, rate limits, admin settings), and R2 (listing photos). Site name, tagline, contact details, working hours, ticker lines and page SEO are edited in `/admin` and stored in D1; templates use `{{...}}` placeholders rather than hardcoded branding.
+
+## Build & deploy
+
+```bash
+npm install
+npm run build
+npx wrangler deploy
+```
+
+`npm run build` copies `public/` into `dist/` and bundles `server/router.js` into `dist/_worker.js` with esbuild. `wrangler.toml` sets `main = "dist/_worker.js"`, `[assets] directory = "./dist" binding = "ASSETS" run_worker_first = true`, `DB` (D1), and `BUCKET` (R2).
+
+Pushes to `main` trigger the Workers Build project (Build command `npm run build`, Deploy command `npx wrangler deploy`).
+
+## Required D1 schema
+
+Apply `D1-SQL.txt` to the `spr-isb` D1 database:
+
+```bash
+npx wrangler d1 execute spr-isb --remote --file=D1-SQL.txt
+```
+
+Categories and 12 sample listings are auto-seeded from `server/seed.js` when the `categories` or `listings` tables are empty. Categories are a two-level hierarchy: 5 main categories with their subcategories linked via `categories.parent_id` (see `D1-SQL.txt` for the column and `D1-categories.sql` for manual seeding). The canonical category taxonomy lives in `server/categories.js` and is injected into every HTML page as `#catalog-data` for the client (`public/assets/js/catalog.js`). The frontpage shows main categories only; subcategories appear nested under their parent in menus and as filter chips on each main category page. Sample listing photos are served from static assets via `/img/demo/*`.
+
+Coverage cities/areas are managed in `/admin` under **Manage Service Areas** and stored in D1 (`settings` key `areas`). They are injected into every HTML page as `#areas-data` and drive the coverage menus, `/locations`, `/locations/<slug>` and the sell form's city selector. `public/assets/js/areas.js` holds the two default cities used before an admin saves any areas.
+
+## Secrets (set in Cloudflare dashboard → Workers → spr-isb → Settings → Variables and Secrets)
+
+| Name | Purpose |
+| --- | --- |
+| `ADMIN_PASSWORD` | Enables password login at `/admin` and `/api/admin/login`. **Set this to use the moderation queue.** |
+| `ADMIN_SESSION_SECRET` | Optional HMAC key for admin session cookies; defaults to `ADMIN_PASSWORD`. Changing it signs out all admins. |
+| `CF_ACCESS_AUD` | Optional Cloudflare Access application AUD for `/admin*` and `/api/admin/*`. If using Access, apply the Access policy to both paths. |
+| `TURNSTILE_SITE_KEY` | Optional Turnstile widget key injected into `/sell`. |
+| `TURNSTILE_SECRET` | Turnstile server secret. **Must be set together with `TURNSTILE_SITE_KEY`** — setting only the secret blocks all submissions. |
+
+Optional variable `SITE_URL` sets the canonical origin for sitemap and Open Graph URLs; when omitted, the incoming request origin is used (works on both `workers.dev` and custom domains).
+
+## Admin flow
+
+1. Set `ADMIN_PASSWORD` (or enable Cloudflare Access on `/admin*` + `/api/admin/*` and set `CF_ACCESS_AUD`).
+2. Visit `/admin`. Without credentials, the Worker serves a sign-in page and `/api/admin/*` returns `401` (or `503` if neither auth method is configured).
+3. Sign in to receive an HttpOnly, Secure, SameSite=Lax HMAC-signed session cookie (7 days).
+4. The moderation queue has Pending/Live/Sold/Rejected/All tabs with counts, thumbnails, seller name and phone/WhatsApp links, a Details modal (all photos, full description, seller call/WhatsApp), search (title, seller, phone, category, or `#id`), and pagination (50 rows per page).
+5. Actions: **Approve** (`live`), **Feature / Unfeature**, **Sold**, **Reject**, and **Delete** (also removes the listing's R2 images). Approving publishes the item in `/api/listings`, the frontpage, and the sitemap.
+
+`Manage Site Name, Tagline & Contact etc.`, `Manage Frontpage`, and `Manage Service Areas` edit the site identity, main-category frontpage visibility/item counts, and coverage cities/blocks; `Update Pages` edits SEO metadata and footer links.
+
+`/admin` and `/admin.html` are gated in the Worker itself, so the static admin asset cannot be opened directly. With Cloudflare Access, apply the Access policy to **both** `/admin*` and `/api/admin/*`; the Worker also verifies the `Cf-Access-Jwt-Assertion` signature against Cloudflare's `/cdn-cgi/access/certs` JWKS, its `aud`, `iss` and `exp`.
+
+## Routes
+
+- `/` — canonical home and stock browse (`/buy`, `/buy/`, `/index.html` 301 here; trailing slashes are normalized)
+- `/buy/<category-slug>` — main or subcategory stock page
+- `/prices`, `/prices/<category-slug>`, `/locations`, `/locations/<city-slug>`, `/about`, `/faq`, `/contact`, `/request`, etc. — content pages
+- `/sell` — 3-step listing form (photos → details → seller); `/sell/<category-slug>` — category-specific selling guides
+- `/listing/<slug>` — server-rendered SEO metadata + client detail page (sold listings remain viewable with a sold state and `OutOfStock` schema.org markup)
+- `/api/health`, `/api/categories`, `/api/listings`, `/api/listings/<slug>`
+- `/api/areas` — admin-managed coverage areas
+- `/api/admin/login`, `/api/admin/logout`, `/api/admin/session`, `/api/admin/listings`, `/api/admin/listings/<id>`
+- `/api/admin/areas` — GET/PUT coverage areas
+- `/img/<r2-key>` — listing images served from R2
+- `/robots.txt`, `/sitemap.xml`, `/llms.txt`, `/llms-full.txt`
+
+## Local development
+
+```bash
+npx wrangler d1 execute spr-isb --local --file=D1-SQL.txt
+$env:ADMIN_PASSWORD = "local-dev-password"
+npx wrangler dev --local
+```

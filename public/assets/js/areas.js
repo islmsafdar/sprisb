@@ -1,1 +1,46 @@
-Ly8gQ292ZXJhZ2UgYXJlYXMuIEFkbWluLW1hbmFnZWQgdmlhIC9hZG1pbiAtPiAiTWFuYWdlIFNlcnZpY2UgQXJlYXMiIChzdG9yZWQgaW4gRDEsCi8vIGluamVjdGVkIGludG8gZXZlcnkgSFRNTCBwYWdlIGFzICNhcmVhcy1kYXRhKS4gVGhlc2UgdHdvIGVudHJpZXMgYXJlIHRoZSBkZWZhdWx0cwovLyB1c2VkIGJlZm9yZSBhbiBhZG1pbiBoYXMgc2F2ZWQgYW55IGFyZWFzLgpleHBvcnQgY29uc3QgQ09WRVJBR0VfQVJFQVMgPSBbCiAgewogICAgbmFtZTogIklzbGFtYWJhZCIsCiAgICBzbHVnOiAiaXNsYW1hYmFkIiwKICAgIGxlYWQ6ICJTZWN0b3JzLCBzb2NpZXRpZXMgYW5kIHJlc2lkZW50aWFsIGJsb2NrcyBhY3Jvc3MgSXNsYW1hYmFkLiIsCiAgICBibG9ja3M6IFsKICAgICAgWyJGIHNlY3RvcnMiLCAiRi02LCBGLTcsIEYtOCwgRi0xMCwgRi0xMSBhbmQgbmVhcmJ5Il0sCiAgICAgIFsiRyBzZWN0b3JzIiwgIkctNiB0byBHLTEzLCBpbmNsdWRpbmcgQWFicGFyYSBhbmQgTWFya2F6Il0sCiAgICAgIFsiSSBzZWN0b3JzIiwgIkktOCwgSS05LCBJLTEwLCBJLTExIGFuZCBzdXJyb3VuZGluZyBhcmVhcyJdLAogICAgICBbIkRIQSwgUFdEICYgbmVhcmJ5IiwgIkRIQSBJc2xhbWFiYWQsIFBXRCwgQmFocmlhIEVuY2xhdmUsIEdoYXVyaSBUb3duIl0sCiAgICAgIFsiT3RoZXIgSXNsYW1hYmFkIiwgIk5hdmFsIEFuY2hvcmFnZSwgSmlubmFoIEdhcmRlbiwgU29hbiBHYXJkZW4sIEd1bHphciBlIFFhaWQiXSwKICAgIF0sCiAgfSwKICB7CiAgICBuYW1lOiAiUmF3YWxwaW5kaSIsCiAgICBzbHVnOiAicmF3YWxwaW5kaSIsCiAgICBsZWFkOiAiQ2VudHJhbCBSYXdhbHBpbmRpLCBCYWhyaWEgVG93biwgREhBIGFuZCBuZWFyYnkgY2FudG9ubWVudHMuIiwKICAgIGJsb2NrczogWwogICAgICBbIlNhZGRhciAmIGNlbnRyYWwiLCAiU2FkZGFyLCBSYWphIEJhemFhciwgQ29tbWl0dGVlIENob3drLCBDaGFuZG5pIENob3drIl0sCiAgICAgIFsiU2F0ZWxsaXRlIFRvd24iLCAiU2F0ZWxsaXRlIFRvd24sIE5ldyBUb3duLCBDaGFrbGFsYSwgQWlycG9ydCBIb3VzaW5nIFNvY2lldHkiXSwKICAgICAgWyJCYWhyaWEgVG93biIsICJCYWhyaWEgVG93biBQaGFzZXMgMeKAkzgiXSwKICAgICAgWyJESEEgUmF3YWxwaW5kaSIsICJESEEgUGhhc2VzIDHigJM0IGFuZCBuZWFyYnkiXSwKICAgICAgWyJPdGhlciBSYXdhbHBpbmRpIiwgIldlc3RyaWRnZSwgQXNrYXJpLCBCYWhhZHVyYWJhZCwgV2FoY2FudHQgYW5kIG5lYXJieSJdLAogICAgXSwKICB9LApdOwoKbGV0IGNhY2hlZCA9IG51bGw7CmV4cG9ydCBmdW5jdGlvbiBnZXRBcmVhcygpIHsKICBpZiAoY2FjaGVkKSByZXR1cm4gY2FjaGVkOwogIHRyeSB7CiAgICBjb25zdCBlbCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJhcmVhcy1kYXRhIik7CiAgICBpZiAoZWwpIHsKICAgICAgY29uc3QgZGF0YSA9IEpTT04ucGFyc2UoZWwudGV4dENvbnRlbnQgfHwgIltdIik7CiAgICAgIGlmIChBcnJheS5pc0FycmF5KGRhdGEpICYmIGRhdGEubGVuZ3RoKSByZXR1cm4gKGNhY2hlZCA9IGRhdGEpOwogICAgfQogIH0gY2F0Y2gge30KICByZXR1cm4gKGNhY2hlZCA9IENPVkVSQUdFX0FSRUFTKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGFyZWFCeVNsdWcoc2x1ZykgewogIHJldHVybiBnZXRBcmVhcygpLmZpbmQoKGEpID0+IGEuc2x1ZyA9PT0gU3RyaW5nKHNsdWcgfHwgIiIpLnRvTG93ZXJDYXNlKCkpIHx8IG51bGw7Cn0K
+// Coverage areas. Admin-managed via /admin -> "Manage Service Areas" (stored in D1,
+// injected into every HTML page as #areas-data). These two entries are the defaults
+// used before an admin has saved any areas.
+export const COVERAGE_AREAS = [
+  {
+    name: "Islamabad",
+    slug: "islamabad",
+    lead: "Sectors, societies and residential blocks across Islamabad.",
+    blocks: [
+      ["F sectors", "F-6, F-7, F-8, F-10, F-11 and nearby"],
+      ["G sectors", "G-6 to G-13, including Aabpara and Markaz"],
+      ["I sectors", "I-8, I-9, I-10, I-11 and surrounding areas"],
+      ["DHA, PWD & nearby", "DHA Islamabad, PWD, Bahria Enclave, Ghauri Town"],
+      ["Other Islamabad", "Naval Anchorage, Jinnah Garden, Soan Garden, Gulzar e Qaid"],
+    ],
+  },
+  {
+    name: "Rawalpindi",
+    slug: "rawalpindi",
+    lead: "Central Rawalpindi, Bahria Town, DHA and nearby cantonments.",
+    blocks: [
+      ["Saddar & central", "Saddar, Raja Bazaar, Committee Chowk, Chandni Chowk"],
+      ["Satellite Town", "Satellite Town, New Town, Chaklala, Airport Housing Society"],
+      ["Bahria Town", "Bahria Town Phases 1–8"],
+      ["DHA Rawalpindi", "DHA Phases 1–4 and nearby"],
+      ["Other Rawalpindi", "Westridge, Askari, Bahadurabad, Wahcantt and nearby"],
+    ],
+  },
+];
+
+let cached = null;
+export function getAreas() {
+  if (cached) return cached;
+  try {
+    const el = document.getElementById("areas-data");
+    if (el) {
+      const data = JSON.parse(el.textContent || "[]");
+      if (Array.isArray(data) && data.length) return (cached = data);
+    }
+  } catch {}
+  return (cached = COVERAGE_AREAS);
+}
+
+export function areaBySlug(slug) {
+  return getAreas().find((a) => a.slug === String(slug || "").toLowerCase()) || null;
+}

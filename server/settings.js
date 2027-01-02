@@ -1,1 +1,376 @@
-Ly8gQWRtaW4tZWRpdGFibGUgc2l0ZSBzZXR0aW5ncyAodGlja2VyLCBjYXRlZ29yaWVzLCBzaXRlIGlkZW50aXR5LCBwYWdlIFNFTykgc3RvcmVkIGluIEQxLgppbXBvcnQgeyBqc29uIH0gZnJvbSAiLi9odHRwLmpzIjsKaW1wb3J0IHsgcmVxdWlyZUFkbWluIH0gZnJvbSAiLi9hdXRoLmpzIjsKaW1wb3J0IHsgQ09WRVJBR0VfQVJFQVMgfSBmcm9tICIuLi9wdWJsaWMvYXNzZXRzL2pzL2FyZWFzLmpzIjsKCi8vIExlZ2FjeSBwbGFjZWhvbGRlcnMvbnVtYmVycyBhcmUgbWlncmF0ZWQgZHluYW1pY2FsbHkgYXQgcmVuZGVyIHRpbWUgc28gb2xkIHNhdmVkCi8vIHNldHRpbmdzIGFuZCB0aWNrZXIgbGluZXMgZm9sbG93IHRoZSBhZG1pbidzIGN1cnJlbnQgYnJhbmRpbmcgYW5kIGNvbnRhY3QgZGV0YWlscy4KY29uc3QgTEVHQUNZX0JSQU5EID0gIkNvbXBhbnkiICsgIk5hbWUiOwpjb25zdCBMRUdBQ1lfUEhPTkUgPSAiMDMwNCAiICsgIjM1MzY2NTkiOwpjb25zdCBMRUdBQ1lfV0EgPSAiOTIzMCIgKyAiNDM1MzY2NTkiOwpjb25zdCBIRUxQX01FU1NBR0UgPSAiQXNzYWxhbSBvIEFsYWlrdW0hIEkgaGF2ZSBhIHF1ZXN0aW9uLiI7CmNvbnN0IFNFTExfTUVTU0FHRSA9ICJBc3NhbGFtIG8gQWxhaWt1bSEgSSB3YW50IHRvIHNlbGwgYW4gaXRlbSB0byB5b3UuIENhbiB5b3UgZ2l2ZSBtZSBhIHByaWNlPyI7CgpleHBvcnQgY29uc3QgREVGQVVMVF9USUNLRVJfTElORVMgPSBbCiAgIkZyZWUgcGlja3VwIGFjcm9zcyB7e3NlcnZpY2VBcmVhfX0iLAogICJTYW1lLWRheSBjYXNoIG9mZmVycyIsCiAgIjE1LWRheSBjaGVja2luZyB3YXJyYW50eSBvbiBlbGlnaWJsZSBzdG9jayIsCiAgIkZyZWUgYWQgcG9zdGluZyDigJQgbm8gYWNjb3VudCBuZWVkZWQiLAogICJOZXcgc3RvY2sgYWRkZWQgZGFpbHkiLAogICJDYWxsIG9yIFdoYXRzQXBwIHt7Y29udGFjdFBob25lfX0iLApdOwoKY29uc3QgVElDS0VSX0tFWSA9ICJ0aWNrZXJfbGluZXMiOwpjb25zdCBDQVRFR09SWV9TRVRUSU5HU19LRVkgPSAiY2F0ZWdvcnlfc2V0dGluZ3MiOwpjb25zdCBTSVRFX1NFVFRJTkdTX0tFWSA9ICJzaXRlX3NldHRpbmdzIjsKY29uc3QgUEFHRV9TRVRUSU5HU19LRVkgPSAicGFnZV9zZXR0aW5ncyI7CmNvbnN0IEFSRUFTX0tFWSA9ICJhcmVhcyI7CmV4cG9ydCBjb25zdCBERUZBVUxUX0NBVEVHT1JZX0NPVU5UID0gMTA7CmNvbnN0IE1BWF9DQVRFR09SWV9DT1VOVCA9IDI0Owpjb25zdCBNQVhfTElORVMgPSAxMjsKY29uc3QgTUFYX0xJTkVfTEVOR1RIID0gMTQwOwoKZXhwb3J0IGNvbnN0IERFRkFVTFRfU0lURV9TRVRUSU5HUyA9IHsKICBzaXRlTmFtZTogIkxvY2FsIFVzZWQgR29vZHMiLAogIHRhZ2xpbmU6ICJCdXkgwrcgU2VsbCDCtyBGcmVlIHBpY2t1cCIsCiAgY29udGFjdFBob25lOiAiIiwKICBob3VyczogIjkgQU0g4oCTIDkgUE0sIHNldmVuIGRheXMgYSB3ZWVrIiwKICBwaWNrdXBBcmVhOiAiRnJlZSBsb2NhbCBwaWNrdXAgYW5kIGRlbGl2ZXJ5IiwKICBmb290ZXJUYWdsaW5lOiAiV2UgYnV5IHlvdXIgdXNlZCBnb29kcyBmb3IgY2FzaCBhbmQgc2VsbCBxdWFsaXR5IHVzZWQgJiBuZXcgZ29vZHMuIiwKICB3aGF0c2FwcE1lc3NhZ2U6IEhFTFBfTUVTU0FHRSwKfTsKCmNvbnN0IFNJVEVfRklFTERTID0gT2JqZWN0LmtleXMoREVGQVVMVF9TSVRFX1NFVFRJTkdTKTsKCmV4cG9ydCBjb25zdCBQQUdFX0xJU1QgPSBbCiAgWyIvIiwgIkhvbWUiXSwKICBbIi9zZWxsIiwgIlNlbGwgdG8gdXMiXSwKICBbIi9yZXF1ZXN0IiwgIlJlcXVlc3QgYSBzcGVjaWZpYyBpdGVtIl0sCiAgWyIvcHJpY2VzIiwgIlByaWNlIGd1aWRlcyJdLAogIFsiL3dhcnJhbnR5LXBvbGljeSIsICIxNS1kYXkgY2hlY2tpbmcgd2FycmFudHkiXSwKICBbIi9yZXZpZXdzIiwgIkN1c3RvbWVyIHJldmlld3MiXSwKICBbIi9ob3ctaXQtd29ya3MiLCAiSG93IGJ1eWluZyB3b3JrcyJdLAogIFsiL2xvY2F0aW9ucyIsICJBcmVhcyB3ZSBjb3ZlciJdLAogIFsiL2xvY2F0aW9ucy9pc2xhbWFiYWQiLCAiSXNsYW1hYmFkIl0sCiAgWyIvbG9jYXRpb25zL3Jhd2FscGluZGkiLCAiUmF3YWxwaW5kaSJdLAogIFsiL2Fib3V0IiwgIkFib3V0IHVzIl0sCiAgWyIvZ3VpZGVzIiwgIkd1aWRlcyJdLAogIFsiL2Jsb2ciLCAiQmxvZyJdLAogIFsiL2Nhc2Utc3R1ZGllcyIsICJDYXNlIHN0dWRpZXMiXSwKICBbIi9mYXEiLCAiRkFRIl0sCiAgWyIvY29udGFjdCIsICJDb250YWN0Il0sCiAgWyIvdGVybXMiLCAiVGVybXMiXSwKICBbIi9wcml2YWN5IiwgIlByaXZhY3kgcG9saWN5Il0sCiAgWyIvbGxtcy50eHQiLCAiQUkgc3VtbWFyeSAobGxtcy50eHQpIl0sCiAgWyIvbGxtcy1mdWxsLnR4dCIsICJGdWxsIHJlZmVyZW5jZSAobGxtcy1mdWxsLnR4dCkiXSwKXTsKCmV4cG9ydCBjb25zdCBQQUdFX1BBVEhfU0VUID0gbmV3IFNldChQQUdFX0xJU1QubWFwKChbcF0pID0+IHApKTsKY29uc3QgUEFHRV9GSUVMRFMgPSBbInRpdGxlIiwgImRlc2NyaXB0aW9uIiwgInRhZ3MiLCAiaW1hZ2UiLCAiZm9vdGVyTGFiZWwiXTsKY29uc3QgY2xlYW5UZXh0ID0gKHYsIG1heCA9IDMwMCkgPT4gU3RyaW5nKHYgPz8gIiIpLnJlcGxhY2UoL1xzKy9nLCAiICIpLnRyaW0oKS5zbGljZSgwLCBtYXgpOwoKZXhwb3J0IGZ1bmN0aW9uIG5vcm1hbGl6ZVNpdGVTZXR0aW5ncyhpbmNvbWluZykgewogIGNvbnN0IG91dCA9IHt9OwogIGZvciAoY29uc3Qga2V5IG9mIFNJVEVfRklFTERTKSB7CiAgICBjb25zdCB2YWx1ZSA9IGNsZWFuVGV4dChpbmNvbWluZz8uW2tleV0sIDE2MCk7CiAgICBvdXRba2V5XSA9IHZhbHVlIHx8IERFRkFVTFRfU0lURV9TRVRUSU5HU1trZXldOwogIH0KICBsZXQgZGlnaXRzID0gb3V0LmNvbnRhY3RQaG9uZS5yZXBsYWNlKC9cRC9nLCAiIik7CiAgaWYgKGRpZ2l0cy5zdGFydHNXaXRoKCIwMyIpICYmIGRpZ2l0cy5sZW5ndGggPT09IDExKSBkaWdpdHMgPSAiOTIiICsgZGlnaXRzLnNsaWNlKDEpOwogIGlmIChkaWdpdHMubGVuZ3RoIDwgNyB8fCBkaWdpdHMubGVuZ3RoID4gMTUpIGRpZ2l0cyA9ICIiOwogIGNvbnN0IHNlcnZpY2VBcmVhID0gb3V0LnBpY2t1cEFyZWEucmVwbGFjZSgvXmZyZWVccysoPzpkb29yc3RlcFxzKyk/cGlja3VwXHMrKD86YWNyb3NzfGlufHdpdGhpbnxmb3IpXHMrL2ksICIiKS50cmltKCkgfHwgb3V0LnBpY2t1cEFyZWE7CiAgY29uc3Qgd2FVcmwgPSAodGV4dCkgPT4gZGlnaXRzID8gYGh0dHBzOi8vd2EubWUvJHtkaWdpdHN9P3RleHQ9JHtlbmNvZGVVUklDb21wb25lbnQodGV4dCl9YCA6ICIvY29udGFjdCI7CiAgcmV0dXJuIHsKICAgIC4uLm91dCwKICAgIHBob25lSW50bDogZGlnaXRzID8gIisiICsgZGlnaXRzIDogIiIsCiAgICB3aGF0c2FwcERpZ2l0czogZGlnaXRzLAogICAgc2VydmljZUFyZWEsCiAgICB3YVVybDogd2FVcmwob3V0LndoYXRzYXBwTWVzc2FnZSksCiAgICB3YUhlbHBVcmw6IHdhVXJsKEhFTFBfTUVTU0FHRSksCiAgICB3YVNlbGxVcmw6IHdhVXJsKFNFTExfTUVTU0FHRSksCiAgfTsKfQoKLy8gUmVwbGFjZSBhZG1pbi1jb250cm9sbGVkIHBsYWNlaG9sZGVycyAoYW5kIGxlZ2FjeSBoYXJkY29kZWQgdmFsdWVzKSBpbiBhbnkgdGV4dC4KZXhwb3J0IGZ1bmN0aW9uIGludGVycG9sYXRlU2l0ZSh2YWx1ZSwgc2V0dGluZ3MpIHsKICBjb25zdCBzID0gc2V0dGluZ3MgfHwgbm9ybWFsaXplU2l0ZVNldHRpbmdzKHt9KTsKICBjb25zdCBtYXAgPSB7CiAgICBzaXRlTmFtZTogcy5zaXRlTmFtZSwKICAgIHRhZ2xpbmU6IHMudGFnbGluZSwKICAgIGNvbnRhY3RQaG9uZTogcy5jb250YWN0UGhvbmUsCiAgICBwaG9uZUludGw6IHMucGhvbmVJbnRsLAogICAgd2hhdHNhcHBEaWdpdHM6IHMud2hhdHNhcHBEaWdpdHMsCiAgICB3aGF0c2FwcE1lc3NhZ2U6IHMud2hhdHNhcHBNZXNzYWdlLAogICAgaG91cnM6IHMuaG91cnMsCiAgICBwaWNrdXBBcmVhOiBzLnBpY2t1cEFyZWEsCiAgICBzZXJ2aWNlQXJlYTogcy5zZXJ2aWNlQXJlYSwKICAgIGZvb3RlclRhZ2xpbmU6IHMuZm9vdGVyVGFnbGluZSwKICAgIHdhVXJsOiBzLndhVXJsLAogICAgd2FIZWxwVXJsOiBzLndhSGVscFVybCwKICAgIHdhU2VsbFVybDogcy53YVNlbGxVcmwsCiAgfTsKICBsZXQgdGV4dCA9IFN0cmluZyh2YWx1ZSA/PyAiIikucmVwbGFjZSgvXHtce1xzKihbYS16QS1aMC05X10rKVxzKlx9XH0vZywgKG0sIGspID0+CiAgICBrIGluIG1hcCA/IFN0cmluZyhtYXBba10gPz8gIiIpIDogbQogICk7CiAgdGV4dCA9IHRleHQuc3BsaXQoTEVHQUNZX0JSQU5EKS5qb2luKHMuc2l0ZU5hbWUpOwogIGlmIChzLmNvbnRhY3RQaG9uZSkgewogICAgdGV4dCA9IHRleHQuc3BsaXQoTEVHQUNZX1BIT05FKS5qb2luKHMuY29udGFjdFBob25lKTsKICAgIHRleHQgPSB0ZXh0LnNwbGl0KExFR0FDWV9QSE9ORS5yZXBsYWNlKCIgIiwgIiIpKS5qb2luKHMuY29udGFjdFBob25lKTsKICB9CiAgaWYgKHMud2hhdHNhcHBEaWdpdHMpIHsKICAgIHRleHQgPSB0ZXh0LnNwbGl0KExFR0FDWV9XQSkuam9pbihzLndoYXRzYXBwRGlnaXRzKTsKICAgIHRleHQgPSB0ZXh0LnNwbGl0KCIrIiArIExFR0FDWV9XQSkuam9pbihzLnBob25lSW50bCk7CiAgfQogIHJldHVybiB0ZXh0Owp9CgpleHBvcnQgZnVuY3Rpb24gbm9ybWFsaXplUGFnZVNldHRpbmdzKGluY29taW5nKSB7CiAgY29uc3Qgc3JjID0gaW5jb21pbmcgJiYgdHlwZW9mIGluY29taW5nID09PSAib2JqZWN0IiA/IGluY29taW5nIDoge307CiAgY29uc3QgcGFnZXMgPSB7fTsKICBmb3IgKGNvbnN0IFtwYXRoXSBvZiBQQUdFX0xJU1QpIHsKICAgIGNvbnN0IGVudHJ5ID0gc3JjLnBhZ2VzPy5bcGF0aF0gfHwge307CiAgICBwYWdlc1twYXRoXSA9IE9iamVjdC5mcm9tRW50cmllcyhQQUdFX0ZJRUxEUy5tYXAoKGspID0+IFtrLCBjbGVhblRleHQoZW50cnlba10sIGsgPT09ICJkZXNjcmlwdGlvbiIgPyA0MDAgOiAzMDApXSkpOwogIH0KICBjb25zdCBmb290ZXIgPSB7fTsKICBmb3IgKGNvbnN0IFtrZXksIHZhbF0gb2YgT2JqZWN0LmVudHJpZXMoc3JjLmZvb3RlciB8fCB7fSkpIHsKICAgIGlmICh0eXBlb2Yga2V5ICE9PSAic3RyaW5nIiB8fCBrZXkubGVuZ3RoID4gMjAwKSBjb250aW51ZTsKICAgIGlmICh2YWwgJiYgdHlwZW9mIHZhbCA9PT0gIm9iamVjdCIpIHsKICAgICAgZm9vdGVyW2tleV0gPSB7IHNob3c6IHZhbC5zaG93ICE9PSBmYWxzZSwgbGFiZWw6IGNsZWFuVGV4dCh2YWwubGFiZWwsIDgwKSB9OwogICAgfSBlbHNlIGlmICh0eXBlb2YgdmFsID09PSAiYm9vbGVhbiIpIHsKICAgICAgZm9vdGVyW2tleV0gPSB7IHNob3c6IHZhbCwgbGFiZWw6ICIiIH07CiAgICB9CiAgfQogIHJldHVybiB7IHBhZ2VzLCBmb290ZXIgfTsKfQoKLy8gS2VlcCB0aGUgIkN1c3RvbSBmb290ZXIgbGluayBsYWJlbCIgZmllbGQgb2YgVXBkYXRlIFBhZ2VzIGFuZCB0aGUgZm9vdGVyIGxpbmsKLy8gbWFuYWdlciBpbiBzeW5jIHNvIGVpdGhlciBlZGl0b3IgcmVmbGVjdHMgdGhlIHNhbWUgbGFiZWwgZXZlcnl3aGVyZS4KZnVuY3Rpb24gc3luY1BhZ2VGb290ZXJMYWJlbHMobmV4dCwgcHJldikgewogIGNvbnN0IHByZXZQYWdlcyA9IHByZXY/LnBhZ2VzIHx8IHt9OwogIGNvbnN0IHByZXZGb290ZXIgPSBwcmV2Py5mb290ZXIgfHwge307CiAgZm9yIChjb25zdCBbcGF0aCwgY2ZnXSBvZiBPYmplY3QuZW50cmllcyhuZXh0LnBhZ2VzKSkgewogICAgaWYgKGNmZy5mb290ZXJMYWJlbCA9PT0gKHByZXZQYWdlc1twYXRoXT8uZm9vdGVyTGFiZWwgfHwgIiIpKSBjb250aW51ZTsKICAgIGZvciAoY29uc3QgW2tleSwgZl0gb2YgT2JqZWN0LmVudHJpZXMobmV4dC5mb290ZXIpKSB7CiAgICAgIGNvbnN0IGhyZWYgPSBrZXkuc2xpY2Uoa2V5Lmxhc3RJbmRleE9mKCJ8IikgKyAxKTsKICAgICAgaWYgKGhyZWYgPT09IHBhdGgpIG5leHQuZm9vdGVyW2tleV0gPSB7IC4uLmYsIGxhYmVsOiBjZmcuZm9vdGVyTGFiZWwgfTsKICAgIH0KICB9CiAgZm9yIChjb25zdCBba2V5LCBmXSBvZiBPYmplY3QuZW50cmllcyhuZXh0LmZvb3RlcikpIHsKICAgIGlmIChmLmxhYmVsID09PSAocHJldkZvb3RlcltrZXldPy5sYWJlbCB8fCAiIikpIGNvbnRpbnVlOwogICAgY29uc3QgaHJlZiA9IGtleS5zbGljZShrZXkubGFzdEluZGV4T2YoInwiKSArIDEpOwogICAgaWYgKGhyZWYgaW4gbmV4dC5wYWdlcykgbmV4dC5wYWdlc1tocmVmXS5mb290ZXJMYWJlbCA9IGYubGFiZWw7CiAgfQp9Cgpjb25zdCBjaGVja2VkRGJzID0gbmV3IFdlYWtNYXAoKTsKbGV0IHNldHRpbmdzRW5zdXJlZCA9IGZhbHNlOwoKZnVuY3Rpb24gY2xhbXBDb3VudCh2YWx1ZSkgewogIGNvbnN0IG4gPSBNYXRoLnJvdW5kKE51bWJlcih2YWx1ZSkpOwogIHJldHVybiBOdW1iZXIuaXNGaW5pdGUobikgPyBNYXRoLm1pbihNQVhfQ0FURUdPUllfQ09VTlQsIE1hdGgubWF4KDEsIG4pKSA6IERFRkFVTFRfQ0FURUdPUllfQ09VTlQ7Cn0KCmFzeW5jIGZ1bmN0aW9uIHJlYWRTZXR0aW5nKGVudiwga2V5LCBmYWxsYmFjaykgewogIGF3YWl0IGVuc3VyZVNldHRpbmdzKGVudik7CiAgY29uc3Qgcm93ID0gYXdhaXQgZW52LkRCLnByZXBhcmUoIlNFTEVDVCB2YWx1ZSBGUk9NIHNldHRpbmdzIFdIRVJFIGtleSA9ID8iKS5iaW5kKGtleSkuZmlyc3QoKTsKICB0cnkgeyByZXR1cm4gcm93Py52YWx1ZSA/IEpTT04ucGFyc2Uocm93LnZhbHVlKSA6IGZhbGxiYWNrOyB9IGNhdGNoIHsgcmV0dXJuIGZhbGxiYWNrOyB9Cn0KCmFzeW5jIGZ1bmN0aW9uIHdyaXRlU2V0dGluZyhlbnYsIGtleSwgdmFsdWUpIHsKICBhd2FpdCBlbnN1cmVTZXR0aW5ncyhlbnYpOwogIGF3YWl0IGVudi5EQi5wcmVwYXJlKAogICAgIklOU0VSVCBJTlRPIHNldHRpbmdzIChrZXksIHZhbHVlLCB1cGRhdGVkX2F0KSBWQUxVRVMgKD8sID8sIGRhdGV0aW1lKCdub3cnKSkgT04gQ09ORkxJQ1Qoa2V5KSBETyBVUERBVEUgU0VUIHZhbHVlID0gZXhjbHVkZWQudmFsdWUsIHVwZGF0ZWRfYXQgPSBleGNsdWRlZC51cGRhdGVkX2F0IgogICkuYmluZChrZXksIEpTT04uc3RyaW5naWZ5KHZhbHVlKSkucnVuKCk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBub3JtYWxpemVUaWNrZXJMaW5lcyh2YWx1ZSkgewogIGNvbnN0IHJhdyA9IEFycmF5LmlzQXJyYXkodmFsdWUpID8gdmFsdWUgOiB0eXBlb2YgdmFsdWUgPT09ICJzdHJpbmciID8gdmFsdWUuc3BsaXQoL1xyP1xuLykgOiBbXTsKICBjb25zdCBsaW5lcyA9IHJhdwogICAgLm1hcCgocykgPT4gU3RyaW5nKHMgPz8gIiIpLnJlcGxhY2UoL1xzKy9nLCAiICIpLnRyaW0oKSkKICAgIC5maWx0ZXIoQm9vbGVhbikKICAgIC5zbGljZSgwLCBNQVhfTElORVMpCiAgICAubWFwKChzKSA9PiBzLnNsaWNlKDAsIE1BWF9MSU5FX0xFTkdUSCkpOwogIHJldHVybiBsaW5lcy5sZW5ndGggPyBsaW5lcyA6IERFRkFVTFRfVElDS0VSX0xJTkVTLnNsaWNlKCk7Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBlbnN1cmVTZXR0aW5ncyhlbnYpIHsKICAvLyBBIFdvcmtlciBpc29sYXRlIHRhbGtzIHRvIG9uZSBEMSBkYXRhYmFzZTsgYXZvaWQgcmVwZWF0aW5nIENSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTCiAgLy8gZXZlbiB3aGVuIHRoZSBEMSBiaW5kaW5nIGV4cG9zZXMgYSBmcmVzaCBwcm94eSBvYmplY3Qgb24gZWFjaCByZXF1ZXN0LgogIGlmIChzZXR0aW5nc0Vuc3VyZWQgfHwgY2hlY2tlZERicy5oYXMoZW52LkRCKSkgcmV0dXJuOwogIGF3YWl0IGVudi5EQi5wcmVwYXJlKAogICAgIkNSRUFURSBUQUJMRSBJRiBOT1QgRVhJU1RTIHNldHRpbmdzIChrZXkgVEVYVCBQUklNQVJZIEtFWSwgdmFsdWUgVEVYVCBOT1QgTlVMTCwgdXBkYXRlZF9hdCBURVhUIE5PVCBOVUxMIERFRkFVTFQgKGRhdGV0aW1lKCdub3cnKSkpIgogICkucnVuKCk7CiAgYXdhaXQgZW52LkRCLnByZXBhcmUoIklOU0VSVCBPUiBJR05PUkUgSU5UTyBzZXR0aW5ncyAoa2V5LCB2YWx1ZSkgVkFMVUVTICg/LCA/KSIpCiAgICAuYmluZChUSUNLRVJfS0VZLCBKU09OLnN0cmluZ2lmeShERUZBVUxUX1RJQ0tFUl9MSU5FUykpLnJ1bigpOwogIGNoZWNrZWREYnMuc2V0KGVudi5EQiwgdHJ1ZSk7CiAgc2V0dGluZ3NFbnN1cmVkID0gdHJ1ZTsKfQoKLy8gUmV0dXJucyB0aGUgcmF3IHRpY2tlciBsaW5lcyAoZm9yIHRoZSBhZG1pbiBlZGl0b3IpLgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZ2V0UmF3VGlja2VyTGluZXMoZW52KSB7CiAgYXdhaXQgZW5zdXJlU2V0dGluZ3MoZW52KTsKICBjb25zdCBzYXZlZCA9IGF3YWl0IHJlYWRTZXR0aW5nKGVudiwgVElDS0VSX0tFWSwgbnVsbCk7CiAgcmV0dXJuIEFycmF5LmlzQXJyYXkoc2F2ZWQpICYmIHNhdmVkLmxlbmd0aCA/IG5vcm1hbGl6ZVRpY2tlckxpbmVzKHNhdmVkKSA6IERFRkFVTFRfVElDS0VSX0xJTkVTLnNsaWNlKCk7Cn0KCi8vIFJldHVybnMgdGlja2VyIGxpbmVzIHdpdGggc2l0ZSBwbGFjZWhvbGRlcnMgcmVzb2x2ZWQgZm9yIHB1YmxpYyBkaXNwbGF5LgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZ2V0VGlja2VyTGluZXMoZW52KSB7CiAgY29uc3Qgc2l0ZSA9IGF3YWl0IGdldFNpdGVTZXR0aW5ncyhlbnYpOwogIHJldHVybiAoYXdhaXQgZ2V0UmF3VGlja2VyTGluZXMoZW52KSkubWFwKChsaW5lKSA9PiBpbnRlcnBvbGF0ZVNpdGUobGluZSwgc2l0ZSkpOwp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gc2F2ZVRpY2tlckxpbmVzKGVudiwgdmFsdWUpIHsKICBhd2FpdCBlbnN1cmVTZXR0aW5ncyhlbnYpOwogIGNvbnN0IGxpbmVzID0gbm9ybWFsaXplVGlja2VyTGluZXModmFsdWUpOwogIGF3YWl0IHdyaXRlU2V0dGluZyhlbnYsIFRJQ0tFUl9LRVksIGxpbmVzKTsKICByZXR1cm4gbGluZXM7Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBnZXRDYXRlZ29yeVNldHRpbmdzKGVudikgewogIGF3YWl0IGVuc3VyZVNldHRpbmdzKGVudik7CiAgY29uc3QgW3sgcmVzdWx0czogcm93cyB9LCBzYXZlZF0gPSBhd2FpdCBQcm9taXNlLmFsbChbCiAgICBlbnYuREIucHJlcGFyZSgiU0VMRUNUIGlkLCBuYW1lLCBzbHVnLCBwYXJlbnRfaWQgRlJPTSBjYXRlZ29yaWVzIE9SREVSIEJZIHNvcnRfb3JkZXIsIG5hbWUiKS5hbGwoKSwKICAgIHJlYWRTZXR0aW5nKGVudiwgQ0FURUdPUllfU0VUVElOR1NfS0VZLCB7fSksCiAgXSk7CiAgY29uc3QgY2F0ZWdvcmllcyA9IChyb3dzIHx8IFtdKS5maWx0ZXIoKGMpID0+ICFjLnBhcmVudF9pZCk7CiAgY29uc3Qgc2V0dGluZ3MgPSB7fTsKICBmb3IgKGNvbnN0IGMgb2YgY2F0ZWdvcmllcykgewogICAgY29uc3QgZW50cnkgPSBzYXZlZD8uW2Muc2x1Z10gfHwge307CiAgICBzZXR0aW5nc1tjLnNsdWddID0gewogICAgICBuYW1lOiBjLm5hbWUsCiAgICAgIHNob3c6IGVudHJ5LnNob3cgIT09IGZhbHNlLAogICAgICBjb3VudDogY2xhbXBDb3VudChlbnRyeS5jb3VudCA/PyBERUZBVUxUX0NBVEVHT1JZX0NPVU5UKSwKICAgIH07CiAgfQogIHJldHVybiB7IGNhdGVnb3JpZXMsIHNldHRpbmdzLCBhbGxDYXRlZ29yaWVzOiByb3dzIHx8IFtdIH07Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBzYXZlQ2F0ZWdvcnlTZXR0aW5ncyhlbnYsIGluY29taW5nKSB7CiAgY29uc3QgeyBjYXRlZ29yaWVzIH0gPSBhd2FpdCBnZXRDYXRlZ29yeVNldHRpbmdzKGVudik7CiAgY29uc3Qgc2F2ZWQgPSBhd2FpdCByZWFkU2V0dGluZyhlbnYsIENBVEVHT1JZX1NFVFRJTkdTX0tFWSwge30pOwogIGNvbnN0IHZhbGlkU2x1Z3MgPSBuZXcgU2V0KGNhdGVnb3JpZXMubWFwKChjKSA9PiBjLnNsdWcpKTsKICBjb25zdCBuZXh0ID0geyAuLi4oc2F2ZWQgJiYgdHlwZW9mIHNhdmVkID09PSAib2JqZWN0IiA/IHNhdmVkIDoge30pIH07CiAgZm9yIChjb25zdCBbc2x1ZywgY2ZnXSBvZiBPYmplY3QuZW50cmllcyhpbmNvbWluZyB8fCB7fSkpIHsKICAgIGlmICghdmFsaWRTbHVncy5oYXMoc2x1ZykgfHwgIWNmZyB8fCB0eXBlb2YgY2ZnICE9PSAib2JqZWN0IikgY29udGludWU7CiAgICBuZXh0W3NsdWddID0geyBzaG93OiBjZmcuc2hvdyAhPT0gZmFsc2UsIGNvdW50OiBjbGFtcENvdW50KGNmZy5jb3VudCA/PyBERUZBVUxUX0NBVEVHT1JZX0NPVU5UKSB9OwogIH0KICBhd2FpdCB3cml0ZVNldHRpbmcoZW52LCBDQVRFR09SWV9TRVRUSU5HU19LRVksIG5leHQpOwogIHJldHVybiAoYXdhaXQgZ2V0Q2F0ZWdvcnlTZXR0aW5ncyhlbnYpKS5zZXR0aW5nczsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGdldFNpdGVTZXR0aW5ncyhlbnYpIHsKICBjb25zdCBzYXZlZCA9IGF3YWl0IHJlYWRTZXR0aW5nKGVudiwgU0lURV9TRVRUSU5HU19LRVksIHt9KTsKICByZXR1cm4gbm9ybWFsaXplU2l0ZVNldHRpbmdzKHNhdmVkKTsKfQoKY29uc3Qgc2x1Z2lmeUFyZWEgPSAobmFtZSkgPT4gU3RyaW5nKG5hbWUgfHwgIiIpLnRvTG93ZXJDYXNlKCkudHJpbSgpCiAgLnJlcGxhY2UoL1teYS16MC05XSsvZywgIi0iKS5yZXBsYWNlKC9eLXwtJC9nLCAiIikuc2xpY2UoMCwgNjApOwoKZXhwb3J0IGZ1bmN0aW9uIG5vcm1hbGl6ZUFyZWFzKHZhbHVlKSB7CiAgaWYgKCFBcnJheS5pc0FycmF5KHZhbHVlKSkgcmV0dXJuIENPVkVSQUdFX0FSRUFTOwogIGNvbnN0IHNlZW4gPSBuZXcgU2V0KCk7CiAgY29uc3Qgb3V0ID0gW107CiAgZm9yIChjb25zdCBlbnRyeSBvZiB2YWx1ZS5zbGljZSgwLCAyMCkpIHsKICAgIGNvbnN0IG5hbWUgPSBjbGVhblRleHQoZW50cnk/Lm5hbWUsIDgwKTsKICAgIGlmICghbmFtZSkgY29udGludWU7CiAgICBjb25zdCBzbHVnID0gc2x1Z2lmeUFyZWEoZW50cnk/LnNsdWcgfHwgbmFtZSk7CiAgICBpZiAoIXNsdWcgfHwgc2Vlbi5oYXMoc2x1ZykpIGNvbnRpbnVlOwogICAgc2Vlbi5hZGQoc2x1Zyk7CiAgICBjb25zdCBibG9ja3MgPSBbXTsKICAgIGZvciAoY29uc3QgYiBvZiAoQXJyYXkuaXNBcnJheShlbnRyeT8uYmxvY2tzKSA/IGVudHJ5LmJsb2NrcyA6IFtdKS5zbGljZSgwLCAyNSkpIHsKICAgICAgY29uc3QgbGFiZWwgPSBjbGVhblRleHQoQXJyYXkuaXNBcnJheShiKSA/IGJbMF0gOiBiPy5sYWJlbCwgODApOwogICAgICBjb25zdCBkZXRhaWwgPSBjbGVhblRleHQoQXJyYXkuaXNBcnJheShiKSA/IGJbMV0gOiBiPy5kZXRhaWwsIDIwMCk7CiAgICAgIGlmIChsYWJlbCkgYmxvY2tzLnB1c2goW2xhYmVsLCBkZXRhaWxdKTsKICAgIH0KICAgIG91dC5wdXNoKHsgbmFtZSwgc2x1ZywgbGVhZDogY2xlYW5UZXh0KGVudHJ5Py5sZWFkLCAyMDApLCBibG9ja3MgfSk7CiAgfQogIHJldHVybiBvdXQubGVuZ3RoID8gb3V0IDogQ09WRVJBR0VfQVJFQVM7Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBnZXRBcmVhcyhlbnYpIHsKICBjb25zdCBzYXZlZCA9IGF3YWl0IHJlYWRTZXR0aW5nKGVudiwgQVJFQVNfS0VZLCBudWxsKTsKICByZXR1cm4gbm9ybWFsaXplQXJlYXMoc2F2ZWQpOwp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gc2F2ZUFyZWFzKGVudiwgaW5jb21pbmcpIHsKICBjb25zdCBuZXh0ID0gbm9ybWFsaXplQXJlYXMoaW5jb21pbmcpOwogIGF3YWl0IHdyaXRlU2V0dGluZyhlbnYsIEFSRUFTX0tFWSwgbmV4dCk7CiAgcmV0dXJuIG5leHQ7Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBoYW5kbGVBZG1pbkFyZWFzKHJlcXVlc3QsIGVudikgewogIGNvbnN0IGRlbmllZCA9IGF3YWl0IHJlcXVpcmVBZG1pbihyZXF1ZXN0LCBlbnYpOwogIGlmIChkZW5pZWQpIHJldHVybiBkZW5pZWQ7CiAgaWYgKHJlcXVlc3QubWV0aG9kID09PSAiR0VUIikgcmV0dXJuIGpzb24oeyBhcmVhczogYXdhaXQgZ2V0QXJlYXMoZW52KSB9KTsKICBpZiAocmVxdWVzdC5tZXRob2QgIT09ICJQVVQiICYmIHJlcXVlc3QubWV0aG9kICE9PSAiUE9TVCIpIHJldHVybiBqc29uKHsgZXJyb3I6ICJNZXRob2Qgbm90IGFsbG93ZWQiIH0sIDQwNSk7CiAgbGV0IGJvZHk7CiAgdHJ5IHsgYm9keSA9IGF3YWl0IHJlcXVlc3QuanNvbigpOyB9IGNhdGNoIHsgcmV0dXJuIGpzb24oeyBlcnJvcjogIkludmFsaWQgSlNPTiIgfSwgNDAwKTsgfQogIGlmICghQXJyYXkuaXNBcnJheShib2R5Py5hcmVhcykpIHJldHVybiBqc29uKHsgZXJyb3I6ICJFeHBlY3RlZCBhbiBhcmVhcyBhcnJheSIgfSwgNDAwKTsKICByZXR1cm4ganNvbih7IGFyZWFzOiBhd2FpdCBzYXZlQXJlYXMoZW52LCBib2R5LmFyZWFzKSB9KTsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHNhdmVTaXRlU2V0dGluZ3MoZW52LCBpbmNvbWluZykgewogIGNvbnN0IG5leHQgPSBub3JtYWxpemVTaXRlU2V0dGluZ3MoaW5jb21pbmcpOwogIGF3YWl0IHdyaXRlU2V0dGluZyhlbnYsIFNJVEVfU0VUVElOR1NfS0VZLCBPYmplY3QuZnJvbUVudHJpZXMoU0lURV9GSUVMRFMubWFwKChrKSA9PiBbaywgbmV4dFtrXV0pKSk7CiAgcmV0dXJuIG5leHQ7Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBoYW5kbGVBZG1pblNpdGVTZXR0aW5ncyhyZXF1ZXN0LCBlbnYpIHsKICBjb25zdCBkZW5pZWQgPSBhd2FpdCByZXF1aXJlQWRtaW4ocmVxdWVzdCwgZW52KTsKICBpZiAoZGVuaWVkKSByZXR1cm4gZGVuaWVkOwogIGlmIChyZXF1ZXN0Lm1ldGhvZCAhPT0gIlBVVCIgJiYgcmVxdWVzdC5tZXRob2QgIT09ICJQT1NUIikgcmV0dXJuIGpzb24oeyBlcnJvcjogIk1ldGhvZCBub3QgYWxsb3dlZCIgfSwgNDA1KTsKICBsZXQgYm9keTsKICB0cnkgeyBib2R5ID0gYXdhaXQgcmVxdWVzdC5qc29uKCk7IH0gY2F0Y2ggeyByZXR1cm4ganNvbih7IGVycm9yOiAiSW52YWxpZCBKU09OIiB9LCA0MDApOyB9CiAgaWYgKCFib2R5IHx8IHR5cGVvZiBib2R5ICE9PSAib2JqZWN0IikgcmV0dXJuIGpzb24oeyBlcnJvcjogIkV4cGVjdGVkIGEgc2V0dGluZ3Mgb2JqZWN0IiB9LCA0MDApOwogIHJldHVybiBqc29uKHsgc2V0dGluZ3M6IGF3YWl0IHNhdmVTaXRlU2V0dGluZ3MoZW52LCBib2R5KSB9KTsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGdldFBhZ2VTZXR0aW5ncyhlbnYpIHsKICBjb25zdCBzYXZlZCA9IGF3YWl0IHJlYWRTZXR0aW5nKGVudiwgUEFHRV9TRVRUSU5HU19LRVksIHt9KTsKICByZXR1cm4gbm9ybWFsaXplUGFnZVNldHRpbmdzKHNhdmVkKTsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHNhdmVQYWdlU2V0dGluZ3MoZW52LCBpbmNvbWluZykgewogIGNvbnN0IHByZXYgPSBhd2FpdCBnZXRQYWdlU2V0dGluZ3MoZW52KTsKICBjb25zdCBuZXh0ID0gbm9ybWFsaXplUGFnZVNldHRpbmdzKGluY29taW5nKTsKICBzeW5jUGFnZUZvb3RlckxhYmVscyhuZXh0LCBwcmV2KTsKICBhd2FpdCB3cml0ZVNldHRpbmcoZW52LCBQQUdFX1NFVFRJTkdTX0tFWSwgbmV4dCk7CiAgcmV0dXJuIG5leHQ7Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBoYW5kbGVBZG1pblBhZ2VTZXR0aW5ncyhyZXF1ZXN0LCBlbnYpIHsKICBjb25zdCBkZW5pZWQgPSBhd2FpdCByZXF1aXJlQWRtaW4ocmVxdWVzdCwgZW52KTsKICBpZiAoZGVuaWVkKSByZXR1cm4gZGVuaWVkOwogIGlmIChyZXF1ZXN0Lm1ldGhvZCAhPT0gIlBVVCIgJiYgcmVxdWVzdC5tZXRob2QgIT09ICJQT1NUIikgcmV0dXJuIGpzb24oeyBlcnJvcjogIk1ldGhvZCBub3QgYWxsb3dlZCIgfSwgNDA1KTsKICBsZXQgYm9keTsKICB0cnkgeyBib2R5ID0gYXdhaXQgcmVxdWVzdC5qc29uKCk7IH0gY2F0Y2ggeyByZXR1cm4ganNvbih7IGVycm9yOiAiSW52YWxpZCBKU09OIiB9LCA0MDApOyB9CiAgaWYgKCFib2R5IHx8IHR5cGVvZiBib2R5ICE9PSAib2JqZWN0IikgcmV0dXJuIGpzb24oeyBlcnJvcjogIkV4cGVjdGVkIGEgc2V0dGluZ3Mgb2JqZWN0IiB9LCA0MDApOwogIHJldHVybiBqc29uKHsgc2V0dGluZ3M6IGF3YWl0IHNhdmVQYWdlU2V0dGluZ3MoZW52LCBib2R5KSB9KTsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGhhbmRsZUFkbWluQ2F0ZWdvcnlTZXR0aW5ncyhyZXF1ZXN0LCBlbnYpIHsKICBjb25zdCBkZW5pZWQgPSBhd2FpdCByZXF1aXJlQWRtaW4ocmVxdWVzdCwgZW52KTsKICBpZiAoZGVuaWVkKSByZXR1cm4gZGVuaWVkOwogIGlmIChyZXF1ZXN0Lm1ldGhvZCAhPT0gIlBVVCIgJiYgcmVxdWVzdC5tZXRob2QgIT09ICJQT1NUIikgcmV0dXJuIGpzb24oeyBlcnJvcjogIk1ldGhvZCBub3QgYWxsb3dlZCIgfSwgNDA1KTsKICBsZXQgYm9keTsKICB0cnkgeyBib2R5ID0gYXdhaXQgcmVxdWVzdC5qc29uKCk7IH0gY2F0Y2ggeyByZXR1cm4ganNvbih7IGVycm9yOiAiSW52YWxpZCBKU09OIiB9LCA0MDApOyB9CiAgaWYgKCFib2R5IHx8ICFib2R5LnNldHRpbmdzIHx8IHR5cGVvZiBib2R5LnNldHRpbmdzICE9PSAib2JqZWN0IiB8fCBBcnJheS5pc0FycmF5KGJvZHkuc2V0dGluZ3MpKSB7CiAgICByZXR1cm4ganNvbih7IGVycm9yOiAiRXhwZWN0ZWQgYSBzZXR0aW5ncyBvYmplY3QiIH0sIDQwMCk7CiAgfQogIHJldHVybiBqc29uKHsgc2V0dGluZ3M6IGF3YWl0IHNhdmVDYXRlZ29yeVNldHRpbmdzKGVudiwgYm9keS5zZXR0aW5ncykgfSk7Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBoYW5kbGVBZG1pblRpY2tlcihyZXF1ZXN0LCBlbnYpIHsKICBjb25zdCBkZW5pZWQgPSBhd2FpdCByZXF1aXJlQWRtaW4ocmVxdWVzdCwgZW52KTsKICBpZiAoZGVuaWVkKSByZXR1cm4gZGVuaWVkOwogIGlmIChyZXF1ZXN0Lm1ldGhvZCA9PT0gIkdFVCIpIHJldHVybiBqc29uKHsgbGluZXM6IGF3YWl0IGdldFJhd1RpY2tlckxpbmVzKGVudikgfSk7CiAgaWYgKHJlcXVlc3QubWV0aG9kICE9PSAiUFVUIiAmJiByZXF1ZXN0Lm1ldGhvZCAhPT0gIlBPU1QiKSByZXR1cm4ganNvbih7IGVycm9yOiAiTWV0aG9kIG5vdCBhbGxvd2VkIiB9LCA0MDUpOwogIGxldCBib2R5OwogIHRyeSB7IGJvZHkgPSBhd2FpdCByZXF1ZXN0Lmpzb24oKTsgfSBjYXRjaCB7IHJldHVybiBqc29uKHsgZXJyb3I6ICJJbnZhbGlkIEpTT04iIH0sIDQwMCk7IH0KICBpZiAoIWJvZHkgfHwgKHR5cGVvZiBib2R5LmxpbmVzICE9PSAic3RyaW5nIiAmJiAhQXJyYXkuaXNBcnJheShib2R5LmxpbmVzKSkpIHsKICAgIHJldHVybiBqc29uKHsgZXJyb3I6ICJFeHBlY3RlZCBhIGxpbmVzIGFycmF5IG9yIHRleHQiIH0sIDQwMCk7CiAgfQogIGNvbnN0IHNhdmVkID0gYXdhaXQgc2F2ZVRpY2tlckxpbmVzKGVudiwgYm9keS5saW5lcyk7CiAgY29uc3Qgc2l0ZSA9IGF3YWl0IGdldFNpdGVTZXR0aW5ncyhlbnYpOwogIHJldHVybiBqc29uKHsgbGluZXM6IHNhdmVkLm1hcCgobGluZSkgPT4gaW50ZXJwb2xhdGVTaXRlKGxpbmUsIHNpdGUpKSB9KTsKfQo=
+// Admin-editable site settings (ticker, categories, site identity, page SEO) stored in D1.
+import { json } from "./http.js";
+import { requireAdmin } from "./auth.js";
+import { COVERAGE_AREAS } from "../public/assets/js/areas.js";
+
+// Legacy placeholders/numbers are migrated dynamically at render time so old saved
+// settings and ticker lines follow the admin's current branding and contact details.
+const LEGACY_BRAND = "Company" + "Name";
+const LEGACY_PHONE = "0304 " + "3536659";
+const LEGACY_WA = "9230" + "43536659";
+const HELP_MESSAGE = "Assalam o Alaikum! I have a question.";
+const SELL_MESSAGE = "Assalam o Alaikum! I want to sell an item to you. Can you give me a price?";
+
+export const DEFAULT_TICKER_LINES = [
+  "Free pickup across {{serviceArea}}",
+  "Same-day cash offers",
+  "15-day checking warranty on eligible stock",
+  "Free ad posting — no account needed",
+  "New stock added daily",
+  "Call or WhatsApp {{contactPhone}}",
+];
+
+const TICKER_KEY = "ticker_lines";
+const CATEGORY_SETTINGS_KEY = "category_settings";
+const SITE_SETTINGS_KEY = "site_settings";
+const PAGE_SETTINGS_KEY = "page_settings";
+const AREAS_KEY = "areas";
+export const DEFAULT_CATEGORY_COUNT = 10;
+const MAX_CATEGORY_COUNT = 24;
+const MAX_LINES = 12;
+const MAX_LINE_LENGTH = 140;
+
+export const DEFAULT_SITE_SETTINGS = {
+  siteName: "Local Used Goods",
+  tagline: "Buy · Sell · Free pickup",
+  contactPhone: "",
+  hours: "9 AM – 9 PM, seven days a week",
+  pickupArea: "Free local pickup and delivery",
+  footerTagline: "We buy your used goods for cash and sell quality used & new goods.",
+  whatsappMessage: HELP_MESSAGE,
+};
+
+const SITE_FIELDS = Object.keys(DEFAULT_SITE_SETTINGS);
+
+export const PAGE_LIST = [
+  ["/", "Home"],
+  ["/sell", "Sell to us"],
+  ["/request", "Request a specific item"],
+  ["/prices", "Price guides"],
+  ["/warranty-policy", "15-day checking warranty"],
+  ["/reviews", "Customer reviews"],
+  ["/how-it-works", "How buying works"],
+  ["/locations", "Areas we cover"],
+  ["/locations/islamabad", "Islamabad"],
+  ["/locations/rawalpindi", "Rawalpindi"],
+  ["/about", "About us"],
+  ["/guides", "Guides"],
+  ["/blog", "Blog"],
+  ["/case-studies", "Case studies"],
+  ["/faq", "FAQ"],
+  ["/contact", "Contact"],
+  ["/terms", "Terms"],
+  ["/privacy", "Privacy policy"],
+  ["/llms.txt", "AI summary (llms.txt)"],
+  ["/llms-full.txt", "Full reference (llms-full.txt)"],
+];
+
+export const PAGE_PATH_SET = new Set(PAGE_LIST.map(([p]) => p));
+const PAGE_FIELDS = ["title", "description", "tags", "image", "footerLabel"];
+const cleanText = (v, max = 300) => String(v ?? "").replace(/\s+/g, " ").trim().slice(0, max);
+
+export function normalizeSiteSettings(incoming) {
+  const out = {};
+  for (const key of SITE_FIELDS) {
+    const value = cleanText(incoming?.[key], 160);
+    out[key] = value || DEFAULT_SITE_SETTINGS[key];
+  }
+  let digits = out.contactPhone.replace(/\D/g, "");
+  if (digits.startsWith("03") && digits.length === 11) digits = "92" + digits.slice(1);
+  if (digits.length < 7 || digits.length > 15) digits = "";
+  const serviceArea = out.pickupArea.replace(/^free\s+(?:doorstep\s+)?pickup\s+(?:across|in|within|for)\s+/i, "").trim() || out.pickupArea;
+  const waUrl = (text) => digits ? `https://wa.me/${digits}?text=${encodeURIComponent(text)}` : "/contact";
+  return {
+    ...out,
+    phoneIntl: digits ? "+" + digits : "",
+    whatsappDigits: digits,
+    serviceArea,
+    waUrl: waUrl(out.whatsappMessage),
+    waHelpUrl: waUrl(HELP_MESSAGE),
+    waSellUrl: waUrl(SELL_MESSAGE),
+  };
+}
+
+// Replace admin-controlled placeholders (and legacy hardcoded values) in any text.
+export function interpolateSite(value, settings) {
+  const s = settings || normalizeSiteSettings({});
+  const map = {
+    siteName: s.siteName,
+    tagline: s.tagline,
+    contactPhone: s.contactPhone,
+    phoneIntl: s.phoneIntl,
+    whatsappDigits: s.whatsappDigits,
+    whatsappMessage: s.whatsappMessage,
+    hours: s.hours,
+    pickupArea: s.pickupArea,
+    serviceArea: s.serviceArea,
+    footerTagline: s.footerTagline,
+    waUrl: s.waUrl,
+    waHelpUrl: s.waHelpUrl,
+    waSellUrl: s.waSellUrl,
+  };
+  let text = String(value ?? "").replace(/\{\{\s*([a-zA-Z0-9_]+)\s*\}\}/g, (m, k) =>
+    k in map ? String(map[k] ?? "") : m
+  );
+  text = text.split(LEGACY_BRAND).join(s.siteName);
+  if (s.contactPhone) {
+    text = text.split(LEGACY_PHONE).join(s.contactPhone);
+    text = text.split(LEGACY_PHONE.replace(" ", "")).join(s.contactPhone);
+  }
+  if (s.whatsappDigits) {
+    text = text.split(LEGACY_WA).join(s.whatsappDigits);
+    text = text.split("+" + LEGACY_WA).join(s.phoneIntl);
+  }
+  return text;
+}
+
+export function normalizePageSettings(incoming) {
+  const src = incoming && typeof incoming === "object" ? incoming : {};
+  const pages = {};
+  for (const [path] of PAGE_LIST) {
+    const entry = src.pages?.[path] || {};
+    pages[path] = Object.fromEntries(PAGE_FIELDS.map((k) => [k, cleanText(entry[k], k === "description" ? 400 : 300)]));
+  }
+  const footer = {};
+  for (const [key, val] of Object.entries(src.footer || {})) {
+    if (typeof key !== "string" || key.length > 200) continue;
+    if (val && typeof val === "object") {
+      footer[key] = { show: val.show !== false, label: cleanText(val.label, 80) };
+    } else if (typeof val === "boolean") {
+      footer[key] = { show: val, label: "" };
+    }
+  }
+  return { pages, footer };
+}
+
+// Keep the "Custom footer link label" field of Update Pages and the footer link
+// manager in sync so either editor reflects the same label everywhere.
+function syncPageFooterLabels(next, prev) {
+  const prevPages = prev?.pages || {};
+  const prevFooter = prev?.footer || {};
+  for (const [path, cfg] of Object.entries(next.pages)) {
+    if (cfg.footerLabel === (prevPages[path]?.footerLabel || "")) continue;
+    for (const [key, f] of Object.entries(next.footer)) {
+      const href = key.slice(key.lastIndexOf("|") + 1);
+      if (href === path) next.footer[key] = { ...f, label: cfg.footerLabel };
+    }
+  }
+  for (const [key, f] of Object.entries(next.footer)) {
+    if (f.label === (prevFooter[key]?.label || "")) continue;
+    const href = key.slice(key.lastIndexOf("|") + 1);
+    if (href in next.pages) next.pages[href].footerLabel = f.label;
+  }
+}
+
+const checkedDbs = new WeakMap();
+let settingsEnsured = false;
+
+function clampCount(value) {
+  const n = Math.round(Number(value));
+  return Number.isFinite(n) ? Math.min(MAX_CATEGORY_COUNT, Math.max(1, n)) : DEFAULT_CATEGORY_COUNT;
+}
+
+async function readSetting(env, key, fallback) {
+  await ensureSettings(env);
+  const row = await env.DB.prepare("SELECT value FROM settings WHERE key = ?").bind(key).first();
+  try { return row?.value ? JSON.parse(row.value) : fallback; } catch { return fallback; }
+}
+
+async function writeSetting(env, key, value) {
+  await ensureSettings(env);
+  await env.DB.prepare(
+    "INSERT INTO settings (key, value, updated_at) VALUES (?, ?, datetime('now')) ON CONFLICT(key) DO UPDATE SET value = excluded.value, updated_at = excluded.updated_at"
+  ).bind(key, JSON.stringify(value)).run();
+}
+
+export function normalizeTickerLines(value) {
+  const raw = Array.isArray(value) ? value : typeof value === "string" ? value.split(/\r?\n/) : [];
+  const lines = raw
+    .map((s) => String(s ?? "").replace(/\s+/g, " ").trim())
+    .filter(Boolean)
+    .slice(0, MAX_LINES)
+    .map((s) => s.slice(0, MAX_LINE_LENGTH));
+  return lines.length ? lines : DEFAULT_TICKER_LINES.slice();
+}
+
+export async function ensureSettings(env) {
+  // A Worker isolate talks to one D1 database; avoid repeating CREATE TABLE IF NOT EXISTS
+  // even when the D1 binding exposes a fresh proxy object on each request.
+  if (settingsEnsured || checkedDbs.has(env.DB)) return;
+  await env.DB.prepare(
+    "CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL, updated_at TEXT NOT NULL DEFAULT (datetime('now')))"
+  ).run();
+  await env.DB.prepare("INSERT OR IGNORE INTO settings (key, value) VALUES (?, ?)")
+    .bind(TICKER_KEY, JSON.stringify(DEFAULT_TICKER_LINES)).run();
+  checkedDbs.set(env.DB, true);
+  settingsEnsured = true;
+}
+
+// Returns the raw ticker lines (for the admin editor).
+export async function getRawTickerLines(env) {
+  await ensureSettings(env);
+  const saved = await readSetting(env, TICKER_KEY, null);
+  return Array.isArray(saved) && saved.length ? normalizeTickerLines(saved) : DEFAULT_TICKER_LINES.slice();
+}
+
+// Returns ticker lines with site placeholders resolved for public display.
+export async function getTickerLines(env) {
+  const site = await getSiteSettings(env);
+  return (await getRawTickerLines(env)).map((line) => interpolateSite(line, site));
+}
+
+export async function saveTickerLines(env, value) {
+  await ensureSettings(env);
+  const lines = normalizeTickerLines(value);
+  await writeSetting(env, TICKER_KEY, lines);
+  return lines;
+}
+
+export async function getCategorySettings(env) {
+  await ensureSettings(env);
+  const [{ results: rows }, saved] = await Promise.all([
+    env.DB.prepare("SELECT id, name, slug, parent_id FROM categories ORDER BY sort_order, name").all(),
+    readSetting(env, CATEGORY_SETTINGS_KEY, {}),
+  ]);
+  const categories = (rows || []).filter((c) => !c.parent_id);
+  const settings = {};
+  for (const c of categories) {
+    const entry = saved?.[c.slug] || {};
+    settings[c.slug] = {
+      name: c.name,
+      show: entry.show !== false,
+      count: clampCount(entry.count ?? DEFAULT_CATEGORY_COUNT),
+    };
+  }
+  return { categories, settings, allCategories: rows || [] };
+}
+
+export async function saveCategorySettings(env, incoming) {
+  const { categories } = await getCategorySettings(env);
+  const saved = await readSetting(env, CATEGORY_SETTINGS_KEY, {});
+  const validSlugs = new Set(categories.map((c) => c.slug));
+  const next = { ...(saved && typeof saved === "object" ? saved : {}) };
+  for (const [slug, cfg] of Object.entries(incoming || {})) {
+    if (!validSlugs.has(slug) || !cfg || typeof cfg !== "object") continue;
+    next[slug] = { show: cfg.show !== false, count: clampCount(cfg.count ?? DEFAULT_CATEGORY_COUNT) };
+  }
+  await writeSetting(env, CATEGORY_SETTINGS_KEY, next);
+  return (await getCategorySettings(env)).settings;
+}
+
+export async function getSiteSettings(env) {
+  const saved = await readSetting(env, SITE_SETTINGS_KEY, {});
+  return normalizeSiteSettings(saved);
+}
+
+const slugifyArea = (name) => String(name || "").toLowerCase().trim()
+  .replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
+
+export function normalizeAreas(value) {
+  if (!Array.isArray(value)) return COVERAGE_AREAS;
+  const seen = new Set();
+  const out = [];
+  for (const entry of value.slice(0, 20)) {
+    const name = cleanText(entry?.name, 80);
+    if (!name) continue;
+    const slug = slugifyArea(entry?.slug || name);
+    if (!slug || seen.has(slug)) continue;
+    seen.add(slug);
+    const blocks = [];
+    for (const b of (Array.isArray(entry?.blocks) ? entry.blocks : []).slice(0, 25)) {
+      const label = cleanText(Array.isArray(b) ? b[0] : b?.label, 80);
+      const detail = cleanText(Array.isArray(b) ? b[1] : b?.detail, 200);
+      if (label) blocks.push([label, detail]);
+    }
+    out.push({ name, slug, lead: cleanText(entry?.lead, 200), blocks });
+  }
+  return out.length ? out : COVERAGE_AREAS;
+}
+
+export async function getAreas(env) {
+  const saved = await readSetting(env, AREAS_KEY, null);
+  return normalizeAreas(saved);
+}
+
+export async function saveAreas(env, incoming) {
+  const next = normalizeAreas(incoming);
+  await writeSetting(env, AREAS_KEY, next);
+  return next;
+}
+
+export async function handleAdminAreas(request, env) {
+  const denied = await requireAdmin(request, env);
+  if (denied) return denied;
+  if (request.method === "GET") return json({ areas: await getAreas(env) });
+  if (request.method !== "PUT" && request.method !== "POST") return json({ error: "Method not allowed" }, 405);
+  let body;
+  try { body = await request.json(); } catch { return json({ error: "Invalid JSON" }, 400); }
+  if (!Array.isArray(body?.areas)) return json({ error: "Expected an areas array" }, 400);
+  return json({ areas: await saveAreas(env, body.areas) });
+}
+
+export async function saveSiteSettings(env, incoming) {
+  const next = normalizeSiteSettings(incoming);
+  await writeSetting(env, SITE_SETTINGS_KEY, Object.fromEntries(SITE_FIELDS.map((k) => [k, next[k]])));
+  return next;
+}
+
+export async function handleAdminSiteSettings(request, env) {
+  const denied = await requireAdmin(request, env);
+  if (denied) return denied;
+  if (request.method !== "PUT" && request.method !== "POST") return json({ error: "Method not allowed" }, 405);
+  let body;
+  try { body = await request.json(); } catch { return json({ error: "Invalid JSON" }, 400); }
+  if (!body || typeof body !== "object") return json({ error: "Expected a settings object" }, 400);
+  return json({ settings: await saveSiteSettings(env, body) });
+}
+
+export async function getPageSettings(env) {
+  const saved = await readSetting(env, PAGE_SETTINGS_KEY, {});
+  return normalizePageSettings(saved);
+}
+
+export async function savePageSettings(env, incoming) {
+  const prev = await getPageSettings(env);
+  const next = normalizePageSettings(incoming);
+  syncPageFooterLabels(next, prev);
+  await writeSetting(env, PAGE_SETTINGS_KEY, next);
+  return next;
+}
+
+export async function handleAdminPageSettings(request, env) {
+  const denied = await requireAdmin(request, env);
+  if (denied) return denied;
+  if (request.method !== "PUT" && request.method !== "POST") return json({ error: "Method not allowed" }, 405);
+  let body;
+  try { body = await request.json(); } catch { return json({ error: "Invalid JSON" }, 400); }
+  if (!body || typeof body !== "object") return json({ error: "Expected a settings object" }, 400);
+  return json({ settings: await savePageSettings(env, body) });
+}
+
+export async function handleAdminCategorySettings(request, env) {
+  const denied = await requireAdmin(request, env);
+  if (denied) return denied;
+  if (request.method !== "PUT" && request.method !== "POST") return json({ error: "Method not allowed" }, 405);
+  let body;
+  try { body = await request.json(); } catch { return json({ error: "Invalid JSON" }, 400); }
+  if (!body || !body.settings || typeof body.settings !== "object" || Array.isArray(body.settings)) {
+    return json({ error: "Expected a settings object" }, 400);
+  }
+  return json({ settings: await saveCategorySettings(env, body.settings) });
+}
+
+export async function handleAdminTicker(request, env) {
+  const denied = await requireAdmin(request, env);
+  if (denied) return denied;
+  if (request.method === "GET") return json({ lines: await getRawTickerLines(env) });
+  if (request.method !== "PUT" && request.method !== "POST") return json({ error: "Method not allowed" }, 405);
+  let body;
+  try { body = await request.json(); } catch { return json({ error: "Invalid JSON" }, 400); }
+  if (!body || (typeof body.lines !== "string" && !Array.isArray(body.lines))) {
+    return json({ error: "Expected a lines array or text" }, 400);
+  }
+  const saved = await saveTickerLines(env, body.lines);
+  const site = await getSiteSettings(env);
+  return json({ lines: saved.map((line) => interpolateSite(line, site)) });
+}

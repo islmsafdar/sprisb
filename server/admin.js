@@ -1,1 +1,93 @@
-Ly8gQWRtaW4gbW9kZXJhdGlvbiBlbmRwb2ludHMuIEFsbCBjYWxsZXJzIHBhc3MgdGhyb3VnaCByZXF1aXJlQWRtaW4oKSBpbiByb3V0ZXIuanMuCgppbXBvcnQgeyBqc29uIH0gZnJvbSAiLi9odHRwLmpzIjsKCmNvbnN0IFNUQVRVU0VTID0gWyJwZW5kaW5nIiwgImxpdmUiLCAic29sZCIsICJyZWplY3RlZCJdOwoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGdldEFkbWluU3RhdHMoZW52KSB7CiAgY29uc3QgeyByZXN1bHRzIH0gPSBhd2FpdCBlbnYuREIucHJlcGFyZSgiU0VMRUNUIHN0YXR1cywgQ09VTlQoKikgQVMgbiBGUk9NIGxpc3RpbmdzIEdST1VQIEJZIHN0YXR1cyIpLmFsbCgpOwogIGNvbnN0IGNvdW50cyA9IHsgcGVuZGluZzogMCwgbGl2ZTogMCwgc29sZDogMCwgcmVqZWN0ZWQ6IDAsIGFsbDogMCB9OwogIGZvciAoY29uc3Qgcm93IG9mIHJlc3VsdHMgfHwgW10pIHsKICAgIGlmIChyb3cuc3RhdHVzIGluIGNvdW50cykgY291bnRzW3Jvdy5zdGF0dXNdID0gcm93Lm47CiAgICBjb3VudHMuYWxsICs9IHJvdy5uOwogIH0KICByZXR1cm4gY291bnRzOwp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZ2V0QWRtaW5MaXN0aW5ncyhyZXF1ZXN0LCBlbnYpIHsKICBjb25zdCB1cmwgPSBuZXcgVVJMKHJlcXVlc3QudXJsKTsKICBjb25zdCBzdGF0dXMgPSB1cmwuc2VhcmNoUGFyYW1zLmdldCgic3RhdHVzIikgfHwgInBlbmRpbmciOwogIGlmIChzdGF0dXMgIT09ICJhbGwiICYmICFTVEFUVVNFUy5pbmNsdWRlcyhzdGF0dXMpKSByZXR1cm4ganNvbih7IGVycm9yOiAiSW52YWxpZCBzdGF0dXMiIH0sIDQwMCk7CiAgY29uc3QgcSA9ICh1cmwuc2VhcmNoUGFyYW1zLmdldCgicSIpIHx8ICIiKS50cmltKCkuc2xpY2UoMCwgODApOwogIGNvbnN0IHBhZ2UgPSBNYXRoLm1heCgxLCBNYXRoLm1pbigxMDAsIE51bWJlcih1cmwuc2VhcmNoUGFyYW1zLmdldCgicGFnZSIpKSB8fCAxKSk7CiAgY29uc3QgbGltaXQgPSA1MDsKCiAgY29uc3Qgd2hlcmUgPSBbXTsKICBjb25zdCBiaW5kcyA9IFtdOwogIGlmIChzdGF0dXMgIT09ICJhbGwiKSB7IHdoZXJlLnB1c2goInN0YXR1cyA9ID8iKTsgYmluZHMucHVzaChzdGF0dXMpOyB9CiAgaWYgKC9eIz9cZCskLy50ZXN0KHEpKSB7CiAgICB3aGVyZS5wdXNoKCJpZCA9ID8iKTsKICAgIGJpbmRzLnB1c2goTnVtYmVyKHEucmVwbGFjZSgiIyIsICIiKSkpOwogIH0gZWxzZSBpZiAocSkgewogICAgY29uc3QgbGlrZSA9IGAlJHtxLnJlcGxhY2UoL1slX1xcXS9nLCAiXFwkJiIpfSVgOwogICAgd2hlcmUucHVzaCgiKHRpdGxlIExJS0UgPyBFU0NBUEUgJ1xcJyBPUiBzZWxsZXJfbmFtZSBMSUtFID8gRVNDQVBFICdcXCcgT1Igc2VsbGVyX3Bob25lIExJS0UgPyBFU0NBUEUgJ1xcJyBPUiBjYXRlZ29yeSBMSUtFID8gRVNDQVBFICdcXCcpIik7CiAgICBiaW5kcy5wdXNoKGxpa2UsIGxpa2UsIGxpa2UsIGxpa2UpOwogIH0KICBjb25zdCBjbGF1c2UgPSB3aGVyZS5sZW5ndGggPyBgV0hFUkUgJHt3aGVyZS5qb2luKCIgQU5EICIpfWAgOiAiIjsKICBjb25zdCBbY291bnRSb3csIHsgcmVzdWx0cyB9XSA9IGF3YWl0IFByb21pc2UuYWxsKFsKICAgIGVudi5EQi5wcmVwYXJlKGBTRUxFQ1QgQ09VTlQoKikgQVMgbiBGUk9NIGxpc3RpbmdzICR7Y2xhdXNlfWApLmJpbmQoLi4uYmluZHMpLmZpcnN0KCksCiAgICBlbnYuREIucHJlcGFyZSgKICAgICAgYFNFTEVDVCAqIEZST00gbGlzdGluZ3MgJHtjbGF1c2V9IE9SREVSIEJZIGNyZWF0ZWRfYXQgREVTQyBMSU1JVCA/IE9GRlNFVCA/YAogICAgKS5iaW5kKC4uLmJpbmRzLCBsaW1pdCwgKHBhZ2UgLSAxKSAqIGxpbWl0KS5hbGwoKSwKICBdKTsKICBjb25zdCB0b3RhbCA9IGNvdW50Um93Py5uIHx8IDA7CgogIGxldCBpbWFnZXNCeUxpc3RpbmcgPSB7fTsKICBjb25zdCBpZHMgPSAocmVzdWx0cyB8fCBbXSkubWFwKChyKSA9PiByLmlkKTsKICBpZiAoaWRzLmxlbmd0aCkgewogICAgY29uc3QgcGggPSBpZHMubWFwKCgpID0+ICI/Iikuam9pbigiLCIpOwogICAgY29uc3QgeyByZXN1bHRzOiBpbWdzIH0gPSBhd2FpdCBlbnYuREIucHJlcGFyZSgKICAgICAgYFNFTEVDVCBsaXN0aW5nX2lkLCByMl9rZXksIHRodW1iX2tleSwgcG9zaXRpb24gRlJPTSBpbWFnZXMgV0hFUkUgbGlzdGluZ19pZCBJTiAoJHtwaH0pIE9SREVSIEJZIHBvc2l0aW9uYAogICAgKS5iaW5kKC4uLmlkcykuYWxsKCk7CiAgICBmb3IgKGNvbnN0IGltZyBvZiBpbWdzIHx8IFtdKSB7CiAgICAgIChpbWFnZXNCeUxpc3RpbmdbaW1nLmxpc3RpbmdfaWRdIHx8PSBbXSkucHVzaCh7CiAgICAgICAgdXJsOiBgL2ltZy8ke2ltZy5yMl9rZXl9YCwKICAgICAgICB0aHVtYjogYC9pbWcvJHtpbWcudGh1bWJfa2V5fWAsCiAgICAgIH0pOwogICAgfQogIH0KCiAgY29uc3QgaXRlbXMgPSAocmVzdWx0cyB8fCBbXSkubWFwKChyKSA9PiAoeyAuLi5yLCBpbWFnZXM6IGltYWdlc0J5TGlzdGluZ1tyLmlkXSB8fCBbXSB9KSk7CiAgcmV0dXJuIGpzb24oeyBpdGVtcywgY291bnRzOiBhd2FpdCBnZXRBZG1pblN0YXRzKGVudiksIHBhZ2UsIHRvdGFsLCBwYWdlczogTWF0aC5jZWlsKHRvdGFsIC8gbGltaXQpIH0pOwp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gdXBkYXRlTGlzdGluZyhyZXF1ZXN0LCBlbnYsIGlkKSB7CiAgY29uc3QgbnVtSWQgPSBOdW1iZXIoaWQpOwogIGlmICghTnVtYmVyLmlzSW50ZWdlcihudW1JZCkgfHwgbnVtSWQgPD0gMCkgcmV0dXJuIGpzb24oeyBlcnJvcjogIkludmFsaWQgbGlzdGluZyBJRCIgfSwgNDAwKTsKICBsZXQgYm9keTsKICB0cnkgeyBib2R5ID0gYXdhaXQgcmVxdWVzdC5qc29uKCk7IH0gY2F0Y2ggeyByZXR1cm4ganNvbih7IGVycm9yOiAiSW52YWxpZCByZXF1ZXN0IiB9LCA0MDApOyB9CiAgaWYgKCFib2R5LnN0YXR1cyAmJiBib2R5LmZlYXR1cmVkID09PSB1bmRlZmluZWQpIHJldHVybiBqc29uKHsgZXJyb3I6ICJOb3RoaW5nIHRvIHVwZGF0ZSIgfSwgNDAwKTsKICBpZiAoYm9keS5zdGF0dXMgJiYgIVNUQVRVU0VTLmluY2x1ZGVzKGJvZHkuc3RhdHVzKSkgcmV0dXJuIGpzb24oeyBlcnJvcjogIkludmFsaWQgc3RhdHVzIiB9LCA0MDApOwoKICBjb25zdCBzZXRzID0gW107CiAgY29uc3QgYmluZHMgPSBbXTsKICBpZiAoYm9keS5zdGF0dXMpIHsgc2V0cy5wdXNoKCJzdGF0dXMgPSA/Iik7IGJpbmRzLnB1c2goYm9keS5zdGF0dXMpOyB9CiAgaWYgKGJvZHkuZmVhdHVyZWQgIT09IHVuZGVmaW5lZCkgeyBzZXRzLnB1c2goImZlYXR1cmVkID0gPyIpOyBiaW5kcy5wdXNoKGJvZHkuZmVhdHVyZWQgPyAxIDogMCk7IH0KICBiaW5kcy5wdXNoKG51bUlkKTsKCiAgY29uc3QgcmVzID0gYXdhaXQgZW52LkRCLnByZXBhcmUoYFVQREFURSBsaXN0aW5ncyBTRVQgJHtzZXRzLmpvaW4oIiwgIil9LCB1cGRhdGVkX2F0ID0gZGF0ZXRpbWUoJ25vdycpIFdIRVJFIGlkID0gP2ApCiAgICAuYmluZCguLi5iaW5kcykucnVuKCk7CiAgcmV0dXJuIHJlcy5tZXRhPy5jaGFuZ2VzID8ganNvbih7IG9rOiB0cnVlLCBjb3VudHM6IGF3YWl0IGdldEFkbWluU3RhdHMoZW52KSB9KSA6IGpzb24oeyBlcnJvcjogIkxpc3Rpbmcgbm90IGZvdW5kIiB9LCA0MDQpOwp9CgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZGVsZXRlTGlzdGluZyhlbnYsIGlkKSB7CiAgY29uc3QgbnVtSWQgPSBOdW1iZXIoaWQpOwogIGlmICghTnVtYmVyLmlzSW50ZWdlcihudW1JZCkgfHwgbnVtSWQgPD0gMCkgcmV0dXJuIGpzb24oeyBlcnJvcjogIkludmFsaWQgbGlzdGluZyBJRCIgfSwgNDAwKTsKICBjb25zdCB7IHJlc3VsdHM6IGltYWdlcyB9ID0gYXdhaXQgZW52LkRCLnByZXBhcmUoIlNFTEVDVCByMl9rZXksIHRodW1iX2tleSBGUk9NIGltYWdlcyBXSEVSRSBsaXN0aW5nX2lkID0gPyIpLmJpbmQobnVtSWQpLmFsbCgpOwogIGNvbnN0IHJlcyA9IGF3YWl0IGVudi5EQi5wcmVwYXJlKCJERUxFVEUgRlJPTSBsaXN0aW5ncyBXSEVSRSBpZCA9ID8iKS5iaW5kKG51bUlkKS5ydW4oKTsKICBpZiAoIXJlcy5tZXRhPy5jaGFuZ2VzKSByZXR1cm4ganNvbih7IGVycm9yOiAiTGlzdGluZyBub3QgZm91bmQiIH0sIDQwNCk7CgogIGNvbnN0IGtleXMgPSBpbWFnZXMuZmxhdE1hcCgoaSkgPT4gW2kucjJfa2V5LCBpLnRodW1iX2tleV0pOwogIGZvciAoY29uc3Qga2V5IG9mIGtleXMpIGlmIChrZXkpIGF3YWl0IGVudi5CVUNLRVQuZGVsZXRlKGtleSk7CiAgcmV0dXJuIGpzb24oeyBvazogdHJ1ZSwgZGVsZXRlZEltYWdlczoga2V5cy5sZW5ndGgsIGNvdW50czogYXdhaXQgZ2V0QWRtaW5TdGF0cyhlbnYpIH0pOwp9Cg==
+// Admin moderation endpoints. All callers pass through requireAdmin() in router.js.
+
+import { json } from "./http.js";
+
+const STATUSES = ["pending", "live", "sold", "rejected"];
+
+export async function getAdminStats(env) {
+  const { results } = await env.DB.prepare("SELECT status, COUNT(*) AS n FROM listings GROUP BY status").all();
+  const counts = { pending: 0, live: 0, sold: 0, rejected: 0, all: 0 };
+  for (const row of results || []) {
+    if (row.status in counts) counts[row.status] = row.n;
+    counts.all += row.n;
+  }
+  return counts;
+}
+
+export async function getAdminListings(request, env) {
+  const url = new URL(request.url);
+  const status = url.searchParams.get("status") || "pending";
+  if (status !== "all" && !STATUSES.includes(status)) return json({ error: "Invalid status" }, 400);
+  const q = (url.searchParams.get("q") || "").trim().slice(0, 80);
+  const page = Math.max(1, Math.min(100, Number(url.searchParams.get("page")) || 1));
+  const limit = 50;
+
+  const where = [];
+  const binds = [];
+  if (status !== "all") { where.push("status = ?"); binds.push(status); }
+  if (/^#?\d+$/.test(q)) {
+    where.push("id = ?");
+    binds.push(Number(q.replace("#", "")));
+  } else if (q) {
+    const like = `%${q.replace(/[%_\\]/g, "\\$&")}%`;
+    where.push("(title LIKE ? ESCAPE '\\' OR seller_name LIKE ? ESCAPE '\\' OR seller_phone LIKE ? ESCAPE '\\' OR category LIKE ? ESCAPE '\\')");
+    binds.push(like, like, like, like);
+  }
+  const clause = where.length ? `WHERE ${where.join(" AND ")}` : "";
+  const [countRow, { results }] = await Promise.all([
+    env.DB.prepare(`SELECT COUNT(*) AS n FROM listings ${clause}`).bind(...binds).first(),
+    env.DB.prepare(
+      `SELECT * FROM listings ${clause} ORDER BY created_at DESC LIMIT ? OFFSET ?`
+    ).bind(...binds, limit, (page - 1) * limit).all(),
+  ]);
+  const total = countRow?.n || 0;
+
+  let imagesByListing = {};
+  const ids = (results || []).map((r) => r.id);
+  if (ids.length) {
+    const ph = ids.map(() => "?").join(",");
+    const { results: imgs } = await env.DB.prepare(
+      `SELECT listing_id, r2_key, thumb_key, position FROM images WHERE listing_id IN (${ph}) ORDER BY position`
+    ).bind(...ids).all();
+    for (const img of imgs || []) {
+      (imagesByListing[img.listing_id] ||= []).push({
+        url: `/img/${img.r2_key}`,
+        thumb: `/img/${img.thumb_key}`,
+      });
+    }
+  }
+
+  const items = (results || []).map((r) => ({ ...r, images: imagesByListing[r.id] || [] }));
+  return json({ items, counts: await getAdminStats(env), page, total, pages: Math.ceil(total / limit) });
+}
+
+export async function updateListing(request, env, id) {
+  const numId = Number(id);
+  if (!Number.isInteger(numId) || numId <= 0) return json({ error: "Invalid listing ID" }, 400);
+  let body;
+  try { body = await request.json(); } catch { return json({ error: "Invalid request" }, 400); }
+  if (!body.status && body.featured === undefined) return json({ error: "Nothing to update" }, 400);
+  if (body.status && !STATUSES.includes(body.status)) return json({ error: "Invalid status" }, 400);
+
+  const sets = [];
+  const binds = [];
+  if (body.status) { sets.push("status = ?"); binds.push(body.status); }
+  if (body.featured !== undefined) { sets.push("featured = ?"); binds.push(body.featured ? 1 : 0); }
+  binds.push(numId);
+
+  const res = await env.DB.prepare(`UPDATE listings SET ${sets.join(", ")}, updated_at = datetime('now') WHERE id = ?`)
+    .bind(...binds).run();
+  return res.meta?.changes ? json({ ok: true, counts: await getAdminStats(env) }) : json({ error: "Listing not found" }, 404);
+}
+
+export async function deleteListing(env, id) {
+  const numId = Number(id);
+  if (!Number.isInteger(numId) || numId <= 0) return json({ error: "Invalid listing ID" }, 400);
+  const { results: images } = await env.DB.prepare("SELECT r2_key, thumb_key FROM images WHERE listing_id = ?").bind(numId).all();
+  const res = await env.DB.prepare("DELETE FROM listings WHERE id = ?").bind(numId).run();
+  if (!res.meta?.changes) return json({ error: "Listing not found" }, 404);
+
+  const keys = images.flatMap((i) => [i.r2_key, i.thumb_key]);
+  for (const key of keys) if (key) await env.BUCKET.delete(key);
+  return json({ ok: true, deletedImages: keys.length, counts: await getAdminStats(env) });
+}

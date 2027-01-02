@@ -1,1 +1,30 @@
-Ly8gU2hhcmVkIEFQSSBjbGllbnQuCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBhcGlGZXRjaChwYXRoLCBvcHRpb25zID0ge30pIHsKICBjb25zdCByZXMgPSBhd2FpdCBmZXRjaChwYXRoLCBvcHRpb25zKTsKICBsZXQgZGF0YTsKICB0cnkgeyBkYXRhID0gYXdhaXQgcmVzLmpzb24oKTsgfSBjYXRjaCB7IGRhdGEgPSB7fTsgfQogIGlmIChyZXMuc3RhdHVzID09PSA0MDEgJiYgcGF0aC5zdGFydHNXaXRoKCIvYXBpL2FkbWluLyIpICYmIHBhdGggIT09ICIvYXBpL2FkbWluL2xvZ2luIikgewogICAgd2luZG93LmxvY2F0aW9uLmhyZWYgPSAiL2FkbWluIjsKICAgIHRocm93IG5ldyBFcnJvcigiU2Vzc2lvbiBleHBpcmVkLiBQbGVhc2Ugc2lnbiBpbiBhZ2Fpbi4iKTsKICB9CiAgaWYgKCFyZXMub2spIHRocm93IG5ldyBFcnJvcihkYXRhLmVycm9yIHx8IGBSZXF1ZXN0IGZhaWxlZCAoJHtyZXMuc3RhdHVzfSlgKTsKICByZXR1cm4gZGF0YTsKfQoKLy8gRmV0Y2ggZXZlcnkgcGFnZSBvZiBsaXZlIGxpc3RpbmdzIHNvIGhvbWVwYWdlIHNlY3Rpb25zIGFuZCBwcmljZSBndWlkZXMKLy8gbmV2ZXIgc2lsZW50bHkgaWdub3JlIG9sZGVyIHN0b2NrLgpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZmV0Y2hBbGxMaXN0aW5ncyhwYXJhbXMgPSAiIikgewogIGNvbnN0IGJhc2UgPSBuZXcgVVJMU2VhcmNoUGFyYW1zKHBhcmFtcyk7CiAgYmFzZS5zZXQoInNpemUiLCAiMTIwIik7CiAgbGV0IGl0ZW1zID0gW107CiAgbGV0IHRvdGFsID0gMDsKICBmb3IgKGxldCBwYWdlID0gMTsgcGFnZSA8PSA1MDA7IHBhZ2UrKykgewogICAgY29uc3QgcSA9IG5ldyBVUkxTZWFyY2hQYXJhbXMoYmFzZSk7CiAgICBxLnNldCgicGFnZSIsIFN0cmluZyhwYWdlKSk7CiAgICBjb25zdCBkYXRhID0gYXdhaXQgYXBpRmV0Y2goYC9hcGkvbGlzdGluZ3M/JHtxLnRvU3RyaW5nKCl9YCk7CiAgICBpdGVtcyA9IGl0ZW1zLmNvbmNhdChkYXRhLml0ZW1zIHx8IFtdKTsKICAgIHRvdGFsID0gZGF0YS50b3RhbCB8fCAwOwogICAgaWYgKGl0ZW1zLmxlbmd0aCA+PSB0b3RhbCB8fCAhKGRhdGEuaXRlbXMgfHwgW10pLmxlbmd0aCkgYnJlYWs7CiAgfQogIHJldHVybiB7IGl0ZW1zLCB0b3RhbCB9Owp9Cg==
+// Shared API client.
+export async function apiFetch(path, options = {}) {
+  const res = await fetch(path, options);
+  let data;
+  try { data = await res.json(); } catch { data = {}; }
+  if (res.status === 401 && path.startsWith("/api/admin/") && path !== "/api/admin/login") {
+    window.location.href = "/admin";
+    throw new Error("Session expired. Please sign in again.");
+  }
+  if (!res.ok) throw new Error(data.error || `Request failed (${res.status})`);
+  return data;
+}
+
+// Fetch every page of live listings so homepage sections and price guides
+// never silently ignore older stock.
+export async function fetchAllListings(params = "") {
+  const base = new URLSearchParams(params);
+  base.set("size", "120");
+  let items = [];
+  let total = 0;
+  for (let page = 1; page <= 500; page++) {
+    const q = new URLSearchParams(base);
+    q.set("page", String(page));
+    const data = await apiFetch(`/api/listings?${q.toString()}`);
+    items = items.concat(data.items || []);
+    total = data.total || 0;
+    if (items.length >= total || !(data.items || []).length) break;
+  }
+  return { items, total };
+}
