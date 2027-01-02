@@ -159,14 +159,28 @@ async function loadSections() {
 }
 
 function go(overrides = {}) {
-  const next = new URLSearchParams();
+  const next = activeParams();
+  next.delete("page");
   if (form) for (const [k, v] of new FormData(form)) if (v) next.set(k, String(v));
-  for (const [k, v] of Object.entries(overrides)) next.set(k, v);
+  for (const [k, v] of Object.entries(overrides)) {
+    if (v === null || v === undefined || v === "") next.delete(k);
+    else next.set(k, String(v));
+  }
   const qs = next.toString();
   history.pushState({}, "", "/buy" + (qs ? "?" + qs : ""));
   load();
   loadSections();
 }
+
+// Quick filter chips are mutually exclusive condition/price filters.
+// Intercept them so filtering updates in place without a full page reload (no jump to top).
+document.getElementById("filter-chips")?.addEventListener("click", (e) => {
+  const chip = e.target.closest("a.chip");
+  if (!chip || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  e.preventDefault();
+  const cp = new URLSearchParams((chip.getAttribute("href") || "").split("?")[1] || "");
+  go({ condition: null, max: null, ...Object.fromEntries(cp) });
+});
 
 if (form) form.addEventListener("submit", (e) => { e.preventDefault(); go(); });
 // A single popstate handler routes to the latest home view (home.js is re-imported on each /buy visit).
