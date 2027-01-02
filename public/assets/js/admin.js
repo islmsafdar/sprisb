@@ -80,7 +80,7 @@ const tickerStatus = document.getElementById("ticker-status");
 
 async function loadTickerText() {
   try {
-    const { lines } = await apiFetch("/api/ticker");
+    const { lines } = await apiFetch("/api/admin/ticker");
     tickerInput.value = (lines || []).join("\n");
   } catch (err) {
     tickerStatus.textContent = `Could not load ticker: ${err.message}`;
@@ -165,6 +165,7 @@ const siteFields = {
   hours: document.getElementById("site-hours-input"),
   pickupArea: document.getElementById("site-pickup-input"),
   footerTagline: document.getElementById("site-footer-tagline-input"),
+  whatsappMessage: document.getElementById("site-wa-message-input"),
 };
 const siteSave = document.getElementById("site-settings-save-btn");
 const siteStatus = document.getElementById("site-settings-status");

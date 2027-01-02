@@ -1,14 +1,22 @@
-// Admin-editable site settings (news ticker) stored in D1.
+// Admin-editable site settings (ticker, categories, site identity, page SEO) stored in D1.
 import { json } from "./http.js";
 import { requireAdmin } from "./auth.js";
 
+// Legacy placeholders/numbers are migrated dynamically at render time so old saved
+// settings and ticker lines follow the admin's current branding and contact details.
+const LEGACY_BRAND = "Company" + "Name";
+const LEGACY_PHONE = "0304 " + "3536659";
+const LEGACY_WA = "9230" + "43536659";
+const HELP_MESSAGE = "Assalam o Alaikum! I have a question.";
+const SELL_MESSAGE = "Assalam o Alaikum! I want to sell an item to you. Can you give me a price?";
+
 export const DEFAULT_TICKER_LINES = [
-  "Free pickup across Islamabad & Rawalpindi",
+  "Free pickup across {{serviceArea}}",
   "Same-day cash offers",
   "15-day checking warranty on eligible stock",
   "Free ad posting — no account needed",
   "New stock added daily",
-  "Call or WhatsApp 0304 3536659",
+  "Call or WhatsApp {{contactPhone}}",
 ];
 
 const TICKER_KEY = "ticker_lines";
@@ -21,13 +29,13 @@ const MAX_LINES = 12;
 const MAX_LINE_LENGTH = 140;
 
 export const DEFAULT_SITE_SETTINGS = {
-  siteName: "CompanyName",
+  siteName: "Local Used Goods",
   tagline: "Buy · Sell · Free pickup",
-  contactPhone: "0304 3536659",
+  contactPhone: "",
   hours: "9 AM – 9 PM, seven days a week",
-  pickupArea: "Free pickup across Islamabad & Rawalpindi",
-  footerTagline: "We buy your used goods for cash and sell quality used & new goods — Islamabad & Rawalpindi.",
-  whatsappMessage: "Assalam o Alaikum! I have a question.",
+  pickupArea: "Free local pickup and delivery",
+  footerTagline: "We buy your used goods for cash and sell quality used & new goods.",
+  whatsappMessage: HELP_MESSAGE,
 };
 
 const SITE_FIELDS = Object.keys(DEFAULT_SITE_SETTINGS);
@@ -58,8 +66,64 @@ export const PAGE_LIST = [
   ["/llms-full.txt", "Full reference (llms-full.txt)"],
 ];
 
+export const PAGE_PATH_SET = new Set(PAGE_LIST.map(([p]) => p));
 const PAGE_FIELDS = ["title", "description", "tags", "image", "footerLabel"];
 const cleanText = (v, max = 300) => String(v ?? "").replace(/\s+/g, " ").trim().slice(0, max);
+
+export function normalizeSiteSettings(incoming) {
+  const out = {};
+  for (const key of SITE_FIELDS) {
+    const value = cleanText(incoming?.[key], 160);
+    out[key] = value || DEFAULT_SITE_SETTINGS[key];
+  }
+  let digits = out.contactPhone.replace(/\D/g, "");
+  if (digits.startsWith("03") && digits.length === 11) digits = "92" + digits.slice(1);
+  if (digits.length < 7 || digits.length > 15) digits = "";
+  const serviceArea = out.pickupArea.replace(/^free\s+(?:doorstep\s+)?pickup\s+(?:across|in|within|for)\s+/i, "").trim() || out.pickupArea;
+  const waUrl = (text) => digits ? `https://wa.me/${digits}?text=${encodeURIComponent(text)}` : "/contact";
+  return {
+    ...out,
+    phoneIntl: digits ? "+" + digits : "",
+    whatsappDigits: digits,
+    serviceArea,
+    waUrl: waUrl(out.whatsappMessage),
+    waHelpUrl: waUrl(HELP_MESSAGE),
+    waSellUrl: waUrl(SELL_MESSAGE),
+  };
+}
+
+// Replace admin-controlled placeholders (and legacy hardcoded values) in any text.
+export function interpolateSite(value, settings) {
+  const s = settings || normalizeSiteSettings({});
+  const map = {
+    siteName: s.siteName,
+    tagline: s.tagline,
+    contactPhone: s.contactPhone,
+    phoneIntl: s.phoneIntl,
+    whatsappDigits: s.whatsappDigits,
+    whatsappMessage: s.whatsappMessage,
+    hours: s.hours,
+    pickupArea: s.pickupArea,
+    serviceArea: s.serviceArea,
+    footerTagline: s.footerTagline,
+    waUrl: s.waUrl,
+    waHelpUrl: s.waHelpUrl,
+    waSellUrl: s.waSellUrl,
+  };
+  let text = String(value ?? "").replace(/\{\{\s*([a-zA-Z0-9_]+)\s*\}\}/g, (m, k) =>
+    k in map ? String(map[k] ?? "") : m
+  );
+  text = text.split(LEGACY_BRAND).join(s.siteName);
+  if (s.contactPhone) {
+    text = text.split(LEGACY_PHONE).join(s.contactPhone);
+    text = text.split(LEGACY_PHONE.replace(" ", "")).join(s.contactPhone);
+  }
+  if (s.whatsappDigits) {
+    text = text.split(LEGACY_WA).join(s.whatsappDigits);
+    text = text.split("+" + LEGACY_WA).join(s.phoneIntl);
+  }
+  return text;
+}
 
 export function normalizePageSettings(incoming) {
   const src = incoming && typeof incoming === "object" ? incoming : {};
@@ -80,17 +144,25 @@ export function normalizePageSettings(incoming) {
   return { pages, footer };
 }
 
-export function normalizeSiteSettings(incoming) {
-  const out = {};
-  for (const key of SITE_FIELDS) {
-    const value = String(incoming?.[key] ?? "").replace(/\s+/g, " ").trim().slice(0, 160);
-    out[key] = value || DEFAULT_SITE_SETTINGS[key];
+// Keep the "Custom footer link label" field of Update Pages and the footer link
+// manager in sync so either editor reflects the same label everywhere.
+function syncPageFooterLabels(next, prev) {
+  const prevPages = prev?.pages || {};
+  const prevFooter = prev?.footer || {};
+  for (const [path, cfg] of Object.entries(next.pages)) {
+    if (cfg.footerLabel === (prevPages[path]?.footerLabel || "")) continue;
+    for (const [key, f] of Object.entries(next.footer)) {
+      const href = key.slice(key.lastIndexOf("|") + 1);
+      if (href === path) next.footer[key] = { ...f, label: cfg.footerLabel };
+    }
   }
-  let digits = out.contactPhone.replace(/\D/g, "");
-  if (digits.startsWith("03") && digits.length === 11) digits = "92" + digits.slice(1);
-  if (!digits) digits = "923043536659";
-  return { ...out, phoneIntl: "+" + digits, whatsappDigits: digits };
+  for (const [key, f] of Object.entries(next.footer)) {
+    if (f.label === (prevFooter[key]?.label || "")) continue;
+    const href = key.slice(key.lastIndexOf("|") + 1);
+    if (href in next.pages) next.pages[href].footerLabel = f.label;
+  }
 }
+
 const checkedDbs = new WeakMap();
 
 function clampCount(value) {
@@ -131,10 +203,17 @@ export async function ensureSettings(env) {
   checkedDbs.set(env.DB, true);
 }
 
-export async function getTickerLines(env) {
+// Returns the raw ticker lines (for the admin editor).
+export async function getRawTickerLines(env) {
   await ensureSettings(env);
   const saved = await readSetting(env, TICKER_KEY, null);
   return Array.isArray(saved) && saved.length ? normalizeTickerLines(saved) : DEFAULT_TICKER_LINES.slice();
+}
+
+// Returns ticker lines with site placeholders resolved for public display.
+export async function getTickerLines(env) {
+  const site = await getSiteSettings(env);
+  return (await getRawTickerLines(env)).map((line) => interpolateSite(line, site));
 }
 
 export async function saveTickerLines(env, value) {
@@ -202,7 +281,9 @@ export async function getPageSettings(env) {
 }
 
 export async function savePageSettings(env, incoming) {
+  const prev = await getPageSettings(env);
   const next = normalizePageSettings(incoming);
+  syncPageFooterLabels(next, prev);
   await writeSetting(env, PAGE_SETTINGS_KEY, next);
   return next;
 }
@@ -232,11 +313,14 @@ export async function handleAdminCategorySettings(request, env) {
 export async function handleAdminTicker(request, env) {
   const denied = await requireAdmin(request, env);
   if (denied) return denied;
+  if (request.method === "GET") return json({ lines: await getRawTickerLines(env) });
   if (request.method !== "PUT" && request.method !== "POST") return json({ error: "Method not allowed" }, 405);
   let body;
   try { body = await request.json(); } catch { return json({ error: "Invalid JSON" }, 400); }
   if (!body || (typeof body.lines !== "string" && !Array.isArray(body.lines))) {
     return json({ error: "Expected a lines array or text" }, 400);
   }
-  return json({ lines: await saveTickerLines(env, body.lines) });
+  const saved = await saveTickerLines(env, body.lines);
+  const site = await getSiteSettings(env);
+  return json({ lines: saved.map((line) => interpolateSite(line, site)) });
 }

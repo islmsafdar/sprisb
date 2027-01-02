@@ -3,9 +3,13 @@ import { initLayout } from "./layout.js";
 import { categories, escapeHtml, fillStaticIcons, formatPrice, listingCard } from "./ui.js";
 import { icon } from "./icons.js";
 import { apiFetch } from "./api.js";
+import { getSiteSettings, applySiteToDom } from "./site.js";
 
 const WA_BASE = "https://wa.me/";
-const WA_FALLBACK = "923043536659";
+const siteWaHref = (text) => {
+  const digits = getSiteSettings().whatsappDigits;
+  return digits ? `${WA_BASE}${digits}?text=${encodeURIComponent(text)}` : "/contact";
+};
 
 function categorySlug(name) {
   return categories.find((c) => c.name.toLowerCase() === String(name || "").toLowerCase())?.slug || "all";
@@ -36,16 +40,19 @@ export async function renderProductPage(root, item) {
       </main><div data-chrome="bottom"></div>`;
     initLayout();
     fillStaticIcons(root);
-    document.title = "Listing not found | CompanyName";
+    document.title = `Listing not found | ${getSiteSettings().siteName}`;
     return;
   }
 
   const esc = escapeHtml;
+  const site = getSiteSettings();
   const waDigits = String(item.whatsapp || item.seller_phone || "").replace(/\D/g, "");
-  const waNumber = /^92\d{9}$/.test(waDigits) ? waDigits : /^3\d{9}$/.test(waDigits) ? "92" + waDigits : WA_FALLBACK;
-  const waHref = `${WA_BASE}${waNumber}?text=${encodeURIComponent(`Assalam o Alaikum! Is "${item.title}" still available?`)}`;
+  const waNumber = /^92\d{9}$/.test(waDigits) ? waDigits : /^3\d{9}$/.test(waDigits) ? "92" + waDigits : "";
+  const waHref = waNumber
+    ? `${WA_BASE}${waNumber}?text=${encodeURIComponent(`Assalam o Alaikum! Is "${item.title}" still available?`)}`
+    : site.waUrl;
   const phoneDigits = String(item.seller_phone || "").replace(/[^+\d]/g, "");
-  const callHref = phoneDigits ? `tel:${phoneDigits}` : "tel:+923043536659";
+  const callHref = phoneDigits ? `tel:${phoneDigits}` : site.telUrl;
   const location = [item.area, item.city].filter(Boolean).join(", ");
   const catHref = `/buy/${categorySlug(item.category)}`;
   const condition = ["New", "Like New", "Good Used", "For Parts / Repair"].includes(item.condition) ? item.condition : "Good Used";
@@ -76,7 +83,7 @@ export async function renderProductPage(root, item) {
             <span class="badge-kicker detail-condition">${esc(condition)}</span>
             <h1>${esc(item.title)}</h1>
             <p class="detail-price">${esc(formatPrice(item.price, item.currency || "Rs"))}</p>
-            <p class="detail-location">${icon("pin", 14)}<span>${esc(location || "Islamabad &amp; Rawalpindi")}</span><span class="dot-sep">·</span><a href="${catHref}">${esc(item.category)}</a></p>
+            <p class="detail-location">${icon("pin", 14)}<span>${esc(location || "{{serviceArea}}")}</span><span class="dot-sep">·</span><a href="${catHref}">${esc(item.category)}</a></p>
             ${item.seller_name ? `<p class="detail-seller">Listed by <strong>${esc(item.seller_name)}</strong></p>` : ""}
             <div class="detail-actions">
               <a class="btn btn-success" href="${waHref}" target="_blank" rel="noopener">${icon("whatsapp", 20)} WhatsApp seller</a>
@@ -94,13 +101,14 @@ export async function renderProductPage(root, item) {
           <div class="detail-help">
             <span class="eyebrow">Need help?</span>
             <p>Our team can help arrange viewing, delivery or find a similar item.</p>
-            <a class="btn btn-outline" href="${WA_BASE}${WA_FALLBACK}?text=${encodeURIComponent(`Assalam o Alaikum! I have a question about "${item.title}".`)}" target="_blank" rel="noopener">Message CompanyName</a>
+            <a class="btn btn-outline" href="${siteWaHref(`Assalam o Alaikum! I have a question about "${item.title}".`)}" target="_blank" rel="noopener">Message {{siteName}}</a>
           </div>
         </aside>
       </div>
       ${related.length ? `<section class="detail-related"><div class="section-head"><h2>More in ${esc(item.category)}</h2><a class="section-link" href="${catHref}">See all ${icon("arrowRight", 14)}</a></div><div class="grid">${related.map((i) => listingCard(i, { showCategory: false })).join("")}</div></section>` : ""}
     </main><div data-chrome="bottom"></div>`;
 
+  applySiteToDom(root);
   initLayout();
   fillStaticIcons(root);
 
@@ -116,9 +124,9 @@ export async function renderProductPage(root, item) {
     "@context": "https://schema.org",
     "@graph": [
       { "@type": "BreadcrumbList", itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${location.origin}/buy` },
-        { "@type": "ListItem", position: 2, name: item.category, item: `${location.origin}${catHref}` },
-        { "@type": "ListItem", position: 3, name: item.title, item: `${location.origin}/listing/${encodeURIComponent(item.slug)}` },
+        { "@type": "ListItem", position: 1, name: "Home", item: `${window.location.origin}/buy` },
+        { "@type": "ListItem", position: 2, name: item.category, item: `${window.location.origin}${catHref}` },
+        { "@type": "ListItem", position: 3, name: item.title, item: `${window.location.origin}/listing/${encodeURIComponent(item.slug)}` },
       ] },
       { "@type": "Product", name: item.title, description: (item.description || "").slice(0, 155),
         image: (item.images || []).map((i) => i.url || i.thumb).filter(Boolean), category: item.category,

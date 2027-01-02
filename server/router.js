@@ -4,7 +4,11 @@ import { handleAdminLogin, handleAdminLogout, requireAdmin } from "./auth.js";
 import { getListings, getListingBySlug, createListing } from "./listings.js";
 import { getAdminListings, updateListing, deleteListing } from "./admin.js";
 import { ensureSeeded } from "./seed.js";
-import { getTickerLines, handleAdminTicker, getCategorySettings, handleAdminCategorySettings, getSiteSettings, handleAdminSiteSettings, getPageSettings, handleAdminPageSettings } from "./settings.js";
+import {
+  getTickerLines, handleAdminTicker, getCategorySettings, handleAdminCategorySettings,
+  getSiteSettings, handleAdminSiteSettings, getPageSettings, handleAdminPageSettings,
+  interpolateSite,
+} from "./settings.js";
 
 const STATIC_CACHE = "public, max-age=3600";
 
@@ -23,16 +27,39 @@ async function fetchAsset(env, request, path) {
   return res;
 }
 
-function appShell({ title, description = "", head = "", status = 200 } = {}) {
-  const t = escapeHtml(title || "CompanyName — Buy & Sell Used Goods in Islamabad & Rawalpindi");
-  const d = escapeHtml(description || "Buy and sell used appliances, electronics and furniture in Islamabad & Rawalpindi. Free ad posting, no account needed.");
+// Apply admin-editable SEO (Update Pages) and site identity to server-rendered HTML.
+function applySeoToHtml(text, cfg, site, fallbackTitle = "") {
+  const title = interpolateSite(cfg?.title || fallbackTitle || `Buy & Sell Used Goods | ${site.siteName}`, site);
+  const description = interpolateSite(cfg?.description || site.footerTagline, site);
+  let out = text.replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(title)}</title>`);
+  if (/<meta name="description"/i.test(out)) {
+    out = out.replace(/<meta name="description"[^>]*>/i, `<meta name="description" content="${escapeHtml(description)}">`);
+  } else {
+    out = out.replace("</head>", `  <meta name="description" content="${escapeHtml(description)}">\n</head>`);
+  }
+  const extras = [];
+  if (cfg?.tags) extras.push(`  <meta name="keywords" content="${escapeHtml(interpolateSite(cfg.tags, site))}">`);
+  if (cfg?.image) {
+    extras.push(`  <meta property="og:title" content="${escapeHtml(title)}">`);
+    extras.push(`  <meta property="og:description" content="${escapeHtml(description)}">`);
+    extras.push(`  <meta property="og:image" content="${escapeHtml(interpolateSite(cfg.image, site))}">`);
+  }
+  return extras.length ? out.replace("</head>", extras.join("\n") + "\n</head>") : out;
+}
+
+function appShell({ site, seo = {}, route = "/", title, description = "", head = "", status = 200 }) {
+  const cfg = seo.pages?.[route] || {};
+  const t = escapeHtml(interpolateSite(cfg.title || title || `${site.siteName} — Buy & Sell Used Goods`, site));
+  const d = escapeHtml(interpolateSite(cfg.description || description || site.footerTagline, site));
+  const keywords = cfg.tags ? `\n  <meta name="keywords" content="${escapeHtml(interpolateSite(cfg.tags, site))}">` : "";
+  const ogImage = cfg.image ? `\n  <meta property="og:image" content="${escapeHtml(interpolateSite(cfg.image, site))}">` : "";
   return html(`<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>${t}</title>
-  <meta name="description" content="${d}">
+  <meta name="description" content="${d}">${keywords}${ogImage}
   <link rel="icon" type="image/png" href="/assets/brand/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Lora:ital,wght@0,500;0,600;1,500&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -48,8 +75,8 @@ function appShell({ title, description = "", head = "", status = 200 } = {}) {
 </html>`, status, { "cache-control": "public, max-age=0, must-revalidate" });
 }
 
-function listingSeoHead(item, request, env) {
-  const base = siteUrl(env, request);
+function listingSeoHead(item, request, site) {
+  const base = siteUrl(null, request);
   const title = `${item.title} — ${item.price ? `Rs ${Number(item.price).toLocaleString("en-PK")}` : "Call for price"} in ${item.city}`;
   const description = (item.description || "").slice(0, 155);
   const url = `${base}/listing/${encodeURIComponent(item.slug)}`;
@@ -82,7 +109,7 @@ function listingSeoHead(item, request, env) {
     ],
   };
   return {
-    title: `${title} | CompanyName`,
+    title: `${title} | ${site.siteName}`,
     description,
     head: `<link rel="canonical" href="${escapeHtml(url)}">
   <meta property="og:type" content="product">
@@ -95,13 +122,13 @@ function listingSeoHead(item, request, env) {
   };
 }
 
-function loginPage(message = "") {
+function loginPage(message = "", site) {
   return html(`<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Admin sign in | CompanyName</title>
+  <title>Admin sign in | ${escapeHtml(site.siteName)}</title>
   <meta name="robots" content="noindex,nofollow">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Lora:ital,wght@0,500;0,600;1,500&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -136,6 +163,8 @@ export async function handleRequest(request, env, ctx) {
 
   try {
     await ensureSeeded(env, { seedDemo: true });
+    const site = await getSiteSettings(env);
+    const seo = await getPageSettings(env);
     // --- Admin auth (public endpoints) ---
     if (pathname === "/api/admin/login" && request.method === "POST") {
       response = await handleAdminLogin(request, env);
@@ -154,9 +183,9 @@ export async function handleRequest(request, env, ctx) {
     } else if (pathname === "/api/category-settings" && request.method === "GET") {
       response = json(await getCategorySettings(env));
     } else if (pathname === "/api/site-settings" && request.method === "GET") {
-      response = json({ settings: await getSiteSettings(env) });
+      response = json({ settings: site });
     } else if (pathname === "/api/page-settings" && request.method === "GET") {
-      response = json(await getPageSettings(env));
+      response = json(seo);
     } else if (pathname === "/api/listings" && request.method === "GET") {
       response = await getListings(request, env);
     } else if (pathname === "/api/listings" && request.method === "POST") {
@@ -197,11 +226,18 @@ export async function handleRequest(request, env, ctx) {
     else if (pathname === "/admin" || pathname === "/admin/" || pathname === "/admin.html") {
       const denied = await requireAdmin(request, env);
       response = denied
-        ? (denied.status === 503 ? loginPage("Admin authentication is not configured. Ask the site owner to set the ADMIN_PASSWORD secret.") : loginPage())
+        ? (denied.status === 503 ? loginPage("Admin authentication is not configured. Ask the site owner to set the ADMIN_PASSWORD secret.", site) : loginPage("", site))
         : await fetchAsset(env, request, "/admin.html");
-      const h = new Headers(response.headers);
-      h.set("cache-control", "no-store");
-      response = new Response(response.body, { status: response.status, headers: h });
+      if (response.status === 200) {
+        let text = await response.text();
+        text = applySeoToHtml(interpolateSite(text, site), {}, site, `Admin | ${site.siteName}`);
+        const h = new Headers(response.headers);
+        h.delete("content-encoding");
+        h.delete("content-length");
+        h.delete("etag");
+        h.set("cache-control", "no-store");
+        response = new Response(text, { status: response.status, headers: h });
+      }
     }
     // --- Images from R2 ---
     else if (pathname.startsWith("/img/")) {
@@ -259,17 +295,18 @@ export async function handleRequest(request, env, ctx) {
       const base = siteUrl(env, request);
       const { results: categories } = await env.DB.prepare("SELECT name, slug FROM categories ORDER BY sort_order, name").all();
       const lines = [
-        `CompanyName — used goods dealer in Islamabad & Rawalpindi, Pakistan.`,
+        `${site.siteName} — used goods dealer in {{serviceArea}}, Pakistan.`,
         `Site: ${base}`,
-        `Phone / WhatsApp: 0304 3536659 (9 AM – 9 PM, seven days a week)`,
+        `Phone / WhatsApp: {{contactPhone}} ({{hours}})`,
+        `Pickup: {{pickupArea}}`,
         `Buys used and new appliances, electronics, furniture, generators and full house/office clearances directly from owners.`,
         `Free doorstep pickup, same-day WhatsApp price ranges, cash on collection. 15-day checking warranty on eligible used appliances.`,
         `Free ad posting, no account needed: ${base}/sell`,
-        `Categories (${categories.length}): ${categories.map((c) => `${c.name} (${base}/buy?category=${c.slug})`).join("; ")}`,
+        `Categories (${categories.length}): ${categories.map((c) => `${c.name} (${base}/buy?category=${encodeURIComponent(c.slug)})`).join("; ")}`,
         ...(pathname === "/llms-full.txt"
           ? [`Pages: /buy, /sell, /prices, /locations, /guides, /faq, /about, /request, /contact, /terms, /privacy`]
           : []),
-      ];
+      ].map((line) => interpolateSite(line, site));
       response = new Response(lines.join("\n") + "\n", {
         headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "public, max-age=3600" },
       });
@@ -277,15 +314,24 @@ export async function handleRequest(request, env, ctx) {
       const slug = decodeURIComponent(pathname.slice("/listing/".length));
       const item = await getListingBySlug(env, slug);
       response = item
-        ? appShell({ ...listingSeoHead(item, request, env), status: 200 })
-        : appShell({ title: "Listing not found | CompanyName", status: 404 });
+        ? appShell({ site, seo, route: "", ...listingSeoHead(item, request, site), status: 200 })
+        : appShell({ site, seo, route: "", title: `Listing not found | ${site.siteName}`, status: 404 });
     }
     // --- Clean URL rewrites (and Turnstile injection on /sell) ---
     else if (pathname === "/" || pathname === "/buy") {
       response = await fetchAsset(env, request, "/index.html");
+      let text = await response.text();
+      text = applySeoToHtml(interpolateSite(text, site), seo.pages?.["/buy"], site);
+      const h = new Headers(response.headers);
+      h.delete("content-encoding");
+      h.delete("content-length");
+      h.delete("etag");
+      h.set("cache-control", "no-store");
+      response = new Response(text, { status: response.status, headers: h });
     } else if (pathname === "/sell") {
       response = await fetchAsset(env, request, "/sell.html");
       let text = await response.text();
+      text = applySeoToHtml(interpolateSite(text, site), seo.pages?.["/sell"], site);
       const siteKey = env.TURNSTILE_SITE_KEY || "";
       if (siteKey) {
         text = text.replace("</head>", `<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>\n<script>window.__TURNSTILE_SITE_KEY=${JSON.stringify(siteKey)};</script>\n</head>`);
@@ -308,10 +354,11 @@ export async function handleRequest(request, env, ctx) {
     else {
       const known = pathname === "/" || pathname === "/buy" || pathname === "/sell" || pathname === "/sell/" || pathname === "/add-product"
         || /^\/(buy|sell|listing)\/[^/]+$/.test(pathname)
-        || /^\/(prices|locations|guides|reviews|request|contact|about|faq|terms|privacy|app|vendor-login)(\/|$)/.test(pathname);
+        || /^\/(prices|locations|guides|reviews|request|contact|about|faq|terms|privacy|app|vendor-login|blog|case-studies|become-a-vendor|warranty-policy|how-it-works)(\/|$)/.test(pathname);
+      const route = pathname.replace(/\/$/, "") || "/buy";
       response = known
-        ? appShell({})
-        : appShell({ title: "Page not found | CompanyName", description: "The page you requested could not be found.", status: 404 });
+        ? appShell({ site, seo, route })
+        : appShell({ site, seo, route: "", title: `Page not found | ${site.siteName}`, description: "The page you requested could not be found.", status: 404 });
     }
   } catch (err) {
     console.error("Request failed:", err);

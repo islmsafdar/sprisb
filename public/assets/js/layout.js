@@ -1,37 +1,26 @@
 // Shared site chrome: utility bar, sticky header, mega menus, mobile drawer, footer.
 import { icon, waGlyph } from "./icons.js";
 import { initTheme } from "./theme.js";
+import { getSiteSettings, setSiteSettings, siteText, applySiteToDom } from "./site.js";
 
 const BRAND_BASE = new URL("../../assets/brand/", import.meta.url).href;
-const DEFAULT_SITE = {
-  siteName: "CompanyName",
-  tagline: "Buy · Sell · Free pickup",
-  contactPhone: "0304 3536659",
-  hours: "9 AM – 9 PM, seven days a week",
-  pickupArea: "Free pickup across Islamabad & Rawalpindi",
-  footerTagline: "We buy your used goods for cash and sell quality used & new goods — Islamabad & Rawalpindi.",
-  whatsappMessage: "Assalam o Alaikum! I have a question.",
-  phoneIntl: "+923043536659",
-  whatsappDigits: "923043536659",
-};
-let siteSettings = { ...DEFAULT_SITE };
-const waUrl = () => `https://wa.me/${siteSettings.whatsappDigits}?text=${encodeURIComponent(siteSettings.whatsappMessage)}`;
-const telUrl = () => `tel:${siteSettings.phoneIntl}`;
-const tickerItems = [
-  "Free pickup across Islamabad & Rawalpindi",
-  "Same-day cash offers",
-  "15-day checking warranty on eligible stock",
-  "Free ad posting — no account needed",
-  "New stock added daily",
-  "Call or WhatsApp 0304 3536659",
-];
-const tickerMarkup = (items = tickerItems) => {
+const waUrl = () => getSiteSettings().waUrl;
+const telUrl = () => getSiteSettings().telUrl;
+const tickerMarkup = (items) => {
+  const lines = items?.length ? items : [
+    siteText("Free pickup across {{serviceArea}}"),
+    siteText("Same-day cash offers"),
+    siteText("15-day checking warranty on eligible stock"),
+    siteText("Free ad posting — no account needed"),
+    siteText("New stock added daily"),
+  ];
   const group = (hidden) => `<span class="ticker-group"${hidden ? ' aria-hidden="true"' : ""}>${
-    items.map((t) => `<span>${escapeText(t)}</span><span class="ticker-sep" aria-hidden="true">✦</span>`).join("")
+    lines.map((t) => `<span>${escapeText(t)}</span><span class="ticker-sep" aria-hidden="true">✦</span>`).join("")
   }</span>`;
   return `<div class="ticker-track">${group(false)}${group(true)}</div>`;
 };
 const escapeText = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const siteVal = (key) => escapeText(getSiteSettings()[key] || "");
 
 export async function loadTicker() {
   try {
@@ -45,8 +34,7 @@ export async function loadTicker() {
 }
 
 export function applySiteSettings(settings) {
-  siteSettings = { ...DEFAULT_SITE, ...(settings || {}) };
-  const s = siteSettings;
+  const s = setSiteSettings(settings);
   const wa = waUrl();
   const tel = telUrl();
   const text = (sel, value) => document.querySelectorAll(sel).forEach((el) => { el.textContent = value; });
@@ -56,10 +44,12 @@ export function applySiteSettings(settings) {
   text("[data-site-phone]", s.contactPhone);
   text("[data-site-hours]", s.hours);
   text("[data-site-pickup]", " · " + s.pickupArea);
+  text("[data-site-service-area]", "Serving " + s.serviceArea);
   text("[data-site-footer-tagline]", s.footerTagline);
   attr("[data-site-tel]", "href", tel);
   attr("[data-site-wa]", "href", wa);
   attr("[data-site-home-label]", "aria-label", `${s.siteName} home`);
+  applySiteToDom();
 }
 
 export async function loadSiteSettings() {
@@ -77,7 +67,7 @@ export function applyFooterSettings(footer = {}) {
     if (!cfg) continue;
     li.hidden = cfg.show === false;
     const a = li.querySelector("a");
-    if (a && cfg.label) a.textContent = cfg.label;
+    if (a && cfg.label) a.textContent = siteText(cfg.label);
   }
   for (const group of document.querySelectorAll("footer .footer-col, footer .footer-browse-row")) {
     const links = [...group.querySelectorAll("[data-footer-key]")];
@@ -100,14 +90,17 @@ export function applyPageSettings({ pages = {}, footer = {} } = {}) {
     }
     el.setAttribute("content", content);
   };
-  if (cfg?.title) document.title = cfg.title;
-  if (cfg?.description) setMeta({ name: "description" }, cfg.description);
-  if (cfg?.tags) setMeta({ name: "keywords" }, cfg.tags);
+  const title = siteText(cfg?.title);
+  const description = siteText(cfg?.description);
+  if (title) document.title = title;
+  if (description) setMeta({ name: "description" }, description);
+  if (cfg?.tags) setMeta({ name: "keywords" }, siteText(cfg.tags));
   if (cfg?.image) {
-    setMeta({ property: "og:image" }, cfg.image);
-    setMeta({ name: "twitter:image" }, cfg.image);
-    setMeta({ property: "og:title" }, cfg.title || document.title);
-    setMeta({ property: "og:description" }, cfg.description || cfg.image);
+    const image = siteText(cfg.image);
+    setMeta({ property: "og:image" }, image);
+    setMeta({ name: "twitter:image" }, image);
+    setMeta({ property: "og:title" }, title || document.title);
+    setMeta({ property: "og:description" }, description || image);
   }
   applyFooterSettings(footer);
 }
@@ -264,8 +257,8 @@ function topChrome() {
   return `
   <div class="utility-bar">
     <div class="container utility-inner">
-      <a class="utility-phone" data-site-tel href="${telUrl()}">${icon("phone", 14)} <span class="mono" data-site-phone>${siteSettings.contactPhone}</span><span class="hide-sm" style="font-weight:400;color:var(--on-ink-soft)"> · Call or WhatsApp</span></a>
-      <span class="utility-hours"><span class="status-dot"></span><span data-site-hours>${siteSettings.hours}</span> <span class="hide-md" data-site-pickup> · ${siteSettings.pickupArea}</span></span>
+      <a class="utility-phone" data-site-tel href="${telUrl()}">${icon("phone", 14)} <span class="mono" data-site-phone>${siteVal("contactPhone")}</span><span class="hide-sm" style="font-weight:400;color:var(--on-ink-soft)"> · Call or WhatsApp</span></a>
+      <span class="utility-hours"><span class="status-dot"></span><span data-site-hours>${siteVal("hours")}</span> <span class="hide-md" data-site-pickup> · ${siteVal("pickupArea")}</span></span>
       <span class="utility-actions">
         <a class="utility-link" data-site-wa href="${waUrl()}" target="_blank" rel="noopener">Ask Us →</a>
         <button type="button" class="utility-theme" data-theme-toggle aria-label="Switch theme"></button>
@@ -274,9 +267,9 @@ function topChrome() {
   </div>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="/buy" data-site-home-label aria-label="${siteSettings.siteName} home">
+      <a class="brand" href="/buy" data-site-home-label aria-label="${siteVal("siteName")} home">
         <span class="brand-mark"><img src="${BRAND_BASE}logo.png" alt="" width="56" height="56"></span>
-        <span class="brand-text"><strong data-site-name>${siteSettings.siteName}</strong><small data-site-tagline>${siteSettings.tagline}</small></span>
+        <span class="brand-text"><strong data-site-name>${siteVal("siteName")}</strong><small data-site-tagline>${siteVal("tagline")}</small></span>
       </a>
       <form class="header-search" id="header-search-form" role="search">
         <input id="header-search-input" type="search" name="q" placeholder="Search fridge, AC, sofa…" maxlength="80" aria-label="Search items for sale">
@@ -298,7 +291,7 @@ function topChrome() {
     </nav>
   </header>
   <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
-    <div class="drawer-head"><span class="brand-mini" data-site-name>${siteSettings.siteName}</span><button type="button" class="icon-btn" id="menu-close-btn" aria-label="Close menu">${icon("x", 20)}</button></div>
+    <div class="drawer-head"><span class="brand-mini" data-site-name>${siteVal("siteName")}</span><button type="button" class="icon-btn" id="menu-close-btn" aria-label="Close menu">${icon("x", 20)}</button></div>
     <div class="drawer-links">${isAdmin ? "" : Object.entries(drawerMenu).map(([k, links]) => `<div class="drawer-group">
         <button type="button" class="drawer-toggle" aria-expanded="false" aria-controls="drawer-panel-${k}"><span>${menus[k].label}</span>${icon("chevronDown", 14)}</button>
         <div class="drawer-panel" id="drawer-panel-${k}" hidden>${links.map(([l, href]) => `<a href="${href}">${l}</a>`).join("")}</div>
@@ -365,13 +358,13 @@ function footer() {
         <div class="footer-brand">
           <a class="footer-logo" href="/buy">
             <span class="footer-logo-box"><img src="${BRAND_BASE}logo.png" alt="" width="44" height="44"></span>
-            <span class="footer-logo-name" data-site-name>${siteSettings.siteName}</span>
+            <span class="footer-logo-name" data-site-name>${siteVal("siteName")}</span>
           </a>
-          <p class="footer-tagline" data-site-footer-tagline>${siteSettings.footerTagline}</p>
-          <a class="footer-phone" data-site-tel href="${telUrl()}">${icon("phone", 20, "footer-phone-icon")}<span data-site-phone>${siteSettings.contactPhone}</span></a>
+          <p class="footer-tagline" data-site-footer-tagline>${siteVal("footerTagline")}</p>
+          <a class="footer-phone" data-site-tel href="${telUrl()}">${icon("phone", 20, "footer-phone-icon")}<span data-site-phone>${siteVal("contactPhone")}</span></a>
           <ul class="footer-meta">
-            <li>${icon("clock", 16)}<span data-site-hours>${siteSettings.hours}</span></li>
-            <li>${icon("pin", 16)}<span>Serving Islamabad &amp; Rawalpindi</span></li>
+            <li>${icon("clock", 16)}<span data-site-hours>${siteVal("hours")}</span></li>
+            <li>${icon("pin", 16)}<span data-site-service-area>${escapeText(siteText("Serving {{serviceArea}}"))}</span></li>
           </ul>
           <div class="footer-cta">
             <a class="footer-whatsapp-btn" data-site-wa href="${waUrl()}" target="_blank" rel="noopener">${waGlyph(18)}<span>Message us</span></a>
@@ -389,7 +382,7 @@ function footer() {
     <div class="footer-legal-bar">
       <div class="footer-legal-inner">
         <div class="footer-legal-block">
-          <p>© ${new Date().getFullYear()} <span data-site-name>${siteSettings.siteName}</span>. Serving Islamabad &amp; Rawalpindi. A principal dealer — we buy and sell directly. Items marked "Listed by" a seller are posted by that seller, not by us.</p>
+          <p>© ${new Date().getFullYear()} <span data-site-name>${siteVal("siteName")}</span>. <span data-site-service-area>${escapeText(siteText("Serving {{serviceArea}}"))}</span>. A principal dealer — we buy and sell directly. Items marked "Listed by" a seller are posted by that seller, not by us.</p>
           <ul class="footer-legal-links">${legalLinks.map(footerLink).join("")}</ul>
         </div>
         <p class="footer-credit">Powered and Developed by <a href="#">Design Point</a></p>
