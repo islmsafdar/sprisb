@@ -51,16 +51,19 @@ export function slugify(text) {
 }
 
 export function formatPrice(price, currency = "PKR") {
-  if (price === null || price === undefined) return "Call for price";
-  return `${currency} ${Number(price).toLocaleString("en-PK")}`;
+  if (price === null || price === undefined || price === "") return "Call for price";
+  const n = Number(price);
+  if (!Number.isFinite(n) || n <= 0) return "Call for price";
+  return `${currency} ${n.toLocaleString("en-PK")}`;
 }
 
 export function imageUrl(env, key) {
   return key ? `/img/${key}` : "";
 }
 
-export function siteUrl(env) {
-  return (env.SITE_URL || "").replace(/\/$/, "");
+export function siteUrl(env, request) {
+  const fallback = request ? new URL(request.url).origin : "";
+  return (env.SITE_URL || fallback).replace(/\/$/, "");
 }
 
 export function validateListing(input) {
@@ -69,6 +72,8 @@ export function validateListing(input) {
   const category = String(input.category || "").trim();
   const city = String(input.city || "Islamabad").trim();
   const sellerName = String(input.seller_name || "").trim();
+  const sellerPhone = String(input.seller_phone || "").trim();
+  const whatsapp = String(input.whatsapp || "").trim();
   const priceRaw = String(input.price ?? "").replace(/[^0-9]/g, "");
 
   if (title.length < 4 || title.length > 120) return { error: "Title must be 4-120 characters." };
@@ -76,7 +81,13 @@ export function validateListing(input) {
   if (!category || category.length > 60) return { error: "Choose a category." };
   if (!city || city.length > 60) return { error: "Choose a city." };
   if (!sellerName || sellerName.length > 80) return { error: "Enter your name." };
+  const phoneDigits = sellerPhone.replace(/\D/g, "");
+  if (phoneDigits.length < 7 || phoneDigits.length > 15) return { error: "Enter a valid phone number." };
+  const waDigits = whatsapp.replace(/\D/g, "");
+  if (waDigits && (waDigits.length < 7 || waDigits.length > 15)) return { error: "Enter a valid WhatsApp number." };
   if (priceRaw && Number(priceRaw) > 1_000_000_000) return { error: "Price is too large." };
+  const price = priceRaw ? Number(priceRaw) : null;
+  if (price !== null && (!Number.isFinite(price) || price <= 0)) return { error: "Enter a valid price." };
 
   return {
     value: {
@@ -87,11 +98,11 @@ export function validateListing(input) {
       city,
       area: String(input.area || "").trim().slice(0, 80) || null,
       condition: String(input.condition || "").trim().slice(0, 40) || null,
-      price: priceRaw ? Number(priceRaw) : null,
+      price,
       currency: "PKR",
       seller_name: sellerName,
-      seller_phone: String(input.seller_phone || "").trim().slice(0, 30) || null,
-      whatsapp: String(input.whatsapp || "").trim().slice(0, 30) || null,
+      seller_phone: sellerPhone.slice(0, 30) || null,
+      whatsapp: whatsapp.slice(0, 30) || null,
     },
   };
 }

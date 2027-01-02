@@ -3,26 +3,39 @@
 import { json, withSecurityHeaders, imageUrl, validateListing } from "./http.js";
 import { verifyTurnstile, rateLimit, getClientIp } from "./auth.js";
 import { putImage, deleteImages } from "./images.js";
+import { ensureSeeded } from "./seed.js";
 
 const PAGE_SIZE = 24;
+
+// Category URLs use slugs (e.g. /buy?category=air-conditioners) while listings store names.
+export async function resolveCategoryName(env, value) {
+  const term = String(value || "").trim();
+  if (!term) return "";
+  const { results } = await env.DB.prepare("SELECT name, slug FROM categories").all();
+  const match = (results || []).find((c) =>
+    c.slug.toLowerCase() === term.toLowerCase() || c.name.toLowerCase() === term.toLowerCase()
+  );
+  return match ? match.name : term;
+}
 
 export async function getListings(request, env) {
   const url = new URL(request.url);
   const q = (url.searchParams.get("q") || "").trim().slice(0, 80);
-  const category = (url.searchParams.get("category") || "").trim();
+  const category = await resolveCategoryName(env, url.searchParams.get("category"));
+  const condition = (url.searchParams.get("condition") || "").trim().slice(0, 40);
   const city = (url.searchParams.get("city") || "").trim();
-  const condition = (url.searchParams.get("condition") || "").trim();
   const min = Number(url.searchParams.get("min")) || 0;
   const max = Number(url.searchParams.get("max")) || 0;
   const page = Math.max(1, Math.min(100, Number(url.searchParams.get("page")) || 1));
+  const size = Math.max(1, Math.min(120, Number(url.searchParams.get("size")) || PAGE_SIZE));
   const sortParam = url.searchParams.get("sort");
   const sort = sortParam === "price_asc" ? "price ASC" : sortParam === "price_desc" ? "price DESC" : "featured DESC, created_at DESC";
 
   const where = ["status = 'live'"];
   const binds = [];
   if (category) { where.push("category = ?"); binds.push(category); }
-  if (city && city !== "All") { where.push("city = ?"); binds.push(city); }
   if (condition) { where.push("LOWER(condition) = ?"); binds.push(condition.toLowerCase()); }
+  if (city && city !== "All") { where.push("city = ?"); binds.push(city); }
   if (q) { where.push("(title LIKE ? OR description LIKE ?)"); binds.push(`%${q}%`, `%${q}%`); }
   if (min > 0) { where.push("price >= ?"); binds.push(min); }
   if (max > 0) { where.push("price <= ?"); binds.push(max); }
@@ -32,7 +45,7 @@ export async function getListings(request, env) {
   const { results } = await env.DB.prepare(
     `SELECT id, slug, title, price, category, city, area, condition, featured, created_at
      FROM listings WHERE ${clause} ORDER BY ${sort} LIMIT ? OFFSET ?`
-  ).bind(...binds, PAGE_SIZE, (page - 1) * PAGE_SIZE).all();
+  ).bind(...binds, size, (page - 1) * size).all();
 
   const ids = results.map((r) => r.id);
   let thumbs = {};
@@ -57,7 +70,7 @@ export async function getListings(request, env) {
 export async function getListingBySlug(env, slug) {
   const row = await env.DB.prepare(
     `SELECT id, slug, title, description, category, city, area, condition, price, currency,
-            seller_name, seller_phone, whatsapp, featured, created_at
+            seller_name, seller_phone, whatsapp, status, featured, created_at, updated_at
      FROM listings WHERE slug = ? AND status = 'live'`
   ).bind(slug).first();
   if (!row) return null;
@@ -73,10 +86,11 @@ export async function getListingBySlug(env, slug) {
 
 export async function createListing(request, env) {
   const ip = getClientIp(request);
-  const form = await request.formData();
+  let form;
+  try { form = await request.formData(); } catch { return json({ error: "Invalid form submission." }, 400); }
 
   if (form.get("website")) return json({ error: "Invalid submission." }, 400); // honeypot
-  if (!(await verifyTurnstile(form.get("cf-turnstile-response"), env.TURNSTILE_SECRET, ip))) {
+  if (!(await verifyTurnstile(form.get("cf-turnstile-response"), env, ip))) {
     return json({ error: "Please complete the spam check." }, 400);
   }
   if (!(await rateLimit(env.DB, ip))) {
@@ -89,6 +103,14 @@ export async function createListing(request, env) {
   ));
   if (error) return json({ error }, 400);
 
+  await ensureSeeded(env);
+  const { results: cats } = await env.DB.prepare("SELECT id, name, slug FROM categories").all();
+  const matchedCat = cats.find((c) =>
+    c.name.toLowerCase() === value.category.toLowerCase() || c.slug.toLowerCase() === value.category.toLowerCase()
+  );
+  if (!matchedCat) return json({ error: "Choose a valid category." }, 400);
+  value.category = matchedCat.name;
+
   const files = form.getAll("images").filter((f) => f instanceof File && f.size > 0).slice(0, 6);
   const uploaded = [];
   try {
@@ -96,9 +118,18 @@ export async function createListing(request, env) {
       const { key, ext } = await putImage(env.BUCKET, file);
       const thumbKey = key.replace(/\.(\w+)$/, `-thumb.$1`);
       const thumbFile = form.getAll("thumbs")[i];
-      const bytes = thumbFile instanceof File && thumbFile.size > 0
-        ? new Uint8Array(await thumbFile.arrayBuffer())
-        : await env.BUCKET.get(key).then((o) => o.arrayBuffer());
+      let bytes;
+      if (thumbFile instanceof File && thumbFile.size > 0) {
+        if (thumbFile.size > 1024 * 1024) throw new Error("Each thumbnail must be under 1 MB.");
+        bytes = new Uint8Array(await thumbFile.arrayBuffer());
+        const isWebp = bytes[0] === 0x52 && bytes[1] === 0x49 && bytes[2] === 0x46 && bytes[3] === 0x46 && bytes[8] === 0x57 && bytes[9] === 0x45 && bytes[10] === 0x42 && bytes[11] === 0x50;
+        const isPng = bytes[0] === 0x89 && bytes[1] === 0x50 && bytes[2] === 0x4e && bytes[3] === 0x47;
+        const isJpg = bytes[0] === 0xff && bytes[1] === 0xd8 && bytes[2] === 0xff;
+        if (!isWebp && !isPng && !isJpg) throw new Error("Invalid thumbnail image.");
+      } else {
+        const obj = await env.BUCKET.get(key);
+        bytes = new Uint8Array(await obj.arrayBuffer());
+      }
       await env.BUCKET.put(thumbKey, bytes, { httpMetadata: { contentType: `image/${ext}` } });
       uploaded.push({ key, thumbKey, position: i });
     }

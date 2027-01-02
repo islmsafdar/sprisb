@@ -46,7 +46,7 @@
           <input id="camera-input" type="file" accept="image/webp,image/jpeg,image/png" capture="environment" hidden>
         </div>
         <div class="photo-previews" id="photo-previews" aria-live="polite"></div>
-        <p class="muted" style="font-size:12px;margin-top:12px">Tip: daylight, the whole item, and close-ups of any marks or the model label. JPEG, PNG or WebP, up to 12MB each.</p>
+        <p class="muted" style="font-size:12px;margin-top:12px">Tip: daylight, the whole item, and close-ups of any marks or the model label. JPEG, PNG or WebP, up to 5 MB each.</p>
         <div class="sell-nav"><button type="button" class="btn btn-primary" data-go-step="2">Continue</button></div>
       </section>
 
@@ -81,6 +81,8 @@
         </div>
         <div class="field"><label for="whatsapp">WhatsApp (optional)</label><input id="whatsapp" name="whatsapp" maxlength="30" placeholder="Same as phone if left blank"></div>
         <div class="notice">Your name, phone number and photos will be displayed publicly on your listing so buyers can contact you directly.</div>
+        <div class="honeypot" aria-hidden="true"><label for="website">Leave blank</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <div id="turnstile-slot"></div>
         <div class="sell-nav"><button type="button" class="btn btn-outline" data-go-step="2">Back</button><button type="submit" id="submit-btn" class="btn btn-success">Submit for review</button></div>
       </section>
       <p id="status" class="sell-status" aria-live="polite"></p>

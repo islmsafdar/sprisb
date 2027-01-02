@@ -19,6 +19,7 @@ const previewCard = document.getElementById("sell-preview-card");
 const MAX_PHOTOS = 5;
 let photos = [];
 let step = 1;
+let previewUrls = [];
 
 function val(id) { return document.getElementById(id)?.value.trim() || ""; }
 
@@ -40,9 +41,12 @@ function showStep(n) {
 
 function renderPreviews() {
   if (!previewsEl) return;
+  for (const u of previewUrls) URL.revokeObjectURL(u);
+  previewUrls = [];
   previewsEl.innerHTML = "";
   photos.forEach((file, i) => {
     const url = URL.createObjectURL(file);
+    previewUrls.push(url);
     const el = document.createElement("div");
     el.className = "photo-preview" + (i === 0 ? " cover" : "");
     el.innerHTML = `<img src="${url}" alt="Photo ${i + 1}" loading="lazy">${i === 0 ? '<span class="cover-tag">Cover</span>' : ""}<button type="button" aria-label="Remove photo ${i + 1}">×</button>`;
@@ -82,7 +86,7 @@ function updatePreview() {
   const condition = val("condition") || "Good Used";
   const city = val("city") || "Islamabad";
   const area = val("area");
-  const cover = photos[0] ? URL.createObjectURL(photos[0]) : "";
+  const cover = previewUrls[0] || "";
   previewCard.innerHTML = `<div class="card">
     <div class="card-media">${cover
       ? `<img src="${cover}" alt="Cover preview">`
@@ -152,13 +156,19 @@ async function submitForm(e) {
     for (const f of originals) payload.append("images", f, "photo.webp");
     for (const f of thumbs) payload.append("thumbs", f, "thumb.webp");
     if (!payload.get("whatsapp")) payload.set("whatsapp", String(payload.get("seller_phone") || ""));
+    if (window.__TURNSTILE_SITE_KEY) {
+      const token = window.turnstile?.getResponse?.() || "";
+      if (!token) throw new Error("Please complete the spam check.");
+      payload.set("cf-turnstile-response", token);
+    }
     const result = await apiFetch("/api/listings", { method: "POST", body: payload });
+    window.turnstile?.reset?.();
     form.reset();
     photos = [];
     renderPreviews();
     showStep(1);
     updatePreview();
-    statusEl.innerHTML = `<strong>Submitted for review — #${escapeHtml(result.id || "")}</strong><p>Our team will check your ad before it appears publicly. For an immediate cash offer, send your photos on WhatsApp.</p><div class="sell-cta-row"><a class="btn btn-primary" href="/buy">Browse stock</a><a class="btn btn-outline" href="/admin">Open moderation queue</a></div>`;
+    statusEl.innerHTML = `<strong>Submitted for review — #${escapeHtml(result.id || "")}</strong><p>Our team will check your ad before it appears publicly. For an immediate cash offer, send your photos on WhatsApp.</p><div class="sell-cta-row"><a class="btn btn-primary" href="/buy">Browse stock</a><a class="btn btn-outline" href="/sell">Post another item</a></div>`;
     statusEl.className = "sell-success";
   } catch (err) {
     setStatus(err.message || "Could not submit your ad.", true);
@@ -166,7 +176,26 @@ async function submitForm(e) {
   }
 }
 
+function initTurnstile() {
+  const key = window.__TURNSTILE_SITE_KEY;
+  const slot = document.getElementById("turnstile-slot");
+  if (!key || !slot) return;
+  const tryRender = () => {
+    if (window.turnstile?.render && !slot.dataset.rendered) {
+      window.turnstile.render(slot, { sitekey: key });
+      slot.dataset.rendered = "1";
+      return true;
+    }
+    return false;
+  };
+  if (!tryRender()) {
+    const timer = setInterval(() => { if (tryRender()) clearInterval(timer); }, 200);
+    setTimeout(() => clearInterval(timer), 10000);
+  }
+}
+
 bindUpload();
+initTurnstile();
 document.querySelectorAll("[data-go-step]").forEach((btn) => btn.addEventListener("click", () => {
   const next = Number(btn.dataset.goStep);
   if (next > step && !validateStep(step)) return;

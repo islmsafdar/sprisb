@@ -1,4 +1,4 @@
-// Auto-seed an empty D1 database with default categories and sample live listings.
+// Auto-seed default categories and (once) sample live listings.
 // Sample listing photos are served from static assets via /img/demo/... so no R2 upload is needed.
 import { ensureSettings } from "./settings.js";
 
@@ -59,38 +59,45 @@ const DEMO_LISTINGS = [
   ["demo-treadmill", "Home treadmill — foldable, gentle use", 9000, "Fitness & Sports", "Rawalpindi", "DHA Rawalpindi", "Good Used", "Motor quiet, belt in good condition, folding wheels work.", "Hamza Iqbal", "0304 3536659", "categories/gym-fitness.webp"],
 ];
 
-let checked = false;
+let categoriesReady = false;
+let demoSeedAttempted = false;
 
-export async function ensureSeeded(env) {
-  if (checked) return;
-  checked = true;
+export async function ensureSeeded(env, { seedDemo = false } = {}) {
+  if (categoriesReady && (!seedDemo || demoSeedAttempted)) return;
   try {
     await ensureSettings(env);
     const catCount = await env.DB.prepare("SELECT COUNT(*) AS n FROM categories").first();
-    if (!catCount?.n) {
+    const freshDb = !catCount?.n;
+    if (freshDb) {
       for (let i = 0; i < DEFAULT_CATEGORIES.length; i++) {
         const [name, slug] = DEFAULT_CATEGORIES[i];
         await env.DB.prepare("INSERT OR IGNORE INTO categories (name, slug, sort_order) VALUES (?, ?, ?)")
           .bind(name, slug, i + 1).run();
       }
     }
+    categoriesReady = true;
+
+    // Seed demos only for a brand-new DB (fresh install). Never recreate after real deletions.
+    if (!seedDemo || demoSeedAttempted) return;
+    demoSeedAttempted = true;
+    if (!freshDb || env.SEED_DEMO === "false") return;
     const listingCount = await env.DB.prepare("SELECT COUNT(*) AS n FROM listings").first();
-    if (!listingCount?.n) {
-      for (const [slug, title, price, category, city, area, condition, description, seller, phone, photo] of DEMO_LISTINGS) {
-        const info = await env.DB.prepare(
-          `INSERT OR IGNORE INTO listings (slug, title, price, category, city, area, condition, description,
-                                           seller_name, seller_phone, whatsapp, status, featured)
-           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'live', 0)`
-        ).bind(slug, title, price, category, city, area, condition, description, seller, phone, phone).run();
-        const id = info.meta?.last_row_id;
-        if (!id) continue;
-        const key = `demo/${photo}`;
-        await env.DB.prepare("INSERT INTO images (listing_id, r2_key, thumb_key, position) VALUES (?, ?, ?, 0)")
-          .bind(id, key, key).run();
-      }
+    if (listingCount?.n) return;
+    for (const [slug, title, price, category, city, area, condition, description, seller, phone, photo] of DEMO_LISTINGS) {
+      const info = await env.DB.prepare(
+        `INSERT OR IGNORE INTO listings (slug, title, price, category, city, area, condition, description,
+                                         seller_name, seller_phone, whatsapp, status, featured)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'live', 0)`
+      ).bind(slug, title, price, category, city, area, condition, description, seller, phone, phone).run();
+      const id = info.meta?.last_row_id;
+      if (!id) continue;
+      const key = `demo/${photo}`;
+      await env.DB.prepare("INSERT INTO images (listing_id, r2_key, thumb_key, position) VALUES (?, ?, ?, 0)")
+        .bind(id, key, key).run();
     }
   } catch (err) {
-    checked = false;
+    categoriesReady = false;
+    demoSeedAttempted = false;
     console.error("Seed failed:", err);
   }
 }

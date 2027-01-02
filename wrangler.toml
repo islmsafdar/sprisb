@@ -16,5 +16,11 @@ database_id = "496835f7-c0fe-427e-ac90-3ddb67344772"
 binding = "BUCKET"
 bucket_name = "listings"
 
-[vars]
-SITE_URL = "https://sprisb.isl-msafdar.workers.dev"
+# Optional secrets (set in Cloudflare dashboard or with `npx wrangler secret put <NAME>`):
+#   ADMIN_PASSWORD      - enables password login at /admin (required unless Cloudflare Access is used)
+#   ADMIN_SESSION_SECRET - optional HMAC key for admin session cookies
+#   CF_ACCESS_AUD       - Cloudflare Access application AUD for /admin and /api/admin/*
+#   TURNSTILE_SITE_KEY  - Turnstile widget key (shown on /sell)
+#   TURNSTILE_SECRET    - Turnstile server secret (set together with TURNSTILE_SITE_KEY)
+# Optional var:
+#   SITE_URL            - canonical origin for sitemap/OG URLs; defaults to the incoming request origin

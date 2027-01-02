@@ -187,7 +187,7 @@ export async function saveSiteSettings(env, incoming) {
 }
 
 export async function handleAdminSiteSettings(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   if (request.method !== "PUT" && request.method !== "POST") return json({ error: "Method not allowed" }, 405);
   let body;
@@ -208,7 +208,7 @@ export async function savePageSettings(env, incoming) {
 }
 
 export async function handleAdminPageSettings(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   if (request.method !== "PUT" && request.method !== "POST") return json({ error: "Method not allowed" }, 405);
   let body;
@@ -218,7 +218,7 @@ export async function handleAdminPageSettings(request, env) {
 }
 
 export async function handleAdminCategorySettings(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   if (request.method !== "PUT" && request.method !== "POST") return json({ error: "Method not allowed" }, 405);
   let body;
@@ -230,7 +230,7 @@ export async function handleAdminCategorySettings(request, env) {
 }
 
 export async function handleAdminTicker(request, env) {
-  const denied = requireAdmin(request, env);
+  const denied = await requireAdmin(request, env);
   if (denied) return denied;
   if (request.method !== "PUT" && request.method !== "POST") return json({ error: "Method not allowed" }, 405);
   let body;
