@@ -108,7 +108,7 @@ async function load(status, nextPage = 1) {
       <div class="admin-row" data-id="${item.id}">
         ${item.images?.[0]?.thumb ? `<img class="admin-row-thumb" src="${escapeHtml(item.images[0].thumb)}" alt="" loading="lazy">` : ""}
         <div>
-          <strong>${escapeHtml(item.title)}</strong> — ${escapeHtml(formatPrice(item.price))}${item.featured ? ' <span class="admin-featured-badge">Featured</span>' : ""}<br>
+          <strong>${escapeHtml(item.title)}</strong> — ${escapeHtml(formatPrice(item.price))}${item.featured ? ' <span class="admin-featured-badge">Featured</span>' : ""}${item.status === "sold" ? ' <span class="admin-featured-badge">Sold · hidden from frontpage</span>' : ""}<br>
           <span class="muted">${escapeHtml(item.category)} · ${escapeHtml(item.city)} · ${escapeHtml(item.seller_name)} · ${escapeHtml(item.seller_phone || "")}</span>
         </div>
         <div class="admin-actions">
@@ -137,7 +137,10 @@ list.addEventListener("click", async (e) => {
     if (item) openModal(item);
     return;
   }
-  if (action !== "delete" && !confirm(`Set listing #${id} to ${action}?`)) return;
+  const confirmMsg = action === "sold"
+    ? `Mark listing #${id} as sold? It will be removed from the frontpage but stay in the Sold tab.`
+    : `Set listing #${id} to ${action}?`;
+  if (action !== "delete" && !confirm(confirmMsg)) return;
   if (action === "feature") {
     const row = btn.closest(".admin-row");
     const isFeatured = !!row.querySelector(".admin-featured-badge");
